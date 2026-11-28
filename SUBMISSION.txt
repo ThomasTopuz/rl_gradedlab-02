@@ -1,0 +1,51 @@
+GRADED LAB 2 - DQN LAND ON THE MOON
+Students: Thomas Topuz / Annie Hemprich
+
+START HERE
+Notebook: DQN_lands_on_the_moon updated.ipynb
+Report: report.pdf (3 pages; discussion on page 3)
+Checkpoint: artifacts/main_best.pt
+Video: artifacts/trained_agent.mp4 (included and embedded in the notebook)
+
+METHOD AND RESULTS
+Double DQN with replay and a target network.
+Loss: mean squared error (MSE), following lecture 10.
+Learning-rate trials: 0.0005 vs 0.001, 100,000 transitions each.
+Exploration-decay trials: 100,000 vs 250,000, 400,000 transitions each.
+Target-interval trials: 1,000 vs 2,000, 400,000 transitions each.
+The 2,000-target trial reuses the selected exploration trial.
+Selected: learning rate 0.001, exploration decay
+100,000, target interval 1,000.
+Settings are selected sequentially by best five-episode validation mean.
+All comparisons use seed 42 and the same validation seeds.
+Fresh main training: 1,000,000 transitions.
+Selected checkpoint: 850,000 transitions.
+Exactly 10 evaluation episodes: mean return 248.27; sample SD 80.90.
+First trailing 100-training-episode mean >=200: 996.
+This is a first threshold crossing, not proof of sustained convergence.
+
+USING THE AGENT WITHOUT RETRAINING
+Run notebook code cells 1 and 3 (imports and class definitions), then the inference example:
+    agent = DQNAgent.load("artifacts/main_best.pt")
+    actions = agent.select_action(states)
+    next_states, rewards, dones, infos = env.step(actions)
+The four-output step call uses the vector wrapper. For N environments, states
+has shape (N, 8) and integer actions has shape (N,). Actions are greedy by default.
+Raw single-environment Gymnasium uses five step outputs.
+
+REPRODUCTION
+Python 3.12; python -m pip install -r requirements.txt
+Run the notebook top to bottom to repeat the experiments, plots, report and videos.
+All learning and video code is in the notebook. Exact configs, raw CSVs and
+weights are in artifacts/. Checkpoints are for inference, not exact resumption.
+
+COMPARISON VIDEOS
+artifacts/training_beginning.mp4: before training
+artifacts/training_middle.mp4: at 500,000 transitions
+artifacts/trained_agent.mp4: selected trained checkpoint
+All three use seed 30000 and greedy actions. Initial and middle checkpoints
+are saved directly during main training. Videos are separate from evaluation.
+
+SUBMISSION
+Keep the notebook, PDF and artifacts folder together so relative links resolve.
+Both student names appear in the notebook and report.

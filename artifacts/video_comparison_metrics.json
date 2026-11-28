@@ -1,0 +1,35 @@
+{
+  "beginning": {
+    "seed": 30000,
+    "reward": -201.61748031166277,
+    "length": 88,
+    "checkpoint": "main_initial.pt",
+    "video": "training_beginning.mp4",
+    "epsilon": 0.0,
+    "terminated": true,
+    "truncated": false,
+    "transitions": 0
+  },
+  "middle": {
+    "seed": 30000,
+    "reward": 221.5639938942261,
+    "length": 300,
+    "checkpoint": "main_midpoint.pt",
+    "video": "training_middle.mp4",
+    "epsilon": 0.0,
+    "terminated": true,
+    "truncated": false,
+    "transitions": 500000
+  },
+  "final": {
+    "seed": 30000,
+    "reward": 270.81440567658245,
+    "length": 237,
+    "checkpoint": "main_best.pt",
+    "video": "trained_agent.mp4",
+    "epsilon": 0.0,
+    "transitions": 850000
+  },
+  "loss": "MSE",
+  "midpoint_reconstructed": false
+}

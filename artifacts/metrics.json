@@ -1,0 +1,18 @@
+{
+  "mean_reward": 248.27201608418287,
+  "sample_std": 80.9024164367574,
+  "ci95_low": 190.39791794139643,
+  "ci95_high": 306.1461142269693,
+  "min_reward": 53.33075052995903,
+  "max_reward": 309.4033233822296,
+  "median_reward": 277.85703633246743,
+  "fraction_ge_200": 0.8,
+  "mean_episode_length": 281.0,
+  "truncated_episodes": 1,
+  "first_training_100_mean_ge200_episode": 996,
+  "selected_checkpoint_step": 850000,
+  "selected_checkpoint_validation_mean": 283.3529664855956,
+  "training_episodes": 3101,
+  "total_transitions": 1000000,
+  "loss": "MSE"
+}
