@@ -1,5 +1,7 @@
 {
-  "seed": 30000,
-  "reward": 270.81440567658245,
-  "length": 237
+  "seed": 30001,
+  "reward": 302.9876549056021,
+  "length": 252,
+  "terminated": true,
+  "truncated": false
 }

@@ -1,0 +1,34 @@
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}
+TEST seed 42: {'training_seed': 42, 'checkpoint': 'main_best.pt', 'checkpoint_sha256': 'ff049f0ae96a5edb48869d518feb1f7477360df588c41893f271d2c4cb4fab3f', 'selected_step': 850000, 'validation_mean': 283.3529664855956, 'episodes': 200, 'mean_reward': 275.7062136222072, 'sample_std': 33.309638482160395, 'median_reward': 278.24883819339254, 'min_reward': 18.54334460897472, 'p10_reward': 253.93771832091718, 'max_reward': 316.8959990513867, 'fraction_ge_200': 0.97, 'negative_return_episodes': 0, 'truncated_episodes': 4, 'mean_episode_length': 219.845}
+TEST seed 7: {'training_seed': 7, 'checkpoint': 'robustness_seed7_best.pt', 'checkpoint_sha256': '9942e311e8209b9e83a886ceab08ffc5680147ba89bf5effb5aa09a67f69f61b', 'selected_step': 950000, 'validation_mean': 286.86539330089715, 'episodes': 200, 'mean_reward': 272.5022091534, 'sample_std': 49.94609634210246, 'median_reward': 280.30287865638167, 'min_reward': -20.65110554837227, 'p10_reward': 255.1259891164026, 'max_reward': 320.0231553822265, 'fraction_ge_200': 0.955, 'negative_return_episodes': 2, 'truncated_episodes': 3, 'mean_episode_length': 205.75}
+TEST seed 123: {'training_seed': 123, 'checkpoint': 'robustness_seed123_best.pt', 'checkpoint_sha256': 'b24f60195dd97c58aabea7e99817223a05672e3daf4f5c267e549b0a68f2d9f2', 'selected_step': 850000, 'validation_mean': 291.31373863078903, 'episodes': 200, 'mean_reward': 276.1075275403506, 'sample_std': 51.376914854240106, 'median_reward': 285.1337186342971, 'min_reward': 33.020132481105634, 'p10_reward': 258.0688264529505, 'max_reward': 323.622180624047, 'fraction_ge_200': 0.955, 'negative_return_episodes': 0, 'truncated_episodes': 0, 'mean_episode_length': 180.73}
+TEST seed 2026: {'training_seed': 2026, 'checkpoint': 'robustness_seed2026_best.pt', 'checkpoint_sha256': '4874bd5ee4478922d8fb59f70fb37003ea44e793eba683e5aed540cb85578747', 'selected_step': 750000, 'validation_mean': 289.66871834728653, 'episodes': 200, 'mean_reward': 282.015925777946, 'sample_std': 27.89961376645469, 'median_reward': 281.17016479072333, 'min_reward': 53.323434567752685, 'p10_reward': 261.9420602823482, 'max_reward': 324.8105655468362, 'fraction_ge_200': 0.99, 'negative_return_episodes': 0, 'truncated_episodes': 0, 'mean_episode_length': 186.655}
+TEST seed 31415: {'training_seed': 31415, 'checkpoint': 'robustness_seed31415_best.pt', 'checkpoint_sha256': 'b75da7e5e0df8da8aa8315c178e973e49804663e8913769ca614a9130c677765', 'selected_step': 900000, 'validation_mean': 287.86136996056024, 'episodes': 200, 'mean_reward': 274.9884220498878, 'sample_std': 39.83048232128573, 'median_reward': 280.34131708959524, 'min_reward': 41.032550118492026, 'p10_reward': 256.4726013043046, 'max_reward': 323.3428731384057, 'fraction_ge_200': 0.965, 'negative_return_episodes': 0, 'truncated_episodes': 2, 'mean_episode_length': 185.775}
+{
+  "aggregate": {
+    "episodes": 1000,
+    "mean_reward": 276.26405962875833,
+    "sample_std": 41.52918627364452,
+    "median_reward": 280.8672433017912,
+    "min_reward": -20.65110554837227,
+    "p10_reward": 256.6102871113147,
+    "max_reward": 324.8105655468362,
+    "fraction_ge_200": 0.967,
+    "negative_return_episodes": 2,
+    "truncated_episodes": 9,
+    "mean_episode_length": 195.751
+  },
+  "training_seed_mean_sd": 3.507079586047266,
+  "training_seed_mean_min": 272.5022091534,
+  "training_seed_mean_max": 282.015925777946,
+  "fresh_replications_mean": 276.4035211303961,
+  "cluster_bootstrap_mean_ci95": [
+    273.86407372455153,
+    279.3484826011866
+  ],
+  "main_episode_bootstrap_mean_ci95": [
+    270.7994006284789,
+    279.9192174422657
+  ],
+  "uncertainty": "Cluster interval resamples five training runs on the fixed test panel; main interval resamples episodes for the submitted policy. Neither tests shifted spawn positions or changed physics."
+}

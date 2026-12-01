@@ -1,0 +1,23 @@
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}
+robustness_seed123: 50,000 steps | 437 episodes | training100 -51.4 | validation -163.3 | 8s
+robustness_seed123: 100,000 steps | 534 episodes | training100 -55.8 | validation -46.2 | 43s
+robustness_seed123: 150,000 steps | 587 episodes | training100 -45.2 | validation -231.8 | 87s
+robustness_seed123: 200,000 steps | 679 episodes | training100 85.8 | validation 141.1 | 120s
+robustness_seed123: 250,000 steps | 745 episodes | training100 170.5 | validation 265.1 | 142s
+robustness_seed123: 300,000 steps | 821 episodes | training100 197.6 | validation 251.2 | 170s
+robustness_seed123: 350,000 steps | 917 episodes | training100 232.7 | validation 266.5 | 190s
+robustness_seed123: 400,000 steps | 1048 episodes | training100 220.4 | validation 275.8 | 207s
+robustness_seed123: 450,000 steps | 1216 episodes | training100 237.0 | validation 273.7 | 223s
+robustness_seed123: 500,000 steps | 1401 episodes | training100 234.6 | validation 278.4 | 236s
+robustness_seed123: 550,000 steps | 1620 episodes | training100 229.4 | validation 256.8 | 249s
+robustness_seed123: 600,000 steps | 1809 episodes | training100 272.7 | validation 284.9 | 262s
+robustness_seed123: 650,000 steps | 2007 episodes | training100 272.6 | validation 284.3 | 275s
+robustness_seed123: 700,000 steps | 2197 episodes | training100 225.3 | validation 161.6 | 296s
+robustness_seed123: 750,000 steps | 2405 episodes | training100 276.0 | validation 261.3 | 308s
+robustness_seed123: 800,000 steps | 2644 episodes | training100 263.6 | validation 286.0 | 320s
+robustness_seed123: 850,000 steps | 2883 episodes | training100 244.9 | validation 291.3 | 334s
+robustness_seed123: 900,000 steps | 3128 episodes | training100 274.3 | validation 286.2 | 347s
+robustness_seed123: 950,000 steps | 3359 episodes | training100 269.2 | validation 291.1 | 359s
+robustness_seed123: 1,000,000 steps | 3596 episodes | training100 265.6 | validation 283.6 | 371s
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}

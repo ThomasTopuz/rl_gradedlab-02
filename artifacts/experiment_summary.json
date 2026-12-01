@@ -3,14 +3,14 @@
     {
       "name": "pilot_lr0005",
       "best_validation": -44.562063662023455,
-      "elapsed_seconds": 48.68641879101051,
+      "elapsed_seconds": 52.326369749964215,
       "episodes": 317,
       "steps": 100000
     },
     {
       "name": "pilot_lr001",
       "best_validation": -7.954962820687112,
-      "elapsed_seconds": 51.619344707985874,
+      "elapsed_seconds": 53.67832045792602,
       "episodes": 311,
       "steps": 100000
     }
@@ -19,7 +19,7 @@
     {
       "name": "tune_explore100000",
       "best_validation": 272.2008470824021,
-      "elapsed_seconds": 171.047772291,
+      "elapsed_seconds": 188.75089462497272,
       "episodes": 1020,
       "steps": 400000,
       "parameter": "exploration_steps",
@@ -28,7 +28,7 @@
     {
       "name": "tune_explore250000",
       "best_validation": 234.2594529216025,
-      "elapsed_seconds": 151.27066395798465,
+      "elapsed_seconds": 170.6367891660193,
       "episodes": 1786,
       "steps": 400000,
       "parameter": "exploration_steps",
@@ -37,7 +37,7 @@
     {
       "name": "tune_target1000",
       "best_validation": 275.50758319982884,
-      "elapsed_seconds": 183.92986754199956,
+      "elapsed_seconds": 210.49228966701776,
       "episodes": 942,
       "steps": 400000,
       "parameter": "target_interval",
@@ -46,7 +46,7 @@
     {
       "name": "tune_explore100000",
       "best_validation": 272.2008470824021,
-      "elapsed_seconds": 171.047772291,
+      "elapsed_seconds": 188.75089462497272,
       "episodes": 1020,
       "steps": 400000,
       "parameter": "target_interval",
@@ -56,7 +56,7 @@
   "training": {
     "name": "main",
     "best_validation": 283.3529664855956,
-    "elapsed_seconds": 321.74100120802177,
+    "elapsed_seconds": 381.0506728339242,
     "episodes": 3101,
     "steps": 1000000
   },

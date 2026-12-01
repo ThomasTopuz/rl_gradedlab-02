@@ -1,0 +1,23 @@
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}
+robustness_seed31415: 50,000 steps | 409 episodes | training100 -55.2 | validation -165.9 | 9s
+robustness_seed31415: 100,000 steps | 496 episodes | training100 -62.2 | validation -12.6 | 43s
+robustness_seed31415: 150,000 steps | 549 episodes | training100 -47.3 | validation -0.3 | 88s
+robustness_seed31415: 200,000 steps | 613 episodes | training100 38.0 | validation 156.4 | 131s
+robustness_seed31415: 250,000 steps | 693 episodes | training100 94.0 | validation 98.2 | 160s
+robustness_seed31415: 300,000 steps | 758 episodes | training100 144.1 | validation 260.9 | 189s
+robustness_seed31415: 350,000 steps | 846 episodes | training100 204.5 | validation 267.2 | 211s
+robustness_seed31415: 400,000 steps | 953 episodes | training100 223.2 | validation 274.0 | 231s
+robustness_seed31415: 450,000 steps | 1067 episodes | training100 235.5 | validation 154.9 | 249s
+robustness_seed31415: 500,000 steps | 1223 episodes | training100 264.0 | validation 281.4 | 264s
+robustness_seed31415: 550,000 steps | 1397 episodes | training100 260.8 | validation 256.8 | 280s
+robustness_seed31415: 600,000 steps | 1558 episodes | training100 234.6 | validation 224.5 | 301s
+robustness_seed31415: 650,000 steps | 1768 episodes | training100 263.6 | validation 231.6 | 315s
+robustness_seed31415: 700,000 steps | 1968 episodes | training100 277.6 | validation 279.5 | 330s
+robustness_seed31415: 750,000 steps | 2176 episodes | training100 275.8 | validation 238.2 | 347s
+robustness_seed31415: 800,000 steps | 2414 episodes | training100 228.2 | validation 284.8 | 358s
+robustness_seed31415: 850,000 steps | 2657 episodes | training100 240.7 | validation 271.9 | 371s
+robustness_seed31415: 900,000 steps | 2899 episodes | training100 253.6 | validation 287.9 | 383s
+robustness_seed31415: 950,000 steps | 3141 episodes | training100 276.2 | validation 145.3 | 393s
+robustness_seed31415: 1,000,000 steps | 3386 episodes | training100 274.5 | validation 259.1 | 403s
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}

@@ -1,8 +1,8 @@
 {
   "mean_reward": 248.27201608418287,
   "sample_std": 80.9024164367574,
-  "ci95_low": 190.39791794139643,
-  "ci95_high": 306.1461142269693,
+  "ci95_low": 190.39791377789757,
+  "ci95_high": 306.1461183904682,
   "min_reward": 53.33075052995903,
   "max_reward": 309.4033233822296,
   "median_reward": 277.85703633246743,
@@ -10,9 +10,31 @@
   "mean_episode_length": 281.0,
   "truncated_episodes": 1,
   "first_training_100_mean_ge200_episode": 996,
+  "first_training_100_mean_ge200_step": 426096,
+  "final_training_100_mean": 266.27446689,
   "selected_checkpoint_step": 850000,
   "selected_checkpoint_validation_mean": 283.3529664855956,
   "training_episodes": 3101,
   "total_transitions": 1000000,
-  "loss": "MSE"
+  "loss": "MSE",
+  "evaluation_seeds": [
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009
+  ],
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004
+  ],
+  "evaluation_epsilon": 0.0
 }

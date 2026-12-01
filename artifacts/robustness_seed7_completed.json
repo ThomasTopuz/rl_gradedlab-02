@@ -1,0 +1,7 @@
+{
+  "name": "robustness_seed7",
+  "best_validation": 286.86539330089715,
+  "elapsed_seconds": 436.50766150001436,
+  "episodes": 2984,
+  "steps": 1000000
+}

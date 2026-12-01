@@ -1,0 +1,20 @@
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'cpu'}
+Implementation checks passed (including numerical Bellman targets).
+Verified pilot_lr0005: saved best and final validation scores reproduce.
+Verified pilot_lr001: saved best and final validation scores reproduce.
+Verified tune_explore100000: saved best and final validation scores reproduce.
+Verified tune_explore250000: saved best and final validation scores reproduce.
+Verified tune_target1000: saved best and final validation scores reproduce.
+Verified main: saved best and final validation scores reproduce.
+{
+  "passed": true,
+  "checks": [
+    "Interface, replay, optimizer, target isolation, numerical DQN/Double DQN targets and time limits",
+    "All six runs: configs, episode logs, exploration schedules, losses, best/final checkpoint validation",
+    "Main run repeats the selected target trial through 400,000 transitions",
+    "Ten held-out episodes reproduce; statistics, interval, threshold crossing and checkpoint selection agree",
+    "Five training seeds / 1,000 fresh episodes: raw statistics, checkpoint hashes, validation selection, bootstrap intervals and 15 replayed test episodes agree",
+    "All three video returns, lengths, terminal flags and frame counts agree with saved policies"
+  ],
+  "command": "python verify_results.py"
+}
