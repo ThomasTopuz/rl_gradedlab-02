@@ -1,0 +1,2053 @@
+trial: 4,000 transitions | training100 -197.3 | validation -318.0 | 1s
+trial: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+trial: 12,000 transitions | training100 -274.3 | validation -177.7 | 5s
+trial: 16,000 transitions | training100 -276.5 | validation -316.9 | 9s
+[32m[I 2026-12-01 16:21:57,294][0m Trial 0 finished with value: -270.8848269059593 and parameters: {'n_hidden_layers': 2, 'hidden_size': 128, 'learning_rate': 0.0005, 'beta1': 0.9, 'one_minus_beta2': 0.001, 'one_minus_gamma': 0.01, 'target_interval': 2000, 'buffer_size': 100000, 'batch_size': 128, 'train_every': 4, 'exploration_fraction': 0.25, 'epsilon_end': 0.05}. Best is trial 0 with value: -270.8848269059593.[0m
+trial: 4,000 transitions | training100 -436.3 | validation -489.3 | 1s
+trial: 8,000 transitions | training100 -524.9 | validation -489.3 | 1s
+trial: 12,000 transitions | training100 -528.5 | validation -568.0 | 2s
+trial: 16,000 transitions | training100 -353.5 | validation -191.5 | 4s
+[32m[I 2026-12-01 16:22:01,239][0m Trial 1 finished with value: -416.2906320042637 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.00015958237752949756, 'beta1': 0.8280790136605165, 'one_minus_beta2': 0.0001434715951720141, 'one_minus_gamma': 0.029621516588303493, 'target_interval': 10000, 'buffer_size': 50000, 'batch_size': 256, 'train_every': 8, 'exploration_fraction': 0.18146509184084816, 'epsilon_end': 0.026969628335735185}. Best is trial 0 with value: -270.8848269059593.[0m
+{
+  "completed_trials": 2,
+  "attempted_trials": 2,
+  "best_trial": 0,
+  "best_objective": -270.8848269059593,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 16000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 4000
+  },
+  "baseline_trial": 0,
+  "baseline_objective": -270.8848269059593,
+  "improvement_over_original": 0.0
+}
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[32m[I 2026-12-01 16:22:02,092][0m Using an existing study with `study_name='smoke_only'` instead of creating a new one.[0m
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[32m[I 2026-12-01 16:22:02,290][0m Using an existing study with `study_name='smoke_only'` instead of creating a new one.[0m
+{
+  "completed_trials": 2,
+  "attempted_trials": 2,
+  "best_trial": 0,
+  "best_objective": -270.8848269059593,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 16000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 4000
+  },
+  "baseline_trial": 0,
+  "baseline_objective": -270.8848269059593,
+  "improvement_over_original": 0.0
+}
+pruned: 4,000 transitions | training100 -197.3 | validation -318.0 | 0s
+pruned: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+pruned: 12,000 transitions | training100 -274.3 | validation -177.7 | 2s
+run: 4,000 transitions | training100 -197.3 | validation -318.0 | 0s
+run: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+run: 12,000 transitions | training100 -274.3 | validation -177.7 | 2s
+run: 16,000 transitions | training100 -276.5 | validation -316.9 | 6s
+run: 4,000 transitions | training100 -347.0 | validation -491.4 | 1s
+run: 8,000 transitions | training100 -453.8 | validation -491.4 | 1s
+run: 12,000 transitions | training100 -463.3 | validation -101.0 | 4s
+run: 16,000 transitions | training100 -402.7 | validation -166.2 | 8s
+run: 4,000 transitions | training100 -271.8 | validation -576.0 | 1s
+run: 8,000 transitions | training100 -487.9 | validation -576.0 | 1s
+run: 12,000 transitions | training100 -498.3 | validation -115.6 | 4s
+run: 16,000 transitions | training100 -503.6 | validation -303.7 | 7s
+run: 4,000 transitions | training100 -240.3 | validation -602.5 | 1s
+run: 8,000 transitions | training100 -375.9 | validation -602.5 | 1s
+run: 12,000 transitions | training100 -398.4 | validation -152.4 | 4s
+run: 16,000 transitions | training100 -395.7 | validation -164.3 | 8s
+run: 4,000 transitions | training100 -365.5 | validation -564.4 | 0s
+run: 8,000 transitions | training100 -450.3 | validation -564.4 | 1s
+run: 12,000 transitions | training100 -481.4 | validation -415.3 | 2s
+run: 16,000 transitions | training100 -445.9 | validation -203.7 | 6s
+run: 4,000 transitions | training100 -436.3 | validation -489.3 | 0s
+run: 8,000 transitions | training100 -524.9 | validation -489.3 | 1s
+run: 12,000 transitions | training100 -528.5 | validation -568.0 | 2s
+run: 16,000 transitions | training100 -353.5 | validation -191.5 | 3s
+run: 4,000 transitions | training100 -339.0 | validation -442.9 | 0s
+run: 8,000 transitions | training100 -386.1 | validation -442.9 | 1s
+run: 12,000 transitions | training100 -422.1 | validation -199.3 | 2s
+run: 16,000 transitions | training100 -324.8 | validation -81.1 | 3s
+run: 4,000 transitions | training100 -304.6 | validation -268.1 | 0s
+run: 8,000 transitions | training100 -321.0 | validation -268.1 | 1s
+run: 12,000 transitions | training100 -337.6 | validation -428.4 | 4s
+run: 16,000 transitions | training100 -353.4 | validation -139.9 | 5s
+run: 4,000 transitions | training100 -170.2 | validation -60.0 | 0s
+run: 8,000 transitions | training100 -152.7 | validation -60.0 | 1s
+run: 12,000 transitions | training100 -180.3 | validation -493.5 | 1s
+run: 16,000 transitions | training100 -246.6 | validation -168.4 | 3s
+run: 4,000 transitions | training100 -146.4 | validation -60.0 | 0s
+run: 8,000 transitions | training100 -140.8 | validation -60.0 | 1s
+run: 12,000 transitions | training100 -135.8 | validation -1009.2 | 2s
+run: 16,000 transitions | training100 -285.7 | validation -57.6 | 3s
+=== CELL START 2026-12-01T16:30:27.339548+01:00 ===
+Full text log: /Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna.log
+=== SMOKE TEST START ===
+Implementation checks passed (including numerical Bellman targets).
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 16:30:27,476] INFO A new study created in RDB with name: smoke_only
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+trial: 4,000 transitions | training100 -197.3 | validation -318.0 | 0s
+trial: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+trial: 12,000 transitions | training100 -274.3 | validation -177.7 | 4s
+trial: 16,000 transitions | training100 -276.5 | validation -316.9 | 8s
+[2026-12-01 16:30:35,987] INFO Trial 0 finished with value: -270.8848269059593 and parameters: {'n_hidden_layers': 2, 'hidden_size': 128, 'learning_rate': 0.0005, 'beta1': 0.9, 'one_minus_beta2': 0.001, 'one_minus_gamma': 0.01, 'target_interval': 2000, 'buffer_size': 100000, 'batch_size': 128, 'train_every': 4, 'exploration_fraction': 0.25, 'epsilon_end': 0.05}. Best is trial 0 with value: -270.8848269059593.
+trial: 4,000 transitions | training100 -436.3 | validation -489.3 | 1s
+trial: 8,000 transitions | training100 -524.9 | validation -489.3 | 1s
+trial: 12,000 transitions | training100 -528.5 | validation -568.0 | 2s
+trial: 16,000 transitions | training100 -353.5 | validation -191.5 | 4s
+[2026-12-01 16:30:40,222] INFO Trial 1 finished with value: -416.2906320042637 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.00015958237752949756, 'beta1': 0.8280790136605165, 'one_minus_beta2': 0.0001434715951720141, 'one_minus_gamma': 0.029621516588303493, 'target_interval': 10000, 'buffer_size': 50000, 'batch_size': 256, 'train_every': 8, 'exploration_fraction': 0.18146509184084816, 'epsilon_end': 0.026969628335735185}. Best is trial 0 with value: -270.8848269059593.
+{
+  "completed_trials": 2,
+  "attempted_trials": 2,
+  "best_trial": 0,
+  "best_objective": -270.8848269059593,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 16000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 4000
+  },
+  "baseline_trial": 0,
+  "baseline_objective": -270.8848269059593,
+  "improvement_over_original": 0.0
+}
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 16:30:41,134] INFO Using an existing study with `study_name='smoke_only'` instead of creating a new one.
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+{
+  "completed_trials": 2,
+  "attempted_trials": 2,
+  "best_trial": 0,
+  "best_objective": -270.8848269059593,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 16000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 4000
+  },
+  "baseline_trial": 0,
+  "baseline_objective": -270.8848269059593,
+  "improvement_over_original": 0.0
+}
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 16:30:41,363] INFO Using an existing study with `study_name='smoke_only'` instead of creating a new one.
+pruned: 4,000 transitions | training100 -197.3 | validation -318.0 | 1s
+pruned: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+pruned: 12,000 transitions | training100 -274.3 | validation -177.7 | 3s
+run: 4,000 transitions | training100 -197.3 | validation -318.0 | 1s
+run: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+run: 12,000 transitions | training100 -274.3 | validation -177.7 | 3s
+run: 16,000 transitions | training100 -276.5 | validation -316.9 | 7s
+run: 4,000 transitions | training100 -347.0 | validation -491.4 | 0s
+run: 8,000 transitions | training100 -453.8 | validation -491.4 | 1s
+run: 12,000 transitions | training100 -463.3 | validation -101.0 | 2s
+run: 16,000 transitions | training100 -402.7 | validation -166.2 | 5s
+run: 4,000 transitions | training100 -271.8 | validation -576.0 | 0s
+run: 8,000 transitions | training100 -487.9 | validation -576.0 | 1s
+run: 12,000 transitions | training100 -498.3 | validation -115.6 | 3s
+run: 16,000 transitions | training100 -503.6 | validation -303.7 | 7s
+run: 4,000 transitions | training100 -240.3 | validation -602.5 | 1s
+run: 8,000 transitions | training100 -375.9 | validation -602.5 | 1s
+run: 12,000 transitions | training100 -398.4 | validation -152.4 | 4s
+run: 16,000 transitions | training100 -395.7 | validation -164.3 | 7s
+run: 4,000 transitions | training100 -365.5 | validation -564.4 | 0s
+run: 8,000 transitions | training100 -450.3 | validation -564.4 | 1s
+run: 12,000 transitions | training100 -481.4 | validation -415.3 | 2s
+run: 16,000 transitions | training100 -445.9 | validation -203.7 | 6s
+run: 4,000 transitions | training100 -436.3 | validation -489.3 | 0s
+run: 8,000 transitions | training100 -524.9 | validation -489.3 | 1s
+run: 12,000 transitions | training100 -528.5 | validation -568.0 | 2s
+run: 16,000 transitions | training100 -353.5 | validation -191.5 | 3s
+run: 4,000 transitions | training100 -339.0 | validation -442.9 | 0s
+run: 8,000 transitions | training100 -386.1 | validation -442.9 | 1s
+run: 12,000 transitions | training100 -422.1 | validation -199.3 | 2s
+run: 16,000 transitions | training100 -324.8 | validation -81.1 | 5s
+run: 4,000 transitions | training100 -304.6 | validation -268.1 | 0s
+run: 8,000 transitions | training100 -321.0 | validation -268.1 | 1s
+run: 12,000 transitions | training100 -337.6 | validation -428.4 | 2s
+run: 16,000 transitions | training100 -353.4 | validation -139.9 | 4s
+run: 4,000 transitions | training100 -170.2 | validation -60.0 | 0s
+run: 8,000 transitions | training100 -152.7 | validation -60.0 | 1s
+run: 12,000 transitions | training100 -180.3 | validation -493.5 | 1s
+run: 16,000 transitions | training100 -246.6 | validation -168.4 | 3s
+run: 4,000 transitions | training100 -146.4 | validation -60.0 | 0s
+run: 8,000 transitions | training100 -140.8 | validation -60.0 | 1s
+run: 12,000 transitions | training100 -135.8 | validation -1009.2 | 1s
+run: 16,000 transitions | training100 -285.7 | validation -57.6 | 3s
+Held-out return: -138.39 +/- 22.25 (sample SD)
+95% t interval: [-154.30, -122.47]
+{
+  "mean_reward": -138.3851208858664,
+  "sample_std": 22.250757700606222,
+  "ci95_low": -154.30235406967245,
+  "ci95_high": -122.46788770206037,
+  "min_reward": -175.05543483228382,
+  "max_reward": -97.2459751767255,
+  "median_reward": -137.58985049487467,
+  "fraction_ge_200": 0.0,
+  "mean_episode_length": 69.6,
+  "truncated_episodes": 0,
+  "first_training_100_mean_ge200_episode": null,
+  "first_training_100_mean_ge200_step": null,
+  "final_training_100_mean": -285.68807212,
+  "selected_checkpoint_step": 16000,
+  "selected_checkpoint_validation_mean": -57.647402039446746,
+  "training_episodes": 199,
+  "total_transitions": 16000,
+  "loss": "MSE",
+  "evaluation_seeds": [
+    70010,
+    70011,
+    70012,
+    70013,
+    70014,
+    70015,
+    70016,
+    70017,
+    70018,
+    70019
+  ],
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "evaluation_epsilon": 0.0
+}
+Paired optimized-minus-original return: 33.92623136935017
+Video seed 30001: return -300.57, 91 steps
+Aggregate metrics: {'optimized': {'episodes': 10, 'mean_reward': -80.73926951898618, 'sample_std': 90.62799475653235, 'min_reward': -184.35358556406706, 'median_reward': -120.9958763449315, 'p10_reward': -173.98816114384877, 'max_reward': 59.904382629097995, 'fraction_ge_200': 0.0, 'negative_return_episodes': 8, 'truncated_episodes': 0, 'mean_episode_length': 58.4}, 'original': {'episodes': 10, 'mean_reward': -217.58804754182742, 'sample_std': 143.88764431448766, 'min_reward': -570.1954326810643, 'median_reward': -190.52517178965368, 'p10_reward': -303.64932500568017, 'max_reward': -79.2294343748866, 'fraction_ge_200': 0.0, 'negative_return_episodes': 10, 'truncated_episodes': 3, 'mean_episode_length': 406.9}}
+Training-run uncertainty: {'original': {'training_seed_mean_sd': 85.3311212132481, 'cluster_bootstrap_mean_ci95': [-289.11903491742106, -155.16198307759697]}, 'optimized': {'training_seed_mean_sd': 47.29035552611419, 'cluster_bootstrap_mean_ci95': [-116.7536212233938, -44.72491781457855]}}
+Paired optimized-minus-original return: 136.84877802284126
+Action shapes: states (4, 8), actions (4,), next_states (4, 8); four step outputs.
+{
+  "passed": true,
+  "experiment": "SMOKE ONLY, not the full optimization",
+  "device": "mps",
+  "trials": 2,
+  "trial_steps": 16000,
+  "validation_seeds": [
+    10000,
+    10001
+  ],
+  "confirmation_steps": 16000,
+  "confirmation_training_seeds": [
+    42,
+    7,
+    123,
+    2026,
+    31415
+  ],
+  "checks": [
+    "Existing replay, optimizer, Bellman target and timeout checks",
+    "1/2/3-layer checkpoint round trips, Adam betas, fractional schedule, legacy loading",
+    "Two real Optuna trials: original first, 12 distributions, actual learning, transition schedules, last-three objective and SQLite resume",
+    "All five requested visualizations export as standalone HTML",
+    "Exploration-aware pruning guard and persistence of pruned trial logs/checkpoints",
+    "Multi-seed full-stage wiring, validation-only selection, paired fresh-environment test and cached confirmation",
+    "Actual notebook evaluation, plots, robustness, three-page report, inference and all three videos"
+  ],
+  "trial_objectives": [
+    -270.8848269059593,
+    -416.2906320042637
+  ],
+  "source_sha256": "84e6ab28fac67154b3c1938563e612c97b24f481cbcda3177f378e62d93aaeca"
+}
+=== SMOKE TEST PASSED ===
+=== REAL OPTUNA SEARCH START: double_dqn_tpe_v1 ===
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 16:31:53,340] INFO Using an existing study with `study_name='double_dqn_tpe_v1'` instead of creating a new one.
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+trial: 50,000 transitions | training100 -68.2 | validation -158.4 | 34s
+trial: 100,000 transitions | training100 -76.1 | validation -38.1 | 103s
+trial: 150,000 transitions | training100 -61.8 | validation -18.4 | 181s
+trial: 200,000 transitions | training100 -27.6 | validation -23.4 | 254s
+trial: 250,000 transitions | training100 -10.0 | validation -18.2 | 330s
+trial: 300,000 transitions | training100 0.7 | validation -14.8 | 402s
+trial: 350,000 transitions | training100 56.5 | validation 61.6 | 462s
+trial: 400,000 transitions | training100 189.5 | validation 173.1 | 508s
+[2026-12-01 16:40:21,468] INFO Trial 1 finished with value: 73.32035018164963 and parameters: {'n_hidden_layers': 2, 'hidden_size': 128, 'learning_rate': 0.0005, 'beta1': 0.9, 'one_minus_beta2': 0.001, 'one_minus_gamma': 0.01, 'target_interval': 2000, 'buffer_size': 100000, 'batch_size': 128, 'train_every': 4, 'exploration_fraction': 0.25, 'epsilon_end': 0.05}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -140.6 | validation -158.1 | 22s
+trial: 100,000 transitions | training100 -110.4 | validation -64.9 | 76s
+trial: 150,000 transitions | training100 -32.8 | validation 64.4 | 119s
+trial: 200,000 transitions | training100 25.8 | validation -9.0 | 161s
+trial: 250,000 transitions | training100 52.9 | validation 35.8 | 209s
+trial: 300,000 transitions | training100 78.4 | validation 27.2 | 263s
+trial: 350,000 transitions | training100 21.4 | validation 30.6 | 323s
+trial: 400,000 transitions | training100 -0.3 | validation -24.6 | 389s
+[2026-12-01 16:46:51,002] INFO Trial 2 finished with value: 11.07748227836987 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.00015958237752949756, 'beta1': 0.8280790136605165, 'one_minus_beta2': 0.0001434715951720141, 'one_minus_gamma': 0.029621516588303493, 'target_interval': 10000, 'buffer_size': 50000, 'batch_size': 256, 'train_every': 8, 'exploration_fraction': 0.18146509184084816, 'epsilon_end': 0.026969628335735185}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -98.1 | validation -64.8 | 36s
+trial: 100,000 transitions | training100 -78.0 | validation -124.5 | 112s
+trial: 150,000 transitions | training100 -107.2 | validation -89.1 | 187s
+trial: 200,000 transitions | training100 -126.1 | validation -138.2 | 243s
+trial: 250,000 transitions | training100 -132.7 | validation -93.1 | 311s
+trial: 300,000 transitions | training100 -63.0 | validation 21.0 | 383s
+trial: 350,000 transitions | training100 -1.2 | validation -24.8 | 457s
+trial: 400,000 transitions | training100 -1.2 | validation 26.5 | 525s
+[2026-12-01 16:55:36,574] INFO Trial 3 finished with value: 7.552357202470788 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.0005898602410432696, 'beta1': 0.8083610742895996, 'one_minus_beta2': 0.004362599362560562, 'one_minus_gamma': 0.001948567125127258, 'target_interval': 5000, 'buffer_size': 250000, 'batch_size': 256, 'train_every': 4, 'exploration_fraction': 0.19026998424023495, 'epsilon_end': 0.04089285700048085}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -120.0 | validation -117.9 | 19s
+[2026-12-01 16:56:00,037] WARNING Trial 4 failed with parameters: {'n_hidden_layers': 2, 'hidden_size': 128, 'learning_rate': 0.0016684619386293468, 'beta1': 0.9610689230769768, 'one_minus_beta2': 0.004108791545324082, 'one_minus_gamma': 0.036832964384234196, 'target_interval': 10000, 'buffer_size': 250000, 'batch_size': 256, 'train_every': 16, 'exploration_fraction': 0.39751014618349584, 'epsilon_end': 0.017128044242493735} because of the following error: KeyboardInterrupt().
+Traceback (most recent call last):
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/optuna/study/_optimize.py", line 210, in _run_trial
+    value_or_values = func(trial)
+                      ^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py", line 108, in objective
+    result = scope["train"](config, "trial", output_dir=directory,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/5v/fh7jthbs2731s8l3pvlmp7cc0000gn/T/ipykernel_66154/4004779664.py", line 183, in train
+    next_states, rewards, dones, infos = env.step(actions)
+                                         ^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 171, in step
+    return self.step_wait()
+           ^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 57, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/time_limit.py", line 57, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/order_enforcing.py", line 56, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/env_checker.py", line 49, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/envs/box2d/lunar_lander.py", line 631, in step
+    self.world.Step(1.0 / FPS, 6 * 30, 2 * 30)
+KeyboardInterrupt
+[2026-12-01 16:56:00,042] WARNING Trial 4 failed with value None.
+{
+  "completed_trials": 3,
+  "attempted_trials": 5,
+  "best_trial": 1,
+  "best_objective": 73.32035018164963,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 400000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 50000
+  },
+  "baseline_trial": 1,
+  "baseline_objective": 73.32035018164963,
+  "improvement_over_original": 0.0
+}
+Traceback (most recent call last):
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_logging.py", line 41, in log_output
+    yield
+  File "/var/folders/5v/fh7jthbs2731s8l3pvlmp7cc0000gn/T/ipykernel_66154/1410653687.py", line 34, in <module>
+    study = hpo.run_search(globals(), SEARCH)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py", line 185, in run_search
+    study.optimize(make_objective(scope, settings), n_trials=max(0, settings.n_trials - finished),
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/optuna/study/study.py", line 503, in optimize
+    _optimize(
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/optuna/study/_optimize.py", line 68, in _optimize
+    _optimize_sequential(
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/optuna/study/_optimize.py", line 169, in _optimize_sequential
+    frozen_trial_id = _run_trial(study, func, catch)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/optuna/study/_optimize.py", line 267, in _run_trial
+    raise func_err
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/optuna/study/_optimize.py", line 210, in _run_trial
+    value_or_values = func(trial)
+                      ^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py", line 108, in objective
+    result = scope["train"](config, "trial", output_dir=directory,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/5v/fh7jthbs2731s8l3pvlmp7cc0000gn/T/ipykernel_66154/4004779664.py", line 183, in train
+    next_states, rewards, dones, infos = env.step(actions)
+                                         ^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 171, in step
+    return self.step_wait()
+           ^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 57, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/time_limit.py", line 57, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/order_enforcing.py", line 56, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/env_checker.py", line 49, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/envs/box2d/lunar_lander.py", line 631, in step
+    self.world.Step(1.0 / FPS, 6 * 30, 2 * 30)
+KeyboardInterrupt
+=== CELL STOPPED BEFORE COMPLETION ===
+
+=== CELL START 2026-12-01T21:17:04.980441+01:00 ===
+Full text log: /Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna.log
+=== SMOKE TEST START ===
+Implementation checks passed (including numerical Bellman targets).
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 21:17:05,554] INFO A new study created in RDB with name: smoke_only
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+trial: 4,000 transitions | training100 -197.3 | validation -318.0 | 1s
+trial: 8,000 transitions | training100 -211.9 | validation -318.0 | 2s
+trial: 12,000 transitions | training100 -274.3 | validation -177.7 | 4s
+trial: 16,000 transitions | training100 -276.5 | validation -316.9 | 7s
+[2026-12-01 21:17:13,090] INFO Trial 0 finished with value: -270.8848269059593 and parameters: {'n_hidden_layers': 2, 'hidden_size': 128, 'learning_rate': 0.0005, 'beta1': 0.9, 'one_minus_beta2': 0.001, 'one_minus_gamma': 0.01, 'target_interval': 2000, 'buffer_size': 100000, 'batch_size': 128, 'train_every': 4, 'exploration_fraction': 0.25, 'epsilon_end': 0.05}. Best is trial 0 with value: -270.8848269059593.
+trial: 4,000 transitions | training100 -436.3 | validation -489.3 | 0s
+trial: 8,000 transitions | training100 -524.9 | validation -489.3 | 1s
+trial: 12,000 transitions | training100 -528.5 | validation -568.0 | 2s
+trial: 16,000 transitions | training100 -353.5 | validation -191.5 | 3s
+[2026-12-01 21:17:17,483] INFO Trial 1 finished with value: -416.2906320042637 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.00015958237752949756, 'beta1': 0.8280790136605165, 'one_minus_beta2': 0.0001434715951720141, 'one_minus_gamma': 0.029621516588303493, 'target_interval': 10000, 'buffer_size': 50000, 'batch_size': 256, 'train_every': 8, 'exploration_fraction': 0.18146509184084816, 'epsilon_end': 0.026969628335735185}. Best is trial 0 with value: -270.8848269059593.
+{
+  "completed_trials": 2,
+  "attempted_trials": 2,
+  "best_trial": 0,
+  "best_objective": -270.8848269059593,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 16000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 4000
+  },
+  "baseline_trial": 0,
+  "baseline_objective": -270.8848269059593,
+  "improvement_over_original": 0.0
+}
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 21:17:18,274] INFO Using an existing study with `study_name='smoke_only'` instead of creating a new one.
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+{
+  "completed_trials": 2,
+  "attempted_trials": 2,
+  "best_trial": 0,
+  "best_objective": -270.8848269059593,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "one_minus_beta2": 0.001,
+    "one_minus_gamma": 0.01,
+    "target_interval": 2000,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "train_every": 4,
+    "exploration_fraction": 0.25,
+    "epsilon_end": 0.05
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 16000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 128,
+    "learning_rate": 0.0005,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "gamma": 0.99,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "exploration_fraction": 0.25,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 4000
+  },
+  "baseline_trial": 0,
+  "baseline_objective": -270.8848269059593,
+  "improvement_over_original": 0.0
+}
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 21:17:18,482] INFO Using an existing study with `study_name='smoke_only'` instead of creating a new one.
+pruned: 4,000 transitions | training100 -197.3 | validation -318.0 | 0s
+pruned: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+pruned: 12,000 transitions | training100 -274.3 | validation -177.7 | 2s
+run: 4,000 transitions | training100 -197.3 | validation -318.0 | 0s
+run: 8,000 transitions | training100 -211.9 | validation -318.0 | 1s
+run: 12,000 transitions | training100 -274.3 | validation -177.7 | 2s
+run: 16,000 transitions | training100 -276.5 | validation -316.9 | 5s
+run: 4,000 transitions | training100 -347.0 | validation -491.4 | 0s
+run: 8,000 transitions | training100 -453.8 | validation -491.4 | 1s
+run: 12,000 transitions | training100 -463.3 | validation -101.0 | 2s
+run: 16,000 transitions | training100 -402.7 | validation -166.2 | 5s
+run: 4,000 transitions | training100 -271.8 | validation -576.0 | 1s
+run: 8,000 transitions | training100 -487.9 | validation -576.0 | 1s
+run: 12,000 transitions | training100 -498.3 | validation -115.6 | 3s
+run: 16,000 transitions | training100 -503.6 | validation -303.7 | 6s
+run: 4,000 transitions | training100 -240.3 | validation -602.5 | 1s
+run: 8,000 transitions | training100 -375.9 | validation -602.5 | 1s
+run: 12,000 transitions | training100 -398.4 | validation -152.4 | 4s
+run: 16,000 transitions | training100 -395.7 | validation -164.3 | 7s
+run: 4,000 transitions | training100 -365.5 | validation -564.4 | 0s
+run: 8,000 transitions | training100 -450.3 | validation -564.4 | 1s
+run: 12,000 transitions | training100 -481.4 | validation -415.3 | 2s
+run: 16,000 transitions | training100 -445.9 | validation -203.7 | 6s
+run: 4,000 transitions | training100 -436.3 | validation -489.3 | 0s
+run: 8,000 transitions | training100 -524.9 | validation -489.3 | 1s
+run: 12,000 transitions | training100 -528.5 | validation -568.0 | 2s
+run: 16,000 transitions | training100 -353.5 | validation -191.5 | 3s
+run: 4,000 transitions | training100 -339.0 | validation -442.9 | 0s
+run: 8,000 transitions | training100 -386.1 | validation -442.9 | 1s
+run: 12,000 transitions | training100 -422.1 | validation -199.3 | 2s
+run: 16,000 transitions | training100 -324.8 | validation -81.1 | 3s
+run: 4,000 transitions | training100 -304.6 | validation -268.1 | 0s
+run: 8,000 transitions | training100 -321.0 | validation -268.1 | 1s
+run: 12,000 transitions | training100 -337.6 | validation -428.4 | 2s
+run: 16,000 transitions | training100 -353.4 | validation -139.9 | 5s
+run: 4,000 transitions | training100 -170.2 | validation -60.0 | 1s
+run: 8,000 transitions | training100 -152.7 | validation -60.0 | 1s
+run: 12,000 transitions | training100 -180.3 | validation -493.5 | 3s
+run: 16,000 transitions | training100 -246.6 | validation -168.4 | 6s
+run: 4,000 transitions | training100 -146.4 | validation -60.0 | 1s
+run: 8,000 transitions | training100 -140.8 | validation -60.0 | 1s
+run: 12,000 transitions | training100 -135.8 | validation -1009.2 | 3s
+run: 16,000 transitions | training100 -285.7 | validation -57.6 | 7s
+Held-out return: -138.39 +/- 22.25 (sample SD)
+95% t interval: [-154.30, -122.47]
+{
+  "mean_reward": -138.3851208858664,
+  "sample_std": 22.250757700606222,
+  "ci95_low": -154.30235406967245,
+  "ci95_high": -122.46788770206037,
+  "min_reward": -175.05543483228382,
+  "max_reward": -97.2459751767255,
+  "median_reward": -137.58985049487467,
+  "fraction_ge_200": 0.0,
+  "mean_episode_length": 69.6,
+  "truncated_episodes": 0,
+  "first_training_100_mean_ge200_episode": null,
+  "first_training_100_mean_ge200_step": null,
+  "final_training_100_mean": -285.68807212,
+  "selected_checkpoint_step": 16000,
+  "selected_checkpoint_validation_mean": -57.647402039446746,
+  "training_episodes": 199,
+  "total_transitions": 16000,
+  "loss": "MSE",
+  "evaluation_seeds": [
+    70010,
+    70011,
+    70012,
+    70013,
+    70014,
+    70015,
+    70016,
+    70017,
+    70018,
+    70019
+  ],
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "evaluation_epsilon": 0.0
+}
+Paired optimized-minus-original return: 33.92623136935017
+Video seed 30001: return -300.57, 91 steps
+Aggregate metrics: {'optimized': {'episodes': 10, 'mean_reward': -80.73926951898618, 'sample_std': 90.62799475653235, 'min_reward': -184.35358556406706, 'median_reward': -120.9958763449315, 'p10_reward': -173.98816114384877, 'max_reward': 59.904382629097995, 'fraction_ge_200': 0.0, 'negative_return_episodes': 8, 'truncated_episodes': 0, 'mean_episode_length': 58.4}, 'original': {'episodes': 10, 'mean_reward': -217.58804754182742, 'sample_std': 143.88764431448766, 'min_reward': -570.1954326810643, 'median_reward': -190.52517178965368, 'p10_reward': -303.64932500568017, 'max_reward': -79.2294343748866, 'fraction_ge_200': 0.0, 'negative_return_episodes': 10, 'truncated_episodes': 3, 'mean_episode_length': 406.9}}
+Training-run uncertainty: {'original': {'training_seed_mean_sd': 85.3311212132481, 'cluster_bootstrap_mean_ci95': [-289.11903491742106, -155.16198307759697]}, 'optimized': {'training_seed_mean_sd': 47.29035552611419, 'cluster_bootstrap_mean_ci95': [-116.7536212233938, -44.72491781457855]}}
+Paired optimized-minus-original return: 136.84877802284126
+Action shapes: states (4, 8), actions (4,), next_states (4, 8); four step outputs.
+{
+  "passed": true,
+  "experiment": "SMOKE ONLY, not the full optimization",
+  "device": "mps",
+  "trials": 2,
+  "trial_steps": 16000,
+  "validation_seeds": [
+    10000,
+    10001
+  ],
+  "confirmation_steps": 16000,
+  "confirmation_training_seeds": [
+    42,
+    7,
+    123,
+    2026,
+    31415
+  ],
+  "checks": [
+    "Existing replay, optimizer, Bellman target and timeout checks",
+    "1/2/3-layer checkpoint round trips, Adam betas, fractional schedule, legacy loading",
+    "Two real Optuna trials: original first, 12 distributions, actual learning, transition schedules, last-three objective and SQLite resume",
+    "All five requested visualizations export as standalone HTML",
+    "Exploration-aware pruning guard and persistence of pruned trial logs/checkpoints",
+    "Multi-seed full-stage wiring, validation-only selection, paired fresh-environment test and cached confirmation",
+    "Actual notebook evaluation, plots, robustness, three-page report, inference and all three videos"
+  ],
+  "trial_objectives": [
+    -270.8848269059593,
+    -416.2906320042637
+  ],
+  "source_sha256": "84e6ab28fac67154b3c1938563e612c97b24f481cbcda3177f378e62d93aaeca"
+}
+=== SMOKE TEST PASSED ===
+=== REAL OPTUNA SEARCH START: double_dqn_tpe_v1 ===
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:151: ExperimentalWarning: Argument ``heartbeat_interval`` is an experimental feature. The interface can change in the future.
+  storage = optuna.storages.RDBStorage(
+[2026-12-01 21:18:40,071] INFO Using an existing study with `study_name='double_dqn_tpe_v1'` instead of creating a new one.
+/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py:167: ExperimentalWarning: optuna.storages._heartbeat.fail_stale_trials is experimental (supported from v2.9.0). The interface can change in the future.
+  optuna.storages.fail_stale_trials(study)
+trial: 50,000 transitions | training100 -120.0 | validation -117.9 | 18s
+trial: 100,000 transitions | training100 -55.8 | validation -103.3 | 48s
+trial: 150,000 transitions | training100 -40.3 | validation -103.2 | 97s
+trial: 200,000 transitions | training100 -92.6 | validation -113.9 | 144s
+trial: 250,000 transitions | training100 -110.2 | validation -91.9 | 196s
+trial: 300,000 transitions | training100 -86.6 | validation -105.3 | 246s
+trial: 350,000 transitions | training100 -80.0 | validation -23.0 | 289s
+trial: 400,000 transitions | training100 -85.2 | validation -51.6 | 342s
+[2026-12-01 21:24:22,490] INFO Trial 5 finished with value: -59.94163758295519 and parameters: {'n_hidden_layers': 2, 'hidden_size': 128, 'learning_rate': 0.0016684619386293468, 'beta1': 0.9610689230769768, 'one_minus_beta2': 0.004108791545324082, 'one_minus_gamma': 0.036832964384234196, 'target_interval': 10000, 'buffer_size': 250000, 'batch_size': 256, 'train_every': 16, 'exploration_fraction': 0.39751014618349584, 'epsilon_end': 0.017128044242493735}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -114.4 | validation -315.9 | 23s
+trial: 100,000 transitions | training100 -67.2 | validation -123.8 | 53s
+trial: 150,000 transitions | training100 -99.8 | validation -129.2 | 107s
+trial: 200,000 transitions | training100 -120.9 | validation -101.0 | 181s
+trial: 250,000 transitions | training100 -94.0 | validation -80.2 | 238s
+trial: 300,000 transitions | training100 -85.1 | validation -70.5 | 298s
+trial: 350,000 transitions | training100 -77.9 | validation -97.2 | 354s
+trial: 400,000 transitions | training100 -90.4 | validation -80.8 | 410s
+[2026-12-01 21:31:12,401] INFO Trial 6 finished with value: -82.83304498458979 and parameters: {'n_hidden_layers': 1, 'hidden_size': 64, 'learning_rate': 0.0010079659367870735, 'beta1': 0.8133280373121363, 'one_minus_beta2': 0.0009278723835524702, 'one_minus_gamma': 0.0015734685129393676, 'target_interval': 1000, 'buffer_size': 250000, 'batch_size': 128, 'train_every': 8, 'exploration_fraction': 0.39693523097955247, 'epsilon_end': 0.038084537392208434}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -121.5 | validation -743.6 | 33s
+trial: 100,000 transitions | training100 -54.7 | validation -86.7 | 73s
+trial: 150,000 transitions | training100 -48.0 | validation -56.5 | 138s
+trial: 200,000 transitions | training100 -51.2 | validation -54.3 | 207s
+trial: 250,000 transitions | training100 -53.9 | validation -65.1 | 273s
+trial: 300,000 transitions | training100 -70.7 | validation -58.2 | 336s
+trial: 350,000 transitions | training100 -68.1 | validation -76.9 | 404s
+trial: 400,000 transitions | training100 -63.6 | validation -65.1 | 469s
+[2026-12-01 21:39:03,020] INFO Trial 7 finished with value: -66.73979459349043 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.00010987283063579414, 'beta1': 0.9145538740274805, 'one_minus_beta2': 0.0007054030995136237, 'one_minus_gamma': 0.007312171172786401, 'target_interval': 1000, 'buffer_size': 250000, 'batch_size': 128, 'train_every': 4, 'exploration_fraction': 0.45165154932049, 'epsilon_end': 0.04308396816904059}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -74.5 | validation -167.8 | 33s
+trial: 100,000 transitions | training100 -66.1 | validation -156.2 | 90s
+trial: 150,000 transitions | training100 -112.2 | validation -125.8 | 150s
+trial: 200,000 transitions | training100 -92.3 | validation -85.4 | 215s
+trial: 250,000 transitions | training100 -65.6 | validation -130.1 | 285s
+trial: 300,000 transitions | training100 -55.0 | validation -62.1 | 357s
+trial: 350,000 transitions | training100 -23.9 | validation 20.9 | 423s
+trial: 400,000 transitions | training100 14.0 | validation -3.2 | 485s
+[2026-12-01 21:47:08,400] INFO Trial 8 finished with value: -14.793181750600468 and parameters: {'n_hidden_layers': 3, 'hidden_size': 64, 'learning_rate': 0.00019794771074932348, 'beta1': 0.8768794019527262, 'one_minus_beta2': 0.016136053172804806, 'one_minus_gamma': 0.02899715852166589, 'target_interval': 2000, 'buffer_size': 250000, 'batch_size': 256, 'train_every': 4, 'exploration_fraction': 0.2737618276515735, 'epsilon_end': 0.02258709352990117}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -146.9 | validation -245.2 | 19s
+trial: 100,000 transitions | training100 -201.3 | validation -368.6 | 55s
+trial: 150,000 transitions | training100 -287.0 | validation -306.9 | 84s
+trial: 200,000 transitions | training100 -300.3 | validation -299.5 | 117s
+trial: 250,000 transitions | training100 -157.1 | validation -125.7 | 147s
+trial: 300,000 transitions | training100 -179.3 | validation -306.3 | 175s
+trial: 350,000 transitions | training100 -201.2 | validation -144.9 | 222s
+trial: 400,000 transitions | training100 -143.0 | validation -107.9 | 271s
+[2026-12-01 21:51:39,717] INFO Trial 9 finished with value: -186.3581604447829 and parameters: {'n_hidden_layers': 1, 'hidden_size': 128, 'learning_rate': 0.00011667435253419288, 'beta1': 0.8501563635625901, 'one_minus_beta2': 0.028273682852605925, 'one_minus_gamma': 0.0025527510672017357, 'target_interval': 5000, 'buffer_size': 100000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.19435102923728112, 'epsilon_end': 0.016571536957884478}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -137.4 | validation -29.5 | 55s
+trial: 100,000 transitions | training100 -81.5 | validation -127.7 | 139s
+trial: 150,000 transitions | training100 -76.4 | validation -107.3 | 222s
+trial: 200,000 transitions | training100 -77.9 | validation -40.0 | 306s
+trial: 250,000 transitions | training100 -43.5 | validation -10.5 | 387s
+trial: 300,000 transitions | training100 -16.5 | validation -4.9 | 475s
+trial: 350,000 transitions | training100 31.4 | validation 16.3 | 554s
+trial: 400,000 transitions | training100 83.4 | validation 45.6 | 631s
+[2026-12-01 22:02:10,691] INFO Trial 10 finished with value: 19.03135961751684 and parameters: {'n_hidden_layers': 1, 'hidden_size': 128, 'learning_rate': 0.00046371210105894666, 'beta1': 0.8407692395356289, 'one_minus_beta2': 0.00551190861981638, 'one_minus_gamma': 0.0019780776349405255, 'target_interval': 5000, 'buffer_size': 250000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.09189624551265464, 'epsilon_end': 0.11355535266877302}. Best is trial 1 with value: 73.32035018164963.
+trial: 50,000 transitions | training100 -112.1 | validation -180.3 | 34s
+trial: 100,000 transitions | training100 -58.9 | validation -111.6 | 85s
+trial: 150,000 transitions | training100 -55.1 | validation -94.7 | 155s
+trial: 200,000 transitions | training100 -57.1 | validation -63.7 | 221s
+trial: 250,000 transitions | training100 -14.4 | validation -21.4 | 279s
+trial: 300,000 transitions | training100 53.6 | validation 50.8 | 339s
+trial: 350,000 transitions | training100 114.4 | validation 137.5 | 398s
+trial: 400,000 transitions | training100 120.7 | validation 84.2 | 462s
+[2026-12-01 22:09:52,666] INFO Trial 11 finished with value: 90.854056437039 and parameters: {'n_hidden_layers': 3, 'hidden_size': 64, 'learning_rate': 0.0008800150788211342, 'beta1': 0.9614798467914638, 'one_minus_beta2': 0.024786753644700062, 'one_minus_gamma': 0.02113416820082883, 'target_interval': 10000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.37048064960639115, 'epsilon_end': 0.019011946259793}. Best is trial 11 with value: 90.854056437039.
+trial: 50,000 transitions | training100 -122.4 | validation -144.4 | 33s
+trial: 100,000 transitions | training100 -71.2 | validation -102.2 | 83s
+trial: 150,000 transitions | training100 -30.4 | validation -81.1 | 159s
+trial: 200,000 transitions | training100 -60.7 | validation -73.9 | 237s
+trial: 250,000 transitions | training100 -64.6 | validation -32.8 | 318s
+trial: 300,000 transitions | training100 -36.3 | validation -30.2 | 398s
+trial: 350,000 transitions | training100 -20.4 | validation -43.6 | 464s
+trial: 400,000 transitions | training100 -15.5 | validation 51.8 | 529s
+[2026-12-01 22:18:41,730] INFO Trial 12 finished with value: -7.336877346465859 and parameters: {'n_hidden_layers': 2, 'hidden_size': 64, 'learning_rate': 0.00020861196852130657, 'beta1': 0.9221686053465774, 'one_minus_beta2': 0.001510069816447486, 'one_minus_gamma': 0.009177223643777982, 'target_interval': 10000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.31565566943388035, 'epsilon_end': 0.07997428395201646}. Best is trial 11 with value: 90.854056437039.
+trial: 50,000 transitions | training100 -129.5 | validation -117.9 | 19s
+trial: 100,000 transitions | training100 -82.0 | validation -70.6 | 55s
+trial: 150,000 transitions | training100 -52.6 | validation -131.7 | 110s
+trial: 200,000 transitions | training100 -60.5 | validation -57.6 | 166s
+trial: 250,000 transitions | training100 -3.4 | validation -14.2 | 211s
+[2026-12-01 22:22:13,240] INFO Trial 13 pruned. Conservative median pruning at 250,000 transitions
+trial: 50,000 transitions | training100 -85.9 | validation -168.0 | 26s
+trial: 100,000 transitions | training100 -48.8 | validation -160.1 | 61s
+trial: 150,000 transitions | training100 14.6 | validation -88.4 | 113s
+trial: 200,000 transitions | training100 173.2 | validation 222.5 | 160s
+trial: 250,000 transitions | training100 214.7 | validation 141.0 | 204s
+trial: 300,000 transitions | training100 197.3 | validation 197.6 | 244s
+trial: 350,000 transitions | training100 186.4 | validation 176.7 | 282s
+trial: 400,000 transitions | training100 208.3 | validation 200.4 | 320s
+[2026-12-01 22:27:33,243] INFO Trial 14 finished with value: 191.5979198679357 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0009049166602552136, 'beta1': 0.9534166085037046, 'one_minus_beta2': 0.031604091621822955, 'one_minus_gamma': 0.01631411461538106, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.46776480217394917, 'epsilon_end': 0.013604374690898514}. Best is trial 14 with value: 191.5979198679357.
+trial: 50,000 transitions | training100 -73.9 | validation -221.8 | 24s
+trial: 100,000 transitions | training100 -37.8 | validation -59.1 | 61s
+trial: 150,000 transitions | training100 -24.1 | validation -18.4 | 125s
+trial: 200,000 transitions | training100 -18.7 | validation 39.6 | 192s
+trial: 250,000 transitions | training100 49.0 | validation 100.4 | 251s
+trial: 300,000 transitions | training100 222.6 | validation 251.9 | 291s
+trial: 350,000 transitions | training100 90.9 | validation 64.6 | 325s
+trial: 400,000 transitions | training100 200.5 | validation 70.3 | 363s
+[2026-12-01 22:33:36,834] INFO Trial 15 finished with value: 128.92878160693996 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001193393732945937, 'beta1': 0.9689876297119222, 'one_minus_beta2': 0.008521903294209937, 'one_minus_gamma': 0.008207584914775886, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.41003029438139177, 'epsilon_end': 0.026422459797489545}. Best is trial 14 with value: 191.5979198679357.
+trial: 50,000 transitions | training100 -93.0 | validation -128.2 | 15s
+trial: 100,000 transitions | training100 -45.6 | validation -81.6 | 35s
+trial: 150,000 transitions | training100 -51.2 | validation -127.0 | 74s
+trial: 200,000 transitions | training100 -47.9 | validation -45.9 | 122s
+trial: 250,000 transitions | training100 -29.2 | validation -19.3 | 172s
+trial: 300,000 transitions | training100 36.1 | validation 230.3 | 216s
+trial: 350,000 transitions | training100 230.0 | validation 195.6 | 243s
+trial: 400,000 transitions | training100 225.1 | validation 226.2 | 261s
+[2026-12-01 22:37:58,211] INFO Trial 16 finished with value: 217.36119964069465 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001329797537946991, 'beta1': 0.9601018718791089, 'one_minus_beta2': 0.03316336566126492, 'one_minus_gamma': 0.004373852875082074, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.45661722733677884, 'epsilon_end': 0.015377313703101542}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -115.3 | validation -100.9 | 16s
+trial: 100,000 transitions | training100 -66.7 | validation -64.1 | 41s
+trial: 150,000 transitions | training100 -41.1 | validation -44.9 | 89s
+trial: 200,000 transitions | training100 -29.0 | validation -30.2 | 140s
+trial: 250,000 transitions | training100 -24.3 | validation -12.7 | 189s
+trial: 300,000 transitions | training100 -19.7 | validation -15.9 | 238s
+trial: 350,000 transitions | training100 -6.9 | validation -8.0 | 287s
+trial: 400,000 transitions | training100 4.5 | validation 19.6 | 330s
+[2026-12-01 22:43:28,061] INFO Trial 17 finished with value: -1.4105388006345407 and parameters: {'n_hidden_layers': 1, 'hidden_size': 256, 'learning_rate': 0.0017150752425679587, 'beta1': 0.9376027829542835, 'one_minus_beta2': 0.027498552796040666, 'one_minus_gamma': 0.0046187515985163475, 'target_interval': 5000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.47045592325163915, 'epsilon_end': 0.01308967961584301}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -65.7 | validation -182.1 | 33s
+trial: 100,000 transitions | training100 -28.4 | validation -5.7 | 79s
+trial: 150,000 transitions | training100 46.0 | validation 241.3 | 134s
+trial: 200,000 transitions | training100 187.2 | validation 210.2 | 181s
+trial: 250,000 transitions | training100 222.3 | validation 153.1 | 229s
+trial: 300,000 transitions | training100 213.3 | validation 166.7 | 269s
+trial: 350,000 transitions | training100 93.9 | validation 36.3 | 307s
+trial: 400,000 transitions | training100 221.8 | validation -197.9 | 348s
+[2026-12-01 22:49:15,957] INFO Trial 18 finished with value: 1.6950952296303399 and parameters: {'n_hidden_layers': 3, 'hidden_size': 256, 'learning_rate': 0.0016246304786570428, 'beta1': 0.9131804707203408, 'one_minus_beta2': 0.014278674493033808, 'one_minus_gamma': 0.004271660879094241, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.34941686029812336, 'epsilon_end': 0.012211028061341844}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -105.2 | validation -144.9 | 18s
+trial: 100,000 transitions | training100 -49.3 | validation -131.0 | 36s
+trial: 150,000 transitions | training100 -52.0 | validation -34.1 | 83s
+trial: 200,000 transitions | training100 1.0 | validation -25.9 | 130s
+trial: 250,000 transitions | training100 6.0 | validation -57.4 | 176s
+trial: 300,000 transitions | training100 61.3 | validation 198.7 | 212s
+trial: 350,000 transitions | training100 217.4 | validation 150.1 | 239s
+trial: 400,000 transitions | training100 227.9 | validation 224.9 | 257s
+[2026-12-01 22:53:33,271] INFO Trial 19 finished with value: 191.25232694418727 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0009391416716530385, 'beta1': 0.9294213958533576, 'one_minus_beta2': 0.020498617879316835, 'one_minus_gamma': 0.01869102883386272, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.42182423281150494, 'epsilon_end': 0.017435527489092443}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -118.5 | validation -122.7 | 22s
+trial: 100,000 transitions | training100 -61.2 | validation -37.7 | 54s
+trial: 150,000 transitions | training100 -32.2 | validation -63.6 | 110s
+trial: 200,000 transitions | training100 -30.8 | validation -22.3 | 167s
+trial: 250,000 transitions | training100 -15.8 | validation 10.4 | 224s
+trial: 300,000 transitions | training100 -0.2 | validation 2.3 | 283s
+trial: 350,000 transitions | training100 -3.0 | validation -9.0 | 341s
+trial: 400,000 transitions | training100 4.3 | validation 113.9 | 398s
+[2026-12-01 23:00:11,108] INFO Trial 20 finished with value: 35.738721954455336 and parameters: {'n_hidden_layers': 1, 'hidden_size': 256, 'learning_rate': 0.0007310481248994762, 'beta1': 0.9524141186593337, 'one_minus_beta2': 0.012831345938080212, 'one_minus_gamma': 0.0021594618645901717, 'target_interval': 5000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 8, 'exploration_fraction': 0.42430252280480474, 'epsilon_end': 0.0239122962772698}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -88.7 | validation -188.5 | 27s
+trial: 100,000 transitions | training100 -39.9 | validation -177.4 | 62s
+trial: 150,000 transitions | training100 26.1 | validation 165.1 | 112s
+trial: 200,000 transitions | training100 149.3 | validation 145.5 | 159s
+trial: 250,000 transitions | training100 175.3 | validation 160.9 | 210s
+trial: 300,000 transitions | training100 150.9 | validation 137.9 | 259s
+trial: 350,000 transitions | training100 224.0 | validation 129.2 | 305s
+trial: 400,000 transitions | training100 213.1 | validation 159.4 | 347s
+[2026-12-01 23:05:57,954] INFO Trial 21 finished with value: 142.1761518018644 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0009780367160149152, 'beta1': 0.9674884842234167, 'one_minus_beta2': 0.0030195268769211765, 'one_minus_gamma': 0.02315548126851284, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.47068296504730744, 'epsilon_end': 0.013224475318173664}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -108.7 | validation -69.0 | 17s
+trial: 100,000 transitions | training100 -52.0 | validation -50.4 | 43s
+trial: 150,000 transitions | training100 -32.2 | validation -22.4 | 89s
+trial: 200,000 transitions | training100 -20.9 | validation -40.6 | 138s
+trial: 250,000 transitions | training100 -33.3 | validation -34.4 | 186s
+trial: 300,000 transitions | training100 -38.7 | validation -24.8 | 232s
+[2026-12-01 23:09:50,388] INFO Trial 22 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -105.0 | validation -124.8 | 11s
+trial: 100,000 transitions | training100 -57.1 | validation -5.9 | 43s
+trial: 150,000 transitions | training100 -16.1 | validation -90.1 | 90s
+trial: 200,000 transitions | training100 -7.9 | validation -11.4 | 140s
+trial: 250,000 transitions | training100 -5.1 | validation 75.9 | 187s
+trial: 300,000 transitions | training100 43.3 | validation 14.0 | 237s
+trial: 350,000 transitions | training100 82.5 | validation -9.6 | 280s
+trial: 400,000 transitions | training100 102.6 | validation 116.2 | 313s
+[2026-12-01 23:15:03,317] INFO Trial 23 finished with value: 40.21426556355252 and parameters: {'n_hidden_layers': 1, 'hidden_size': 256, 'learning_rate': 0.0019987407539758086, 'beta1': 0.9459734420145157, 'one_minus_beta2': 0.025834116903971915, 'one_minus_gamma': 0.015317343908004283, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.3743561078854181, 'epsilon_end': 0.019296808255737763}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -80.8 | validation -152.3 | 13s
+trial: 100,000 transitions | training100 -56.5 | validation -129.7 | 39s
+trial: 150,000 transitions | training100 -31.4 | validation -83.5 | 86s
+trial: 200,000 transitions | training100 -24.8 | validation -87.9 | 130s
+trial: 250,000 transitions | training100 -58.7 | validation -35.1 | 176s
+trial: 300,000 transitions | training100 -52.3 | validation -72.6 | 223s
+[2026-12-01 23:18:46,405] INFO Trial 24 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -100.2 | validation -105.4 | 22s
+trial: 100,000 transitions | training100 -51.7 | validation -83.3 | 53s
+trial: 150,000 transitions | training100 -46.6 | validation -9.3 | 108s
+trial: 200,000 transitions | training100 -31.8 | validation -40.0 | 159s
+trial: 250,000 transitions | training100 -27.4 | validation -32.1 | 210s
+trial: 300,000 transitions | training100 -33.2 | validation -6.9 | 261s
+[2026-12-01 23:23:08,140] INFO Trial 25 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -70.7 | validation -173.2 | 27s
+trial: 100,000 transitions | training100 -39.6 | validation 10.6 | 65s
+trial: 150,000 transitions | training100 -7.7 | validation 129.1 | 124s
+trial: 200,000 transitions | training100 157.5 | validation 98.2 | 170s
+trial: 250,000 transitions | training100 243.6 | validation 261.0 | 208s
+trial: 300,000 transitions | training100 275.4 | validation 154.6 | 245s
+trial: 350,000 transitions | training100 277.2 | validation 108.7 | 280s
+trial: 400,000 transitions | training100 164.2 | validation 124.4 | 312s
+[2026-12-01 23:28:20,080] INFO Trial 26 finished with value: 129.23617999152296 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0007629154843235475, 'beta1': 0.9708292099402035, 'one_minus_beta2': 0.03727877580806711, 'one_minus_gamma': 0.003013944961983982, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4256678599047973, 'epsilon_end': 0.010158122078314171}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -77.8 | validation -186.9 | 31s
+trial: 100,000 transitions | training100 -44.9 | validation 60.7 | 74s
+trial: 150,000 transitions | training100 22.7 | validation 78.5 | 125s
+trial: 200,000 transitions | training100 104.7 | validation -7.0 | 184s
+trial: 250,000 transitions | training100 192.4 | validation 71.9 | 229s
+trial: 300,000 transitions | training100 202.5 | validation 39.6 | 276s
+trial: 350,000 transitions | training100 113.2 | validation 160.8 | 323s
+trial: 400,000 transitions | training100 171.9 | validation 165.7 | 363s
+[2026-12-01 23:34:23,363] INFO Trial 27 finished with value: 122.05149559660651 and parameters: {'n_hidden_layers': 3, 'hidden_size': 256, 'learning_rate': 0.001774884122360859, 'beta1': 0.9176106373947153, 'one_minus_beta2': 0.029900905449353497, 'one_minus_gamma': 0.020885510914560843, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4431178736589678, 'epsilon_end': 0.015664079762813615}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -104.7 | validation -80.0 | 20s
+trial: 100,000 transitions | training100 -61.1 | validation -112.1 | 40s
+trial: 150,000 transitions | training100 -59.0 | validation -22.6 | 85s
+trial: 200,000 transitions | training100 -36.0 | validation -40.4 | 135s
+trial: 250,000 transitions | training100 -35.8 | validation -18.6 | 184s
+trial: 300,000 transitions | training100 -26.4 | validation -19.1 | 234s
+[2026-12-01 23:38:17,668] INFO Trial 28 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -113.2 | validation -50.8 | 18s
+trial: 100,000 transitions | training100 -42.5 | validation -148.0 | 39s
+trial: 150,000 transitions | training100 -24.5 | validation -42.1 | 86s
+trial: 200,000 transitions | training100 -29.0 | validation -37.6 | 136s
+trial: 250,000 transitions | training100 -46.4 | validation -71.8 | 180s
+trial: 300,000 transitions | training100 -48.6 | validation -52.6 | 223s
+[2026-12-01 23:42:00,722] INFO Trial 29 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -68.1 | validation -198.1 | 12s
+trial: 100,000 transitions | training100 -51.3 | validation -35.9 | 41s
+trial: 150,000 transitions | training100 -41.2 | validation -55.3 | 91s
+trial: 200,000 transitions | training100 -1.4 | validation 120.7 | 137s
+trial: 250,000 transitions | training100 127.1 | validation 178.1 | 175s
+trial: 300,000 transitions | training100 205.9 | validation 167.1 | 196s
+trial: 350,000 transitions | training100 197.1 | validation 212.6 | 215s
+trial: 400,000 transitions | training100 221.3 | validation 250.9 | 236s
+[2026-12-01 23:45:57,383] INFO Trial 30 finished with value: 210.21177844820966 and parameters: {'n_hidden_layers': 3, 'hidden_size': 256, 'learning_rate': 0.0014434375171816429, 'beta1': 0.9385553395855647, 'one_minus_beta2': 0.019389176533175963, 'one_minus_gamma': 0.010213349248189901, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.3725302567946547, 'epsilon_end': 0.016807801407166832}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -84.4 | validation -206.1 | 14s
+trial: 100,000 transitions | training100 -42.9 | validation -66.2 | 37s
+trial: 150,000 transitions | training100 -49.7 | validation -21.7 | 82s
+trial: 200,000 transitions | training100 -20.1 | validation -44.0 | 127s
+trial: 250,000 transitions | training100 6.5 | validation 13.5 | 173s
+trial: 300,000 transitions | training100 194.2 | validation 195.2 | 203s
+trial: 350,000 transitions | training100 169.0 | validation 183.3 | 222s
+trial: 400,000 transitions | training100 208.8 | validation 238.4 | 240s
+[2026-12-01 23:49:57,203] INFO Trial 31 finished with value: 205.64420258696381 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0014536809559155025, 'beta1': 0.9261495802774894, 'one_minus_beta2': 0.004646471136846566, 'one_minus_gamma': 0.00861812824524018, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.4266855895762048, 'epsilon_end': 0.012803373949246601}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -86.6 | validation -136.4 | 15s
+trial: 100,000 transitions | training100 -53.8 | validation -94.9 | 44s
+trial: 150,000 transitions | training100 -53.9 | validation -58.8 | 91s
+trial: 200,000 transitions | training100 -25.2 | validation -34.3 | 141s
+trial: 250,000 transitions | training100 -17.8 | validation -18.9 | 190s
+[2026-12-01 23:53:07,677] INFO Trial 32 pruned. Conservative median pruning at 250,000 transitions
+trial: 50,000 transitions | training100 -137.9 | validation -107.2 | 17s
+trial: 100,000 transitions | training100 -84.6 | validation -74.3 | 46s
+trial: 150,000 transitions | training100 -57.9 | validation -71.9 | 99s
+trial: 200,000 transitions | training100 -44.8 | validation -36.1 | 150s
+trial: 250,000 transitions | training100 -58.2 | validation -84.9 | 202s
+[2026-12-01 23:56:29,477] INFO Trial 33 pruned. Conservative median pruning at 250,000 transitions
+trial: 50,000 transitions | training100 -89.6 | validation -61.3 | 19s
+trial: 100,000 transitions | training100 -38.5 | validation -111.1 | 39s
+trial: 150,000 transitions | training100 -46.8 | validation -52.5 | 85s
+trial: 200,000 transitions | training100 -50.8 | validation -52.0 | 134s
+trial: 250,000 transitions | training100 -35.7 | validation -18.1 | 186s
+trial: 300,000 transitions | training100 -13.1 | validation 4.7 | 238s
+[2026-12-02 00:00:27,899] INFO Trial 34 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -88.0 | validation -161.6 | 17s
+trial: 100,000 transitions | training100 -59.3 | validation -163.4 | 32s
+trial: 150,000 transitions | training100 -44.2 | validation -9.3 | 72s
+trial: 200,000 transitions | training100 -6.7 | validation 76.5 | 121s
+trial: 250,000 transitions | training100 4.6 | validation 191.9 | 165s
+trial: 300,000 transitions | training100 117.5 | validation 160.6 | 204s
+trial: 350,000 transitions | training100 168.6 | validation 80.4 | 241s
+trial: 400,000 transitions | training100 212.0 | validation 124.2 | 271s
+[2026-12-02 00:04:58,637] INFO Trial 35 finished with value: 121.74395627411997 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0014391789545734235, 'beta1': 0.9247646637364314, 'one_minus_beta2': 0.03366746407120662, 'one_minus_gamma': 0.0209725002437071, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.49111259019935705, 'epsilon_end': 0.0132214217000184}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -101.7 | validation -101.6 | 16s
+trial: 100,000 transitions | training100 -62.1 | validation -18.3 | 48s
+trial: 150,000 transitions | training100 -37.5 | validation -67.9 | 97s
+trial: 200,000 transitions | training100 -39.5 | validation -51.0 | 148s
+trial: 250,000 transitions | training100 -54.2 | validation -58.3 | 198s
+[2026-12-02 00:08:17,119] INFO Trial 36 pruned. Conservative median pruning at 250,000 transitions
+trial: 50,000 transitions | training100 -89.7 | validation -119.3 | 18s
+trial: 100,000 transitions | training100 -41.1 | validation -150.2 | 39s
+trial: 150,000 transitions | training100 -33.7 | validation -1.5 | 80s
+trial: 200,000 transitions | training100 -23.2 | validation -25.6 | 130s
+trial: 250,000 transitions | training100 -17.0 | validation -0.2 | 182s
+trial: 300,000 transitions | training100 -9.4 | validation -17.8 | 234s
+[2026-12-02 00:12:11,545] INFO Trial 37 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -83.6 | validation -146.7 | 13s
+trial: 100,000 transitions | training100 -50.9 | validation -122.6 | 30s
+trial: 150,000 transitions | training100 -37.9 | validation -62.6 | 69s
+trial: 200,000 transitions | training100 -29.9 | validation -11.6 | 121s
+trial: 250,000 transitions | training100 -11.9 | validation 116.8 | 173s
+trial: 300,000 transitions | training100 12.4 | validation 164.9 | 227s
+trial: 350,000 transitions | training100 113.0 | validation 144.0 | 268s
+trial: 400,000 transitions | training100 213.6 | validation 215.0 | 296s
+[2026-12-02 00:17:08,311] INFO Trial 38 finished with value: 174.6249168505924 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013513912416115996, 'beta1': 0.9456773073796817, 'one_minus_beta2': 0.018938382040717273, 'one_minus_gamma': 0.002854693565908678, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.4742617845655697, 'epsilon_end': 0.01347857265036121}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -84.7 | validation -79.5 | 28s
+trial: 100,000 transitions | training100 -48.6 | validation -173.3 | 63s
+trial: 150,000 transitions | training100 5.0 | validation 223.0 | 110s
+trial: 200,000 transitions | training100 120.1 | validation 230.2 | 157s
+trial: 250,000 transitions | training100 194.5 | validation 168.7 | 200s
+trial: 300,000 transitions | training100 190.7 | validation 167.4 | 245s
+trial: 350,000 transitions | training100 212.4 | validation 195.7 | 286s
+trial: 400,000 transitions | training100 148.6 | validation 29.9 | 326s
+[2026-12-02 00:22:35,049] INFO Trial 39 finished with value: 131.00642026626952 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001332303758985271, 'beta1': 0.9429834773623371, 'one_minus_beta2': 0.010784173720800984, 'one_minus_gamma': 0.02045317873425922, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.494361304163003, 'epsilon_end': 0.014410579565321584}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -76.8 | validation -160.8 | 26s
+trial: 100,000 transitions | training100 -37.9 | validation -40.5 | 64s
+trial: 150,000 transitions | training100 -7.1 | validation 135.3 | 128s
+trial: 200,000 transitions | training100 128.5 | validation 132.4 | 182s
+trial: 250,000 transitions | training100 197.8 | validation 208.0 | 228s
+trial: 300,000 transitions | training100 214.0 | validation 249.2 | 271s
+trial: 350,000 transitions | training100 255.0 | validation 215.3 | 312s
+trial: 400,000 transitions | training100 223.1 | validation 164.3 | 352s
+[2026-12-02 00:28:26,934] INFO Trial 40 finished with value: 209.6002067246454 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0008236573664834435, 'beta1': 0.9303826958863634, 'one_minus_beta2': 0.012845694123285841, 'one_minus_gamma': 0.014657589570476795, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.41937046055514143, 'epsilon_end': 0.010885809364961904}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -88.2 | validation -192.3 | 15s
+trial: 100,000 transitions | training100 -47.4 | validation -64.2 | 33s
+trial: 150,000 transitions | training100 -38.5 | validation -46.0 | 77s
+trial: 200,000 transitions | training100 -24.8 | validation -11.5 | 124s
+trial: 250,000 transitions | training100 3.2 | validation -3.4 | 177s
+trial: 300,000 transitions | training100 66.5 | validation 47.9 | 221s
+[2026-12-02 00:32:08,286] INFO Trial 41 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -89.3 | validation -244.8 | 17s
+trial: 100,000 transitions | training100 -41.7 | validation -178.9 | 34s
+trial: 150,000 transitions | training100 -27.6 | validation -139.6 | 70s
+trial: 200,000 transitions | training100 -32.0 | validation -50.5 | 119s
+trial: 250,000 transitions | training100 -22.6 | validation -124.9 | 173s
+trial: 300,000 transitions | training100 62.1 | validation 8.3 | 220s
+[2026-12-02 00:35:48,464] INFO Trial 42 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -72.7 | validation -134.1 | 13s
+trial: 100,000 transitions | training100 -51.7 | validation -104.0 | 39s
+trial: 150,000 transitions | training100 36.9 | validation 64.1 | 79s
+trial: 200,000 transitions | training100 137.2 | validation 125.6 | 115s
+trial: 250,000 transitions | training100 75.1 | validation -1.5 | 133s
+trial: 300,000 transitions | training100 214.6 | validation 209.3 | 157s
+trial: 350,000 transitions | training100 143.5 | validation 22.4 | 176s
+trial: 400,000 transitions | training100 207.6 | validation 72.2 | 196s
+[2026-12-02 00:39:04,559] INFO Trial 43 finished with value: 101.31322958425136 and parameters: {'n_hidden_layers': 3, 'hidden_size': 256, 'learning_rate': 0.0015349923430501157, 'beta1': 0.9282928167583565, 'one_minus_beta2': 0.03523515671654108, 'one_minus_gamma': 0.009975570956804066, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.359170913105355, 'epsilon_end': 0.01459216314338516}. Best is trial 16 with value: 217.36119964069465.
+trial: 50,000 transitions | training100 -86.7 | validation -205.3 | 14s
+trial: 100,000 transitions | training100 -50.4 | validation -140.3 | 35s
+trial: 150,000 transitions | training100 -48.2 | validation -129.6 | 78s
+trial: 200,000 transitions | training100 -40.5 | validation -21.3 | 128s
+trial: 250,000 transitions | training100 -27.8 | validation -32.3 | 177s
+trial: 300,000 transitions | training100 -15.8 | validation -15.5 | 234s
+[2026-12-02 00:42:58,417] INFO Trial 44 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -55.5 | validation -158.8 | 26s
+trial: 100,000 transitions | training100 -17.9 | validation 109.0 | 72s
+trial: 150,000 transitions | training100 64.9 | validation 189.4 | 125s
+trial: 200,000 transitions | training100 179.9 | validation 199.4 | 175s
+trial: 250,000 transitions | training100 208.8 | validation 200.7 | 219s
+trial: 300,000 transitions | training100 223.5 | validation 216.5 | 259s
+trial: 350,000 transitions | training100 134.9 | validation 235.7 | 297s
+trial: 400,000 transitions | training100 204.2 | validation 242.4 | 334s
+[2026-12-02 00:48:32,236] INFO Trial 45 finished with value: 231.53345652663992 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0008541187499956556, 'beta1': 0.9436370978341947, 'one_minus_beta2': 0.01855372164676257, 'one_minus_gamma': 0.00796504352538554, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.34488083978613515, 'epsilon_end': 0.013649959329480713}. Best is trial 45 with value: 231.53345652663992.
+trial: 50,000 transitions | training100 -70.3 | validation -181.4 | 14s
+trial: 100,000 transitions | training100 -61.3 | validation -86.5 | 46s
+trial: 150,000 transitions | training100 -41.5 | validation -42.2 | 95s
+trial: 200,000 transitions | training100 51.3 | validation 12.0 | 142s
+trial: 250,000 transitions | training100 173.0 | validation 217.2 | 174s
+trial: 300,000 transitions | training100 218.1 | validation 195.9 | 192s
+trial: 350,000 transitions | training100 214.6 | validation 224.4 | 209s
+trial: 400,000 transitions | training100 248.2 | validation 246.1 | 225s
+[2026-12-02 00:52:18,046] INFO Trial 46 finished with value: 222.12027895868653 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013111628317964078, 'beta1': 0.9424495715296528, 'one_minus_beta2': 0.005126441335540927, 'one_minus_gamma': 0.009762860182127988, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.3351837252275209, 'epsilon_end': 0.014594879181483209}. Best is trial 45 with value: 231.53345652663992.
+trial: 50,000 transitions | training100 -60.0 | validation -188.4 | 18s
+trial: 100,000 transitions | training100 -25.4 | validation -31.2 | 53s
+trial: 150,000 transitions | training100 19.3 | validation 56.7 | 100s
+trial: 200,000 transitions | training100 137.8 | validation -5.8 | 135s
+trial: 250,000 transitions | training100 215.4 | validation 238.2 | 162s
+trial: 300,000 transitions | training100 226.4 | validation 208.4 | 179s
+trial: 350,000 transitions | training100 167.9 | validation 39.1 | 199s
+trial: 400,000 transitions | training100 197.4 | validation 241.1 | 221s
+[2026-12-02 00:55:59,656] INFO Trial 47 finished with value: 162.87188587337343 and parameters: {'n_hidden_layers': 3, 'hidden_size': 256, 'learning_rate': 0.0014782618313985464, 'beta1': 0.9404933329720339, 'one_minus_beta2': 0.009058887901156016, 'one_minus_gamma': 0.011909900914706686, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 16, 'exploration_fraction': 0.3081730608841415, 'epsilon_end': 0.013421701571099235}. Best is trial 45 with value: 231.53345652663992.
+trial: 50,000 transitions | training100 -73.7 | validation -189.7 | 24s
+trial: 100,000 transitions | training100 -34.1 | validation -149.9 | 62s
+trial: 150,000 transitions | training100 -10.8 | validation 5.2 | 125s
+trial: 200,000 transitions | training100 97.0 | validation 183.8 | 178s
+trial: 250,000 transitions | training100 242.7 | validation 260.4 | 218s
+trial: 300,000 transitions | training100 207.1 | validation 257.3 | 253s
+trial: 350,000 transitions | training100 136.2 | validation 261.3 | 290s
+trial: 400,000 transitions | training100 246.3 | validation 176.1 | 332s
+[2026-12-02 01:01:31,625] INFO Trial 48 finished with value: 231.54280990556617 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.00128997780019258, 'beta1': 0.9516226625451646, 'one_minus_beta2': 0.004942958223627721, 'one_minus_gamma': 0.006746526634790897, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.412027285285857, 'epsilon_end': 0.012738271945597936}. Best is trial 48 with value: 231.54280990556617.
+trial: 50,000 transitions | training100 -83.8 | validation 27.2 | 47s
+trial: 100,000 transitions | training100 -42.9 | validation -64.8 | 101s
+trial: 150,000 transitions | training100 14.3 | validation 187.1 | 167s
+trial: 200,000 transitions | training100 184.3 | validation 187.6 | 231s
+trial: 250,000 transitions | training100 186.0 | validation 178.8 | 289s
+trial: 300,000 transitions | training100 183.9 | validation 183.4 | 347s
+trial: 350,000 transitions | training100 241.4 | validation 237.0 | 407s
+trial: 400,000 transitions | training100 266.0 | validation 275.9 | 464s
+[2026-12-02 01:09:16,311] INFO Trial 49 finished with value: 232.11023496078192 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0014710434931930298, 'beta1': 0.9712933384434889, 'one_minus_beta2': 0.021241439336615032, 'one_minus_gamma': 0.004794624892811422, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.4871140502754472, 'epsilon_end': 0.015718077813157646}. Best is trial 49 with value: 232.11023496078192.
+trial: 50,000 transitions | training100 -84.0 | validation -178.2 | 14s
+trial: 100,000 transitions | training100 -54.1 | validation -64.9 | 40s
+trial: 150,000 transitions | training100 -54.1 | validation -28.3 | 88s
+trial: 200,000 transitions | training100 -28.0 | validation -21.5 | 133s
+trial: 250,000 transitions | training100 8.4 | validation 61.3 | 180s
+trial: 300,000 transitions | training100 130.1 | validation 60.3 | 223s
+[2026-12-02 01:12:59,290] INFO Trial 50 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -80.8 | validation -105.7 | 49s
+trial: 100,000 transitions | training100 -39.3 | validation 63.2 | 105s
+trial: 150,000 transitions | training100 0.0 | validation 130.0 | 175s
+trial: 200,000 transitions | training100 157.7 | validation 267.9 | 240s
+trial: 250,000 transitions | training100 190.3 | validation 242.1 | 301s
+trial: 300,000 transitions | training100 141.7 | validation 45.8 | 361s
+trial: 350,000 transitions | training100 173.0 | validation 183.9 | 419s
+trial: 400,000 transitions | training100 261.4 | validation 267.9 | 476s
+[2026-12-02 01:20:55,443] INFO Trial 51 finished with value: 165.8924782275266 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0011955377793989267, 'beta1': 0.9639588322805556, 'one_minus_beta2': 0.03660069118552883, 'one_minus_gamma': 0.006249394396015242, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.45442186106778637, 'epsilon_end': 0.017219713586991942}. Best is trial 49 with value: 232.11023496078192.
+trial: 50,000 transitions | training100 -84.8 | validation -134.0 | 12s
+trial: 100,000 transitions | training100 -49.5 | validation -65.9 | 39s
+trial: 150,000 transitions | training100 -38.3 | validation -17.4 | 88s
+trial: 200,000 transitions | training100 -29.2 | validation -16.8 | 137s
+trial: 250,000 transitions | training100 -22.0 | validation -3.3 | 188s
+trial: 300,000 transitions | training100 122.0 | validation 171.5 | 223s
+[2026-12-02 01:24:38,448] INFO Trial 52 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -73.4 | validation -197.4 | 25s
+trial: 100,000 transitions | training100 -32.4 | validation -20.0 | 70s
+trial: 150,000 transitions | training100 18.2 | validation 159.7 | 128s
+trial: 200,000 transitions | training100 135.7 | validation 188.2 | 174s
+trial: 250,000 transitions | training100 188.3 | validation 223.6 | 220s
+trial: 300,000 transitions | training100 232.3 | validation 259.3 | 264s
+trial: 350,000 transitions | training100 267.2 | validation 282.6 | 299s
+trial: 400,000 transitions | training100 257.5 | validation 166.6 | 332s
+[2026-12-02 01:30:10,650] INFO Trial 53 finished with value: 236.176833330044 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.000873210899645284, 'beta1': 0.9592964500933922, 'one_minus_beta2': 0.006324639008018664, 'one_minus_gamma': 0.006436458380670524, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.3898902006417155, 'epsilon_end': 0.016784629121095535}. Best is trial 53 with value: 236.176833330044.
+trial: 50,000 transitions | training100 -80.3 | validation -189.2 | 49s
+trial: 100,000 transitions | training100 -36.3 | validation -70.4 | 108s
+trial: 150,000 transitions | training100 -31.2 | validation -53.7 | 187s
+trial: 200,000 transitions | training100 -22.5 | validation -14.5 | 277s
+trial: 250,000 transitions | training100 54.6 | validation 222.2 | 355s
+trial: 300,000 transitions | training100 191.5 | validation 49.7 | 419s
+trial: 350,000 transitions | training100 179.3 | validation 225.4 | 479s
+trial: 400,000 transitions | training100 226.9 | validation 255.7 | 539s
+[2026-12-02 01:39:10,243] INFO Trial 54 finished with value: 176.91903907585575 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001168318934980162, 'beta1': 0.9604346184005295, 'one_minus_beta2': 0.017872852261601124, 'one_minus_gamma': 0.00871328628951171, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.47712251834451036, 'epsilon_end': 0.01770585436214282}. Best is trial 53 with value: 236.176833330044.
+trial: 50,000 transitions | training100 -86.4 | validation -122.4 | 22s
+trial: 100,000 transitions | training100 -52.5 | validation -102.6 | 46s
+trial: 150,000 transitions | training100 -30.8 | validation -18.9 | 92s
+trial: 200,000 transitions | training100 -24.0 | validation 2.3 | 149s
+trial: 250,000 transitions | training100 55.0 | validation 127.4 | 201s
+trial: 300,000 transitions | training100 170.1 | validation 238.0 | 244s
+trial: 350,000 transitions | training100 240.4 | validation 262.7 | 267s
+trial: 400,000 transitions | training100 261.2 | validation 266.9 | 290s
+[2026-12-02 01:44:00,541] INFO Trial 55 finished with value: 255.89560600383683 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0015367995874720909, 'beta1': 0.9592737942844879, 'one_minus_beta2': 0.04764403737695661, 'one_minus_gamma': 0.0028998886062036335, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 8, 'exploration_fraction': 0.47876637102347785, 'epsilon_end': 0.015381118004176842}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -81.4 | validation -174.3 | 26s
+trial: 100,000 transitions | training100 -31.6 | validation -90.2 | 65s
+trial: 150,000 transitions | training100 -6.6 | validation 54.4 | 128s
+trial: 200,000 transitions | training100 150.0 | validation 255.9 | 176s
+trial: 250,000 transitions | training100 227.0 | validation 253.8 | 218s
+trial: 300,000 transitions | training100 143.3 | validation 140.1 | 256s
+trial: 350,000 transitions | training100 156.4 | validation 84.4 | 290s
+trial: 400,000 transitions | training100 250.1 | validation 260.2 | 323s
+[2026-12-02 01:49:23,910] INFO Trial 56 finished with value: 161.5320838909535 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0009998253064954677, 'beta1': 0.9621348369969723, 'one_minus_beta2': 0.004524030164461585, 'one_minus_gamma': 0.005824286488438271, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4042568714716972, 'epsilon_end': 0.024131959800546606}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -77.4 | validation -111.5 | 31s
+trial: 100,000 transitions | training100 -36.7 | validation -28.6 | 69s
+trial: 150,000 transitions | training100 3.6 | validation 190.6 | 115s
+trial: 200,000 transitions | training100 87.1 | validation 223.6 | 165s
+trial: 250,000 transitions | training100 229.0 | validation 229.1 | 208s
+trial: 300,000 transitions | training100 253.3 | validation 263.1 | 244s
+trial: 350,000 transitions | training100 55.7 | validation 28.0 | 278s
+trial: 400,000 transitions | training100 218.8 | validation 217.7 | 313s
+[2026-12-02 01:54:37,292] INFO Trial 57 finished with value: 169.568279287489 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0015665052364877013, 'beta1': 0.9278481651179667, 'one_minus_beta2': 0.013283864354270333, 'one_minus_gamma': 0.005490081117398415, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.44353624049105506, 'epsilon_end': 0.014015806316147515}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -70.3 | validation -125.5 | 16s
+trial: 100,000 transitions | training100 -59.4 | validation -32.5 | 51s
+trial: 150,000 transitions | training100 -53.9 | validation -49.6 | 108s
+trial: 200,000 transitions | training100 -30.4 | validation -3.4 | 166s
+trial: 250,000 transitions | training100 179.8 | validation -42.8 | 210s
+[2026-12-02 01:58:07,448] INFO Trial 58 pruned. Conservative median pruning at 250,000 transitions
+trial: 50,000 transitions | training100 -89.1 | validation -125.6 | 33s
+trial: 100,000 transitions | training100 -37.2 | validation -102.1 | 81s
+trial: 150,000 transitions | training100 -42.9 | validation -60.1 | 147s
+trial: 200,000 transitions | training100 -46.0 | validation -44.0 | 208s
+trial: 250,000 transitions | training100 -4.6 | validation 6.9 | 271s
+[2026-12-02 02:02:38,877] INFO Trial 59 pruned. Conservative median pruning at 250,000 transitions
+trial: 50,000 transitions | training100 -77.1 | validation -130.5 | 45s
+trial: 100,000 transitions | training100 -35.3 | validation 11.5 | 104s
+trial: 150,000 transitions | training100 20.1 | validation 53.6 | 180s
+trial: 200,000 transitions | training100 240.3 | validation 140.3 | 245s
+trial: 250,000 transitions | training100 215.9 | validation 150.7 | 305s
+trial: 300,000 transitions | training100 86.3 | validation -102.6 | 373s
+trial: 350,000 transitions | training100 181.5 | validation 142.8 | 438s
+[2026-12-02 02:09:56,713] INFO Trial 60 pruned. Conservative median pruning at 350,000 transitions
+trial: 50,000 transitions | training100 -76.9 | validation -164.1 | 31s
+trial: 100,000 transitions | training100 -37.1 | validation -153.4 | 64s
+trial: 150,000 transitions | training100 -33.4 | validation 16.1 | 124s
+trial: 200,000 transitions | training100 -3.8 | validation 173.2 | 190s
+trial: 250,000 transitions | training100 222.9 | validation 258.8 | 237s
+trial: 300,000 transitions | training100 223.5 | validation 209.0 | 279s
+trial: 350,000 transitions | training100 168.3 | validation 257.8 | 316s
+trial: 400,000 transitions | training100 229.4 | validation 259.0 | 350s
+[2026-12-02 02:15:47,043] INFO Trial 61 finished with value: 241.92023797962793 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013279117825025456, 'beta1': 0.938451751529311, 'one_minus_beta2': 0.003447328792939841, 'one_minus_gamma': 0.007736428389350774, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.45370767291063446, 'epsilon_end': 0.017575861346898657}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -85.0 | validation -152.9 | 18s
+trial: 100,000 transitions | training100 -49.9 | validation -29.8 | 48s
+trial: 150,000 transitions | training100 -25.9 | validation -5.4 | 102s
+trial: 200,000 transitions | training100 -17.0 | validation -30.1 | 161s
+trial: 250,000 transitions | training100 -12.6 | validation -29.1 | 221s
+trial: 300,000 transitions | training100 30.6 | validation 80.4 | 274s
+[2026-12-02 02:20:20,832] INFO Trial 62 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -85.4 | validation -188.9 | 26s
+trial: 100,000 transitions | training100 -35.5 | validation -36.1 | 64s
+trial: 150,000 transitions | training100 -35.2 | validation -33.2 | 127s
+trial: 200,000 transitions | training100 -39.8 | validation -59.8 | 197s
+trial: 250,000 transitions | training100 24.0 | validation 32.3 | 248s
+trial: 300,000 transitions | training100 246.4 | validation 185.2 | 286s
+[2026-12-02 02:25:07,028] INFO Trial 63 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -85.0 | validation -141.5 | 18s
+trial: 100,000 transitions | training100 -47.7 | validation -136.3 | 44s
+trial: 150,000 transitions | training100 12.5 | validation 174.7 | 85s
+trial: 200,000 transitions | training100 138.3 | validation 5.0 | 131s
+trial: 250,000 transitions | training100 191.3 | validation 177.4 | 171s
+trial: 300,000 transitions | training100 220.7 | validation 42.7 | 209s
+trial: 350,000 transitions | training100 218.5 | validation 216.4 | 234s
+trial: 400,000 transitions | training100 195.9 | validation 283.2 | 255s
+[2026-12-02 02:29:22,629] INFO Trial 64 finished with value: 180.7637519713584 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0017713665750270014, 'beta1': 0.9567530896371175, 'one_minus_beta2': 0.020989864166790224, 'one_minus_gamma': 0.004768100656856665, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 8, 'exploration_fraction': 0.4328132998284117, 'epsilon_end': 0.015080079045751569}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -78.6 | validation -154.6 | 18s
+trial: 100,000 transitions | training100 -43.0 | validation -120.9 | 36s
+trial: 150,000 transitions | training100 -39.0 | validation -124.2 | 74s
+trial: 200,000 transitions | training100 -22.4 | validation 8.9 | 131s
+trial: 250,000 transitions | training100 1.3 | validation 235.3 | 180s
+trial: 300,000 transitions | training100 155.4 | validation 180.8 | 216s
+trial: 350,000 transitions | training100 193.2 | validation 121.9 | 239s
+trial: 400,000 transitions | training100 245.0 | validation 197.0 | 265s
+[2026-12-02 02:33:47,416] INFO Trial 65 finished with value: 166.55355353766097 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0015492703648050323, 'beta1': 0.9711567884096268, 'one_minus_beta2': 0.017547667112877877, 'one_minus_gamma': 0.0034712599207299033, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 8, 'exploration_fraction': 0.4822814330573937, 'epsilon_end': 0.018944930283245127}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -75.2 | validation -143.2 | 25s
+trial: 100,000 transitions | training100 -37.0 | validation -129.1 | 60s
+trial: 150,000 transitions | training100 -37.7 | validation 11.3 | 121s
+trial: 200,000 transitions | training100 94.6 | validation 166.8 | 178s
+trial: 250,000 transitions | training100 243.5 | validation 269.5 | 216s
+trial: 300,000 transitions | training100 210.1 | validation 259.4 | 252s
+trial: 350,000 transitions | training100 241.4 | validation 195.5 | 289s
+trial: 400,000 transitions | training100 267.3 | validation 246.7 | 323s
+[2026-12-02 02:39:10,639] INFO Trial 66 finished with value: 233.8899389263985 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0015943341312458946, 'beta1': 0.9519023686164672, 'one_minus_beta2': 0.004351568664522422, 'one_minus_gamma': 0.007230086966435827, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.41074389078650037, 'epsilon_end': 0.012384854237435244}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -65.0 | validation -174.6 | 29s
+trial: 100,000 transitions | training100 -38.1 | validation -118.9 | 68s
+trial: 150,000 transitions | training100 -16.3 | validation 28.7 | 135s
+trial: 200,000 transitions | training100 144.1 | validation 59.7 | 187s
+trial: 250,000 transitions | training100 241.0 | validation 267.0 | 227s
+trial: 300,000 transitions | training100 253.8 | validation -73.4 | 263s
+trial: 350,000 transitions | training100 246.5 | validation 262.5 | 298s
+trial: 400,000 transitions | training100 199.8 | validation 208.6 | 331s
+[2026-12-02 02:44:41,619] INFO Trial 67 finished with value: 132.54193652700096 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0011849414965546818, 'beta1': 0.9603524362292343, 'one_minus_beta2': 0.004786264593492331, 'one_minus_gamma': 0.005962769911642336, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.36695563485197624, 'epsilon_end': 0.010114073943428144}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -79.5 | validation -180.7 | 24s
+trial: 100,000 transitions | training100 -36.9 | validation -9.9 | 64s
+trial: 150,000 transitions | training100 12.9 | validation 193.0 | 119s
+trial: 200,000 transitions | training100 197.6 | validation 250.5 | 164s
+trial: 250,000 transitions | training100 180.5 | validation 246.4 | 202s
+trial: 300,000 transitions | training100 91.5 | validation 191.4 | 237s
+trial: 350,000 transitions | training100 207.3 | validation 221.0 | 272s
+trial: 400,000 transitions | training100 217.2 | validation 225.6 | 309s
+[2026-12-02 02:49:50,490] INFO Trial 68 finished with value: 212.65511834967432 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0017004647741669715, 'beta1': 0.9522400186606588, 'one_minus_beta2': 0.003194230988633418, 'one_minus_gamma': 0.01019218189864811, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4178120395060268, 'epsilon_end': 0.01179464589824776}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -84.7 | validation -124.9 | 31s
+trial: 100,000 transitions | training100 -40.4 | validation -166.8 | 66s
+trial: 150,000 transitions | training100 -12.3 | validation -23.6 | 118s
+trial: 200,000 transitions | training100 61.9 | validation 29.3 | 180s
+trial: 250,000 transitions | training100 224.9 | validation 231.0 | 225s
+trial: 300,000 transitions | training100 258.9 | validation 193.8 | 263s
+trial: 350,000 transitions | training100 120.9 | validation 204.0 | 303s
+trial: 400,000 transitions | training100 209.1 | validation 272.7 | 338s
+[2026-12-02 02:55:29,074] INFO Trial 69 finished with value: 223.4986599782941 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001494068220241332, 'beta1': 0.9388223104429961, 'one_minus_beta2': 0.006314211830548285, 'one_minus_gamma': 0.012048870880744356, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4740347951230327, 'epsilon_end': 0.021794558228155184}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -82.4 | validation -100.8 | 17s
+trial: 100,000 transitions | training100 -56.0 | validation -166.5 | 39s
+trial: 150,000 transitions | training100 -53.4 | validation -103.6 | 79s
+trial: 200,000 transitions | training100 -49.4 | validation -18.7 | 139s
+trial: 250,000 transitions | training100 104.8 | validation 49.1 | 191s
+trial: 300,000 transitions | training100 193.6 | validation 247.9 | 221s
+[2026-12-02 02:59:10,136] INFO Trial 70 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -86.2 | validation -165.9 | 19s
+trial: 100,000 transitions | training100 -49.1 | validation -142.3 | 39s
+trial: 150,000 transitions | training100 -38.9 | validation -38.6 | 84s
+trial: 200,000 transitions | training100 -23.4 | validation 33.6 | 143s
+trial: 250,000 transitions | training100 15.9 | validation 4.7 | 194s
+trial: 300,000 transitions | training100 73.3 | validation -42.8 | 243s
+[2026-12-02 03:03:13,039] INFO Trial 71 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -77.4 | validation -179.6 | 27s
+trial: 100,000 transitions | training100 -30.9 | validation -95.9 | 65s
+trial: 150,000 transitions | training100 -10.9 | validation 88.0 | 123s
+trial: 200,000 transitions | training100 133.6 | validation 123.6 | 174s
+trial: 250,000 transitions | training100 246.0 | validation 160.4 | 215s
+trial: 300,000 transitions | training100 215.8 | validation 184.3 | 253s
+trial: 350,000 transitions | training100 144.1 | validation 31.6 | 287s
+trial: 400,000 transitions | training100 256.2 | validation 272.6 | 323s
+[2026-12-02 03:08:36,079] INFO Trial 72 finished with value: 162.79882899456365 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013854549332744117, 'beta1': 0.9641296831170675, 'one_minus_beta2': 0.0020653630177834225, 'one_minus_gamma': 0.009329960371750875, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4073838599510543, 'epsilon_end': 0.013276599282211138}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -93.9 | validation 11.5 | 19s
+trial: 100,000 transitions | training100 -47.8 | validation -200.4 | 37s
+trial: 150,000 transitions | training100 -66.9 | validation -72.1 | 77s
+trial: 200,000 transitions | training100 -64.5 | validation -28.7 | 133s
+trial: 250,000 transitions | training100 78.6 | validation 254.6 | 182s
+trial: 300,000 transitions | training100 230.4 | validation 212.5 | 206s
+trial: 350,000 transitions | training100 215.7 | validation 171.2 | 232s
+trial: 400,000 transitions | training100 260.3 | validation 266.4 | 256s
+[2026-12-02 03:12:52,112] INFO Trial 73 finished with value: 216.70488986756047 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0014253060448251942, 'beta1': 0.9581120315184514, 'one_minus_beta2': 0.04897333167816585, 'one_minus_gamma': 0.00446551128029827, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 8, 'exploration_fraction': 0.4883644789755527, 'epsilon_end': 0.018736357478571303}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -81.3 | validation -86.1 | 31s
+trial: 100,000 transitions | training100 -34.0 | validation -74.7 | 68s
+trial: 150,000 transitions | training100 -4.7 | validation -49.7 | 122s
+trial: 200,000 transitions | training100 87.8 | validation 156.9 | 178s
+trial: 250,000 transitions | training100 181.5 | validation 181.9 | 228s
+trial: 300,000 transitions | training100 204.3 | validation 147.0 | 270s
+trial: 350,000 transitions | training100 220.1 | validation 233.0 | 308s
+trial: 400,000 transitions | training100 230.6 | validation 219.2 | 341s
+[2026-12-02 03:18:33,621] INFO Trial 74 finished with value: 199.73962742491346 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001326822831992712, 'beta1': 0.9644212874281054, 'one_minus_beta2': 0.0024866606176105004, 'one_minus_gamma': 0.005870207930731081, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4709503147971331, 'epsilon_end': 0.016132124531975118}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -83.8 | validation -178.8 | 26s
+trial: 100,000 transitions | training100 -48.0 | validation -53.0 | 61s
+trial: 150,000 transitions | training100 -22.1 | validation -19.5 | 114s
+trial: 200,000 transitions | training100 49.2 | validation -44.4 | 176s
+trial: 250,000 transitions | training100 55.5 | validation -46.8 | 239s
+trial: 300,000 transitions | training100 18.6 | validation 203.3 | 299s
+[2026-12-02 03:23:33,272] INFO Trial 75 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -80.3 | validation -108.0 | 48s
+trial: 100,000 transitions | training100 -44.4 | validation -8.6 | 105s
+trial: 150,000 transitions | training100 -11.7 | validation 102.7 | 171s
+trial: 200,000 transitions | training100 106.9 | validation 252.3 | 240s
+trial: 250,000 transitions | training100 193.6 | validation 225.3 | 303s
+trial: 300,000 transitions | training100 161.2 | validation 175.3 | 367s
+trial: 350,000 transitions | training100 200.0 | validation 276.3 | 425s
+trial: 400,000 transitions | training100 224.9 | validation 228.9 | 483s
+[2026-12-02 03:31:36,111] INFO Trial 76 finished with value: 226.827364284718 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0017760338970528244, 'beta1': 0.9744870955647672, 'one_minus_beta2': 0.0328226230304048, 'one_minus_gamma': 0.003496434856209722, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.495136946494045, 'epsilon_end': 0.015553429835632009}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -77.1 | validation -176.2 | 45s
+trial: 100,000 transitions | training100 -40.8 | validation -42.7 | 104s
+trial: 150,000 transitions | training100 -6.2 | validation 113.4 | 179s
+trial: 200,000 transitions | training100 127.3 | validation -33.5 | 259s
+trial: 250,000 transitions | training100 195.5 | validation 162.3 | 324s
+trial: 300,000 transitions | training100 165.8 | validation 206.8 | 389s
+[2026-12-02 03:38:05,347] INFO Trial 77 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -74.3 | validation -159.5 | 26s
+trial: 100,000 transitions | training100 -36.5 | validation -50.1 | 64s
+trial: 150,000 transitions | training100 -35.6 | validation 164.5 | 121s
+trial: 200,000 transitions | training100 93.7 | validation 77.8 | 174s
+trial: 250,000 transitions | training100 234.3 | validation 241.5 | 215s
+trial: 300,000 transitions | training100 247.5 | validation 231.3 | 251s
+trial: 350,000 transitions | training100 167.9 | validation 74.5 | 285s
+trial: 400,000 transitions | training100 190.1 | validation 247.0 | 321s
+[2026-12-02 03:43:26,164] INFO Trial 78 finished with value: 184.29411815106698 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0012481215026390825, 'beta1': 0.9540254291432949, 'one_minus_beta2': 0.0032511505339061332, 'one_minus_gamma': 0.008389093453679282, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4271055120345786, 'epsilon_end': 0.016001737687428238}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -77.7 | validation -214.3 | 45s
+trial: 100,000 transitions | training100 -55.5 | validation -133.4 | 101s
+trial: 150,000 transitions | training100 0.1 | validation 136.7 | 172s
+trial: 200,000 transitions | training100 252.4 | validation 219.9 | 236s
+trial: 250,000 transitions | training100 196.9 | validation 207.6 | 298s
+trial: 300,000 transitions | training100 96.9 | validation 14.0 | 360s
+trial: 350,000 transitions | training100 213.8 | validation 260.6 | 419s
+trial: 400,000 transitions | training100 255.8 | validation 259.5 | 478s
+[2026-12-02 03:51:24,781] INFO Trial 79 finished with value: 178.0172339311645 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0015649439788131742, 'beta1': 0.9667506300118893, 'one_minus_beta2': 0.046232477101467384, 'one_minus_gamma': 0.004920991562324036, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.46614317593579524, 'epsilon_end': 0.013307055211789463}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -83.7 | validation -229.2 | 26s
+trial: 100,000 transitions | training100 -45.7 | validation 121.4 | 60s
+trial: 150,000 transitions | training100 33.3 | validation 159.2 | 109s
+trial: 200,000 transitions | training100 173.8 | validation 216.2 | 152s
+trial: 250,000 transitions | training100 198.3 | validation 169.3 | 194s
+trial: 300,000 transitions | training100 220.5 | validation 177.6 | 233s
+trial: 350,000 transitions | training100 198.7 | validation 220.5 | 269s
+trial: 400,000 transitions | training100 259.1 | validation 222.8 | 304s
+[2026-12-02 03:56:29,361] INFO Trial 80 finished with value: 206.97697601264338 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0010482122034235046, 'beta1': 0.9339236311267454, 'one_minus_beta2': 0.0032124788568768095, 'one_minus_gamma': 0.007800623995774036, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.41583982212002957, 'epsilon_end': 0.011917484061847412}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -80.3 | validation -153.1 | 43s
+trial: 100,000 transitions | training100 -41.5 | validation -107.4 | 99s
+trial: 150,000 transitions | training100 -23.7 | validation -113.9 | 171s
+trial: 200,000 transitions | training100 22.2 | validation -61.7 | 254s
+trial: 250,000 transitions | training100 4.6 | validation -34.4 | 342s
+trial: 300,000 transitions | training100 -35.3 | validation -54.8 | 433s
+[2026-12-02 04:03:42,577] INFO Trial 81 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -78.8 | validation -133.0 | 17s
+trial: 100,000 transitions | training100 -50.2 | validation -87.7 | 36s
+trial: 150,000 transitions | training100 -26.8 | validation -22.0 | 81s
+trial: 200,000 transitions | training100 -14.8 | validation 112.3 | 136s
+trial: 250,000 transitions | training100 243.9 | validation 87.8 | 174s
+trial: 300,000 transitions | training100 186.9 | validation 150.0 | 214s
+[2026-12-02 04:07:16,992] INFO Trial 82 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -73.5 | validation -62.0 | 49s
+trial: 100,000 transitions | training100 -52.3 | validation -157.6 | 107s
+trial: 150,000 transitions | training100 2.2 | validation 106.5 | 173s
+trial: 200,000 transitions | training100 84.1 | validation 44.7 | 246s
+trial: 250,000 transitions | training100 146.9 | validation 184.4 | 312s
+trial: 300,000 transitions | training100 218.4 | validation 126.8 | 372s
+[2026-12-02 04:13:29,142] INFO Trial 83 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -71.9 | validation -187.3 | 28s
+trial: 100,000 transitions | training100 -40.8 | validation -95.1 | 71s
+trial: 150,000 transitions | training100 12.9 | validation 143.9 | 125s
+trial: 200,000 transitions | training100 123.7 | validation 242.7 | 178s
+trial: 250,000 transitions | training100 223.9 | validation 225.8 | 221s
+trial: 300,000 transitions | training100 245.7 | validation 171.7 | 264s
+trial: 350,000 transitions | training100 200.6 | validation 114.4 | 301s
+trial: 400,000 transitions | training100 213.0 | validation 184.2 | 337s
+[2026-12-02 04:19:05,891] INFO Trial 84 finished with value: 156.75250002574398 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0010459576913801989, 'beta1': 0.9272935157764837, 'one_minus_beta2': 0.004190298681389186, 'one_minus_gamma': 0.007524227127585321, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.386714904952059, 'epsilon_end': 0.014386537214130265}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -76.2 | validation -102.8 | 29s
+trial: 100,000 transitions | training100 -44.0 | validation -48.6 | 65s
+trial: 150,000 transitions | training100 -8.2 | validation 29.3 | 123s
+trial: 200,000 transitions | training100 103.9 | validation 224.4 | 177s
+trial: 250,000 transitions | training100 235.2 | validation 264.4 | 216s
+trial: 300,000 transitions | training100 174.0 | validation 141.6 | 250s
+trial: 350,000 transitions | training100 207.4 | validation 204.1 | 284s
+trial: 400,000 transitions | training100 198.6 | validation 172.3 | 316s
+[2026-12-02 04:24:22,640] INFO Trial 85 finished with value: 172.65923804253427 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0016809814007096675, 'beta1': 0.9481698169142541, 'one_minus_beta2': 0.0038150690424188015, 'one_minus_gamma': 0.004610040233610584, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4211192976538619, 'epsilon_end': 0.016853466797391158}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -75.5 | validation -219.2 | 29s
+trial: 100,000 transitions | training100 -40.1 | validation -146.1 | 62s
+trial: 150,000 transitions | training100 -69.1 | validation -179.2 | 112s
+trial: 200,000 transitions | training100 -36.1 | validation 77.9 | 181s
+trial: 250,000 transitions | training100 165.1 | validation 201.0 | 229s
+trial: 300,000 transitions | training100 200.0 | validation 252.7 | 271s
+trial: 350,000 transitions | training100 202.9 | validation 192.1 | 317s
+trial: 400,000 transitions | training100 176.0 | validation 168.5 | 368s
+[2026-12-02 04:30:30,393] INFO Trial 86 finished with value: 204.43697807675485 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0010854333043171854, 'beta1': 0.9350186390715818, 'one_minus_beta2': 0.0018604245334101197, 'one_minus_gamma': 0.006693273087747574, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4535831152259492, 'epsilon_end': 0.01629474732400223}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -89.5 | validation -149.3 | 31s
+trial: 100,000 transitions | training100 -47.1 | validation -143.5 | 64s
+trial: 150,000 transitions | training100 6.0 | validation -61.4 | 116s
+trial: 200,000 transitions | training100 102.1 | validation 154.0 | 170s
+trial: 250,000 transitions | training100 238.7 | validation 266.0 | 214s
+trial: 300,000 transitions | training100 202.5 | validation 240.2 | 254s
+trial: 350,000 transitions | training100 192.6 | validation 232.5 | 287s
+trial: 400,000 transitions | training100 229.1 | validation 251.4 | 323s
+[2026-12-02 04:35:54,143] INFO Trial 87 finished with value: 241.36963005414862 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0010982613314545833, 'beta1': 0.9334340610208368, 'one_minus_beta2': 0.002385259360701053, 'one_minus_gamma': 0.009477639725436157, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4700037681991455, 'epsilon_end': 0.020974901686471974}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -76.2 | validation -202.5 | 45s
+trial: 100,000 transitions | training100 -40.8 | validation -158.6 | 99s
+trial: 150,000 transitions | training100 2.0 | validation -45.0 | 174s
+trial: 200,000 transitions | training100 52.4 | validation 48.5 | 257s
+trial: 250,000 transitions | training100 129.3 | validation 99.3 | 327s
+trial: 300,000 transitions | training100 162.3 | validation 186.7 | 389s
+[2026-12-02 04:42:23,655] INFO Trial 88 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -87.9 | validation -136.7 | 47s
+trial: 100,000 transitions | training100 -48.7 | validation -38.2 | 108s
+trial: 150,000 transitions | training100 4.2 | validation 218.9 | 175s
+trial: 200,000 transitions | training100 140.7 | validation 193.1 | 242s
+trial: 250,000 transitions | training100 208.9 | validation 143.9 | 306s
+trial: 300,000 transitions | training100 234.2 | validation 218.6 | 365s
+trial: 350,000 transitions | training100 264.3 | validation 276.1 | 421s
+trial: 400,000 transitions | training100 239.9 | validation 241.9 | 477s
+[2026-12-02 04:50:21,393] INFO Trial 89 finished with value: 245.5075819201874 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013113161444718937, 'beta1': 0.9613417338688903, 'one_minus_beta2': 0.023772240215850417, 'one_minus_gamma': 0.005478757402291055, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.4854006616880147, 'epsilon_end': 0.017593453166619304}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -89.0 | validation -187.2 | 25s
+trial: 100,000 transitions | training100 -41.6 | validation -95.2 | 64s
+trial: 150,000 transitions | training100 -14.3 | validation 23.9 | 125s
+trial: 200,000 transitions | training100 103.2 | validation 183.0 | 176s
+trial: 250,000 transitions | training100 238.4 | validation 208.4 | 219s
+trial: 300,000 transitions | training100 118.1 | validation 190.5 | 258s
+trial: 350,000 transitions | training100 240.8 | validation 274.5 | 292s
+trial: 400,000 transitions | training100 191.4 | validation 190.0 | 326s
+[2026-12-02 04:55:47,458] INFO Trial 90 finished with value: 218.35312810594618 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.001559385438989165, 'beta1': 0.9407157130176859, 'one_minus_beta2': 0.00447400199432268, 'one_minus_gamma': 0.00651254225817873, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.40351988931332616, 'epsilon_end': 0.011927837565972469}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -76.2 | validation -136.7 | 27s
+trial: 100,000 transitions | training100 -44.3 | validation -60.7 | 64s
+trial: 150,000 transitions | training100 9.2 | validation 142.2 | 116s
+trial: 200,000 transitions | training100 202.3 | validation 220.7 | 161s
+trial: 250,000 transitions | training100 256.1 | validation 248.5 | 199s
+trial: 300,000 transitions | training100 171.4 | validation 180.8 | 236s
+trial: 350,000 transitions | training100 205.2 | validation 44.2 | 272s
+trial: 400,000 transitions | training100 249.1 | validation 278.9 | 306s
+[2026-12-02 05:00:54,013] INFO Trial 91 finished with value: 167.976955962797 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013478672925455147, 'beta1': 0.9546243495899455, 'one_minus_beta2': 0.006439397308613144, 'one_minus_gamma': 0.006490135964083039, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.42379634045802383, 'epsilon_end': 0.010924075044895527}. Best is trial 55 with value: 255.89560600383683.
+trial: 50,000 transitions | training100 -76.5 | validation -208.7 | 30s
+trial: 100,000 transitions | training100 -42.3 | validation -119.4 | 66s
+trial: 150,000 transitions | training100 12.9 | validation 74.5 | 117s
+trial: 200,000 transitions | training100 263.0 | validation 243.7 | 155s
+trial: 250,000 transitions | training100 214.8 | validation 265.0 | 189s
+trial: 300,000 transitions | training100 193.2 | validation 258.9 | 225s
+trial: 350,000 transitions | training100 232.1 | validation 265.7 | 258s
+trial: 400,000 transitions | training100 216.7 | validation 284.1 | 292s
+[2026-12-02 05:05:45,982] INFO Trial 92 finished with value: 269.58338484858274 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0017620638497662247, 'beta1': 0.9712345791176097, 'one_minus_beta2': 0.0036441804086087375, 'one_minus_gamma': 0.006066514440010541, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4226021195863264, 'epsilon_end': 0.013387386901100832}. Best is trial 92 with value: 269.58338484858274.
+trial: 50,000 transitions | training100 -78.8 | validation -153.0 | 45s
+trial: 100,000 transitions | training100 -46.4 | validation -150.6 | 101s
+trial: 150,000 transitions | training100 -14.4 | validation 143.3 | 173s
+trial: 200,000 transitions | training100 72.7 | validation 137.4 | 247s
+trial: 250,000 transitions | training100 178.9 | validation 229.5 | 313s
+trial: 300,000 transitions | training100 185.7 | validation 226.3 | 377s
+trial: 350,000 transitions | training100 243.0 | validation 198.3 | 437s
+trial: 400,000 transitions | training100 186.8 | validation 14.8 | 495s
+[2026-12-02 05:14:00,729] INFO Trial 93 finished with value: 146.4631202609682 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0012941464779635799, 'beta1': 0.96868265518201, 'one_minus_beta2': 0.023712076827063746, 'one_minus_gamma': 0.005983414082872959, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.46657026825199927, 'epsilon_end': 0.015154826970191616}. Best is trial 92 with value: 269.58338484858274.
+trial: 50,000 transitions | training100 -73.5 | validation -145.8 | 25s
+trial: 100,000 transitions | training100 -34.1 | validation -40.1 | 62s
+trial: 150,000 transitions | training100 -25.6 | validation 245.5 | 118s
+trial: 200,000 transitions | training100 224.7 | validation 3.8 | 168s
+trial: 250,000 transitions | training100 216.2 | validation 97.3 | 211s
+trial: 300,000 transitions | training100 218.1 | validation 221.3 | 246s
+[2026-12-02 05:18:07,342] INFO Trial 94 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -74.7 | validation -181.9 | 26s
+trial: 100,000 transitions | training100 -39.7 | validation -94.7 | 61s
+trial: 150,000 transitions | training100 -60.2 | validation -83.7 | 119s
+trial: 200,000 transitions | training100 -49.6 | validation -1.3 | 188s
+trial: 250,000 transitions | training100 141.5 | validation 237.9 | 238s
+trial: 300,000 transitions | training100 254.4 | validation 57.7 | 277s
+[2026-12-02 05:22:44,459] INFO Trial 95 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -88.2 | validation -109.9 | 49s
+trial: 100,000 transitions | training100 -42.8 | validation -107.0 | 107s
+trial: 150,000 transitions | training100 -4.7 | validation 88.2 | 177s
+trial: 200,000 transitions | training100 89.2 | validation 258.3 | 248s
+trial: 250,000 transitions | training100 214.8 | validation 168.1 | 317s
+trial: 300,000 transitions | training100 228.2 | validation 197.3 | 381s
+trial: 350,000 transitions | training100 147.1 | validation 66.0 | 440s
+trial: 400,000 transitions | training100 200.5 | validation 249.0 | 497s
+[2026-12-02 05:31:02,059] INFO Trial 96 finished with value: 170.7724092343265 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0012229368363289813, 'beta1': 0.9545347359612915, 'one_minus_beta2': 0.020870942671560835, 'one_minus_gamma': 0.005090308031784012, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 2, 'exploration_fraction': 0.47708701697435413, 'epsilon_end': 0.0180318473728923}. Best is trial 92 with value: 269.58338484858274.
+trial: 50,000 transitions | training100 -67.8 | validation -156.4 | 26s
+trial: 100,000 transitions | training100 -34.2 | validation 155.9 | 67s
+trial: 150,000 transitions | training100 92.5 | validation 181.5 | 114s
+trial: 200,000 transitions | training100 197.2 | validation 234.3 | 156s
+trial: 250,000 transitions | training100 224.8 | validation 167.4 | 193s
+trial: 300,000 transitions | training100 201.8 | validation 202.9 | 228s
+trial: 350,000 transitions | training100 106.9 | validation -22.9 | 258s
+trial: 400,000 transitions | training100 257.8 | validation 276.4 | 293s
+[2026-12-02 05:35:55,803] INFO Trial 97 finished with value: 152.13304233347068 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0014045703936488526, 'beta1': 0.950962957667076, 'one_minus_beta2': 0.002937079136471965, 'one_minus_gamma': 0.008854833295158007, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.37142080993781484, 'epsilon_end': 0.01634424406808604}. Best is trial 92 with value: 269.58338484858274.
+trial: 50,000 transitions | training100 -81.4 | validation -147.7 | 26s
+trial: 100,000 transitions | training100 -42.7 | validation -162.3 | 57s
+trial: 150,000 transitions | training100 -32.9 | validation 0.3 | 115s
+trial: 200,000 transitions | training100 102.7 | validation 56.7 | 176s
+trial: 250,000 transitions | training100 252.8 | validation 60.0 | 216s
+trial: 300,000 transitions | training100 232.5 | validation 227.4 | 254s
+[2026-12-02 05:40:09,697] INFO Trial 98 pruned. Conservative median pruning at 300,000 transitions
+trial: 50,000 transitions | training100 -81.5 | validation -150.9 | 29s
+trial: 100,000 transitions | training100 -40.7 | validation -63.2 | 66s
+trial: 150,000 transitions | training100 -19.5 | validation 10.5 | 121s
+trial: 200,000 transitions | training100 85.4 | validation 189.7 | 181s
+trial: 250,000 transitions | training100 249.1 | validation 207.3 | 225s
+trial: 300,000 transitions | training100 249.9 | validation 224.5 | 262s
+trial: 350,000 transitions | training100 235.0 | validation 248.4 | 296s
+trial: 400,000 transitions | training100 226.4 | validation 249.3 | 332s
+[2026-12-02 05:45:42,039] INFO Trial 99 finished with value: 240.74372907411484 and parameters: {'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0015242847493168814, 'beta1': 0.9697874646232737, 'one_minus_beta2': 0.003845384270299683, 'one_minus_gamma': 0.005627451432974453, 'target_interval': 2000, 'buffer_size': 50000, 'batch_size': 64, 'train_every': 4, 'exploration_fraction': 0.4247440519192666, 'epsilon_end': 0.012348230049820611}. Best is trial 92 with value: 269.58338484858274.
+{
+  "completed_trials": 66,
+  "attempted_trials": 100,
+  "best_trial": 92,
+  "best_objective": 269.58338484858274,
+  "best_parameters": {
+    "n_hidden_layers": 2,
+    "hidden_size": 256,
+    "learning_rate": 0.0017620638497662247,
+    "beta1": 0.9712345791176097,
+    "one_minus_beta2": 0.0036441804086087375,
+    "one_minus_gamma": 0.006066514440010541,
+    "target_interval": 2000,
+    "buffer_size": 50000,
+    "batch_size": 64,
+    "train_every": 4,
+    "exploration_fraction": 0.4226021195863264,
+    "epsilon_end": 0.013387386901100832
+  },
+  "best_config": {
+    "seed": 42,
+    "total_steps": 400000,
+    "n_envs": 16,
+    "n_hidden_layers": 2,
+    "hidden_size": 256,
+    "learning_rate": 0.0017620638497662247,
+    "beta1": 0.9712345791176097,
+    "beta2": 0.9963558195913913,
+    "gamma": 0.9939334855599895,
+    "buffer_size": 50000,
+    "batch_size": 64,
+    "learning_starts": 10000,
+    "train_every": 4,
+    "target_interval": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.013387386901100832,
+    "exploration_fraction": 0.4226021195863264,
+    "max_grad_norm": 10.0,
+    "double_dqn": true,
+    "eval_interval": 50000
+  },
+  "baseline_trial": 1,
+  "baseline_objective": 73.32035018164963,
+  "improvement_over_original": 196.2630346669331
+}
+=== REAL OPTUNA SEARCH FINISHED ===
+Best short-budget configuration: {'seed': 42, 'total_steps': 400000, 'n_envs': 16, 'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0017620638497662247, 'beta1': 0.9712345791176097, 'beta2': 0.9963558195913913, 'gamma': 0.9939334855599895, 'buffer_size': 50000, 'batch_size': 64, 'learning_starts': 10000, 'train_every': 4, 'target_interval': 2000, 'epsilon_start': 1.0, 'epsilon_end': 0.013387386901100832, 'exploration_fraction': 0.4226021195863264, 'max_grad_norm': 10.0, 'double_dqn': True, 'eval_interval': 50000}
+Best / original objective: 269.58338484858274 73.32035018164963
+Importance: {'status': 'Estimated from completed trial objectives', 'values': {'target_interval': 0.3466559668590122, 'beta1': 0.23217916633994345, 'hidden_size': 0.11525390481290908, 'buffer_size': 0.07195492059649987, 'one_minus_beta2': 0.05614040876729187, 'n_hidden_layers': 0.053201909647820754, 'batch_size': 0.03383615983997253, 'exploration_fraction': 0.028764359058245318, 'one_minus_gamma': 0.022410372714150095, 'train_every': 0.018171992984215773, 'learning_rate': 0.016977881695651273, 'epsilon_end': 0.004452956684288053}, 'note': 'one_minus_beta2 and one_minus_gamma are logarithmic complement coordinates'}
+=== FULL-BUDGET MULTI-SEED CONFIRMATION START ===
+run: 50,000 transitions | training100 -94.4 | validation -134.3 | 29s
+run: 100,000 transitions | training100 -64.7 | validation -54.2 | 67s
+run: 150,000 transitions | training100 -56.4 | validation -72.5 | 109s
+run: 200,000 transitions | training100 -48.2 | validation -2.1 | 176s
+run: 250,000 transitions | training100 17.5 | validation 223.5 | 236s
+run: 300,000 transitions | training100 210.4 | validation 237.0 | 282s
+run: 350,000 transitions | training100 241.9 | validation 244.0 | 324s
+run: 400,000 transitions | training100 250.6 | validation 256.1 | 364s
+run: 450,000 transitions | training100 256.2 | validation 272.2 | 400s
+run: 500,000 transitions | training100 243.4 | validation 257.5 | 438s
+run: 550,000 transitions | training100 245.8 | validation 243.6 | 475s
+run: 600,000 transitions | training100 247.9 | validation 270.9 | 511s
+run: 650,000 transitions | training100 259.1 | validation 272.5 | 549s
+run: 700,000 transitions | training100 263.2 | validation 267.4 | 584s
+run: 750,000 transitions | training100 269.7 | validation 258.8 | 620s
+run: 800,000 transitions | training100 257.5 | validation 259.0 | 656s
+run: 850,000 transitions | training100 264.9 | validation 263.3 | 692s
+run: 900,000 transitions | training100 266.7 | validation 274.8 | 727s
+run: 950,000 transitions | training100 272.8 | validation 270.5 | 760s
+run: 1,000,000 transitions | training100 273.2 | validation 273.9 | 793s
+run: 50,000 transitions | training100 -103.2 | validation -186.2 | 31s
+run: 100,000 transitions | training100 -75.0 | validation -156.9 | 61s
+run: 150,000 transitions | training100 -60.0 | validation -39.8 | 105s
+run: 200,000 transitions | training100 -54.6 | validation -36.4 | 167s
+run: 250,000 transitions | training100 -34.5 | validation -39.7 | 235s
+run: 300,000 transitions | training100 15.9 | validation 170.6 | 300s
+run: 350,000 transitions | training100 177.0 | validation 208.3 | 346s
+run: 400,000 transitions | training100 255.9 | validation 247.6 | 386s
+run: 450,000 transitions | training100 230.4 | validation 236.8 | 427s
+run: 500,000 transitions | training100 246.7 | validation 265.8 | 468s
+run: 550,000 transitions | training100 251.4 | validation 238.8 | 506s
+run: 600,000 transitions | training100 229.8 | validation 247.1 | 546s
+run: 650,000 transitions | training100 231.1 | validation 238.2 | 587s
+run: 700,000 transitions | training100 212.0 | validation 253.9 | 627s
+run: 750,000 transitions | training100 236.9 | validation 272.5 | 663s
+run: 800,000 transitions | training100 256.6 | validation 252.2 | 701s
+run: 850,000 transitions | training100 240.9 | validation 252.2 | 737s
+run: 900,000 transitions | training100 243.2 | validation 250.2 | 775s
+run: 950,000 transitions | training100 257.1 | validation 258.2 | 809s
+run: 1,000,000 transitions | training100 232.4 | validation 244.9 | 844s
+run: 50,000 transitions | training100 -108.9 | validation -128.6 | 29s
+run: 100,000 transitions | training100 -68.0 | validation -123.2 | 66s
+run: 150,000 transitions | training100 -43.6 | validation -27.7 | 110s
+run: 200,000 transitions | training100 -58.5 | validation -60.3 | 174s
+run: 250,000 transitions | training100 -43.3 | validation -9.3 | 244s
+run: 300,000 transitions | training100 33.0 | validation 76.1 | 310s
+run: 350,000 transitions | training100 148.1 | validation 217.4 | 358s
+run: 400,000 transitions | training100 195.9 | validation 230.5 | 401s
+run: 450,000 transitions | training100 217.6 | validation 264.0 | 439s
+run: 500,000 transitions | training100 242.0 | validation 263.1 | 478s
+run: 550,000 transitions | training100 255.5 | validation 250.2 | 514s
+run: 600,000 transitions | training100 271.3 | validation 265.8 | 550s
+run: 650,000 transitions | training100 226.7 | validation 259.1 | 584s
+run: 700,000 transitions | training100 272.3 | validation 282.6 | 619s
+run: 750,000 transitions | training100 250.0 | validation 258.8 | 654s
+run: 800,000 transitions | training100 274.2 | validation 281.8 | 687s
+run: 850,000 transitions | training100 263.9 | validation 283.8 | 721s
+run: 900,000 transitions | training100 278.4 | validation 280.6 | 755s
+run: 950,000 transitions | training100 281.2 | validation 278.6 | 789s
+run: 1,000,000 transitions | training100 279.7 | validation 261.5 | 824s
+run: 50,000 transitions | training100 -102.3 | validation -170.8 | 30s
+run: 100,000 transitions | training100 -63.8 | validation -158.8 | 63s
+run: 150,000 transitions | training100 -58.3 | validation -175.1 | 100s
+run: 200,000 transitions | training100 -69.7 | validation -19.5 | 166s
+run: 250,000 transitions | training100 -36.0 | validation -23.9 | 238s
+run: 300,000 transitions | training100 14.0 | validation -13.4 | 304s
+run: 350,000 transitions | training100 56.6 | validation -8.3 | 364s
+run: 400,000 transitions | training100 117.1 | validation 247.1 | 416s
+run: 450,000 transitions | training100 270.7 | validation 273.7 | 453s
+run: 500,000 transitions | training100 248.4 | validation 267.4 | 488s
+run: 550,000 transitions | training100 237.8 | validation 269.6 | 523s
+run: 600,000 transitions | training100 244.3 | validation 213.0 | 559s
+run: 650,000 transitions | training100 248.1 | validation 270.3 | 593s
+run: 700,000 transitions | training100 269.3 | validation 266.9 | 627s
+run: 750,000 transitions | training100 261.5 | validation 250.7 | 662s
+run: 800,000 transitions | training100 228.7 | validation 281.9 | 695s
+run: 850,000 transitions | training100 252.8 | validation 251.6 | 730s
+run: 900,000 transitions | training100 238.7 | validation 241.9 | 767s
+run: 950,000 transitions | training100 266.8 | validation 265.2 | 802s
+run: 1,000,000 transitions | training100 260.4 | validation 272.5 | 836s
+run: 50,000 transitions | training100 -93.7 | validation -233.9 | 30s
+run: 100,000 transitions | training100 -65.1 | validation -168.1 | 61s
+run: 150,000 transitions | training100 -50.6 | validation -55.8 | 104s
+run: 200,000 transitions | training100 -48.2 | validation -23.1 | 169s
+run: 250,000 transitions | training100 -51.9 | validation -53.8 | 240s
+run: 300,000 transitions | training100 -53.2 | validation -19.9 | 310s
+run: 350,000 transitions | training100 134.2 | validation 173.9 | 362s
+run: 400,000 transitions | training100 219.3 | validation 263.1 | 400s
+run: 450,000 transitions | training100 226.2 | validation 233.3 | 442s
+run: 500,000 transitions | training100 208.8 | validation 259.0 | 485s
+run: 550,000 transitions | training100 240.0 | validation 273.5 | 523s
+run: 600,000 transitions | training100 249.1 | validation 244.9 | 561s
+run: 650,000 transitions | training100 258.2 | validation 267.4 | 597s
+run: 700,000 transitions | training100 256.5 | validation 218.3 | 632s
+run: 750,000 transitions | training100 273.8 | validation 276.9 | 666s
+run: 800,000 transitions | training100 247.3 | validation 280.8 | 700s
+run: 850,000 transitions | training100 267.6 | validation 279.7 | 735s
+run: 900,000 transitions | training100 268.1 | validation 278.6 | 768s
+run: 950,000 transitions | training100 269.3 | validation 283.8 | 803s
+run: 1,000,000 transitions | training100 271.4 | validation 283.3 | 836s
+run: 50,000 transitions | training100 -119.9 | validation -123.7 | 26s
+run: 100,000 transitions | training100 -89.7 | validation -138.7 | 57s
+run: 150,000 transitions | training100 -69.1 | validation -177.5 | 91s
+run: 200,000 transitions | training100 -33.8 | validation -80.4 | 129s
+run: 250,000 transitions | training100 -5.2 | validation 32.8 | 175s
+run: 300,000 transitions | training100 42.5 | validation 238.3 | 222s
+run: 350,000 transitions | training100 94.9 | validation 205.4 | 267s
+run: 400,000 transitions | training100 146.4 | validation 140.4 | 310s
+run: 450,000 transitions | training100 94.2 | validation 148.1 | 347s
+run: 500,000 transitions | training100 255.0 | validation 102.1 | 386s
+run: 550,000 transitions | training100 227.9 | validation 233.6 | 421s
+run: 600,000 transitions | training100 250.1 | validation 274.2 | 454s
+run: 650,000 transitions | training100 253.7 | validation 241.2 | 487s
+run: 700,000 transitions | training100 279.2 | validation 211.3 | 519s
+run: 750,000 transitions | training100 230.3 | validation 239.2 | 551s
+run: 800,000 transitions | training100 219.6 | validation 219.3 | 583s
+run: 850,000 transitions | training100 248.1 | validation 275.1 | 615s
+run: 900,000 transitions | training100 275.3 | validation 286.6 | 647s
+run: 950,000 transitions | training100 281.7 | validation 224.6 | 683s
+run: 1,000,000 transitions | training100 263.9 | validation 289.0 | 714s
+run: 50,000 transitions | training100 -115.0 | validation -159.5 | 25s
+run: 100,000 transitions | training100 -86.9 | validation -173.6 | 56s
+run: 150,000 transitions | training100 -70.4 | validation -123.3 | 89s
+run: 200,000 transitions | training100 -32.3 | validation -16.9 | 130s
+run: 250,000 transitions | training100 -6.4 | validation 195.1 | 169s
+run: 300,000 transitions | training100 4.2 | validation 170.5 | 215s
+run: 350,000 transitions | training100 40.1 | validation 63.8 | 263s
+run: 400,000 transitions | training100 102.8 | validation -17.9 | 311s
+run: 450,000 transitions | training100 92.3 | validation 99.0 | 353s
+run: 500,000 transitions | training100 178.3 | validation 284.7 | 393s
+run: 550,000 transitions | training100 182.8 | validation 266.8 | 431s
+run: 600,000 transitions | training100 190.4 | validation 250.2 | 466s
+run: 650,000 transitions | training100 248.9 | validation 259.7 | 500s
+run: 700,000 transitions | training100 253.1 | validation 287.5 | 532s
+run: 750,000 transitions | training100 254.3 | validation 283.4 | 567s
+run: 800,000 transitions | training100 253.2 | validation 280.8 | 600s
+run: 850,000 transitions | training100 265.6 | validation 281.0 | 634s
+run: 900,000 transitions | training100 259.6 | validation 269.2 | 665s
+run: 950,000 transitions | training100 276.9 | validation 280.4 | 696s
+run: 1,000,000 transitions | training100 270.7 | validation 285.1 | 727s
+run: 50,000 transitions | training100 -110.8 | validation -25.0 | 27s
+run: 100,000 transitions | training100 -84.7 | validation -173.7 | 59s
+run: 150,000 transitions | training100 -72.7 | validation -544.7 | 92s
+run: 200,000 transitions | training100 -40.8 | validation 137.9 | 129s
+run: 250,000 transitions | training100 -7.2 | validation 142.7 | 169s
+run: 300,000 transitions | training100 7.9 | validation 167.1 | 217s
+run: 350,000 transitions | training100 64.3 | validation -16.3 | 267s
+run: 400,000 transitions | training100 150.4 | validation 209.1 | 311s
+run: 450,000 transitions | training100 255.0 | validation 149.7 | 349s
+run: 500,000 transitions | training100 229.8 | validation 218.4 | 385s
+run: 550,000 transitions | training100 233.2 | validation 272.2 | 420s
+run: 600,000 transitions | training100 162.5 | validation 232.5 | 455s
+run: 650,000 transitions | training100 265.4 | validation 251.2 | 489s
+run: 700,000 transitions | training100 262.3 | validation 219.1 | 524s
+run: 750,000 transitions | training100 261.5 | validation 273.9 | 559s
+run: 800,000 transitions | training100 275.9 | validation 286.7 | 590s
+run: 850,000 transitions | training100 271.6 | validation 265.9 | 623s
+run: 900,000 transitions | training100 237.8 | validation 226.0 | 654s
+run: 950,000 transitions | training100 256.3 | validation 287.8 | 685s
+run: 1,000,000 transitions | training100 264.1 | validation 280.8 | 719s
+run: 50,000 transitions | training100 -108.7 | validation -126.1 | 30s
+run: 100,000 transitions | training100 -84.5 | validation -268.0 | 64s
+run: 150,000 transitions | training100 -65.8 | validation -43.5 | 100s
+run: 200,000 transitions | training100 -40.6 | validation -66.4 | 134s
+run: 250,000 transitions | training100 5.4 | validation 166.3 | 177s
+run: 300,000 transitions | training100 39.1 | validation 141.3 | 226s
+run: 350,000 transitions | training100 82.6 | validation 176.2 | 273s
+run: 400,000 transitions | training100 118.7 | validation 118.5 | 315s
+run: 450,000 transitions | training100 248.1 | validation 269.6 | 352s
+run: 500,000 transitions | training100 225.1 | validation 231.2 | 385s
+run: 550,000 transitions | training100 227.7 | validation 42.0 | 417s
+run: 600,000 transitions | training100 269.3 | validation 243.0 | 453s
+run: 650,000 transitions | training100 265.0 | validation 272.4 | 486s
+run: 700,000 transitions | training100 275.1 | validation 191.2 | 518s
+run: 750,000 transitions | training100 226.4 | validation 267.4 | 551s
+run: 800,000 transitions | training100 258.2 | validation 262.5 | 582s
+run: 850,000 transitions | training100 277.8 | validation 276.8 | 614s
+run: 900,000 transitions | training100 275.0 | validation 286.3 | 645s
+run: 950,000 transitions | training100 264.1 | validation 251.1 | 679s
+run: 1,000,000 transitions | training100 264.0 | validation 257.9 | 712s
+run: 50,000 transitions | training100 -103.2 | validation -168.5 | 26s
+run: 100,000 transitions | training100 -83.4 | validation -120.3 | 55s
+run: 150,000 transitions | training100 -67.8 | validation -132.0 | 92s
+run: 200,000 transitions | training100 -31.2 | validation -134.7 | 135s
+run: 250,000 transitions | training100 17.4 | validation 226.8 | 177s
+run: 300,000 transitions | training100 51.4 | validation 189.3 | 228s
+run: 350,000 transitions | training100 83.9 | validation 205.2 | 276s
+run: 400,000 transitions | training100 185.7 | validation 65.3 | 317s
+run: 450,000 transitions | training100 201.6 | validation 266.3 | 351s
+run: 500,000 transitions | training100 229.2 | validation -76.2 | 386s
+run: 550,000 transitions | training100 232.1 | validation 222.1 | 422s
+run: 600,000 transitions | training100 231.8 | validation 219.7 | 456s
+run: 650,000 transitions | training100 269.1 | validation 268.7 | 491s
+run: 700,000 transitions | training100 249.1 | validation 199.5 | 528s
+run: 750,000 transitions | training100 231.0 | validation 251.5 | 563s
+run: 800,000 transitions | training100 259.0 | validation 178.1 | 597s
+run: 850,000 transitions | training100 276.3 | validation 264.1 | 630s
+run: 900,000 transitions | training100 263.3 | validation 275.3 | 661s
+run: 950,000 transitions | training100 248.1 | validation 219.0 | 694s
+run: 1,000,000 transitions | training100 278.7 | validation 257.9 | 726s
+run: 50,000 transitions | training100 -125.5 | validation -147.5 | 17s
+run: 100,000 transitions | training100 -111.5 | validation -135.8 | 37s
+run: 150,000 transitions | training100 -77.5 | validation -186.1 | 60s
+run: 200,000 transitions | training100 -57.6 | validation -176.8 | 80s
+run: 250,000 transitions | training100 -24.8 | validation -60.6 | 113s
+run: 300,000 transitions | training100 -20.1 | validation -948.8 | 155s
+run: 350,000 transitions | training100 17.3 | validation 149.6 | 196s
+run: 400,000 transitions | training100 98.1 | validation 240.9 | 232s
+run: 450,000 transitions | training100 179.8 | validation 16.5 | 267s
+run: 500,000 transitions | training100 109.8 | validation -151.4 | 312s
+run: 550,000 transitions | training100 45.4 | validation 160.0 | 360s
+run: 600,000 transitions | training100 229.2 | validation 165.9 | 384s
+run: 650,000 transitions | training100 257.0 | validation 166.3 | 415s
+run: 700,000 transitions | training100 263.9 | validation 122.1 | 442s
+run: 750,000 transitions | training100 274.2 | validation 282.6 | 466s
+run: 800,000 transitions | training100 207.8 | validation 218.3 | 491s
+run: 850,000 transitions | training100 132.1 | validation 212.1 | 512s
+run: 900,000 transitions | training100 250.3 | validation 243.8 | 537s
+run: 950,000 transitions | training100 255.5 | validation 261.5 | 560s
+run: 1,000,000 transitions | training100 269.8 | validation 275.8 | 581s
+run: 50,000 transitions | training100 -142.3 | validation -104.7 | 17s
+run: 100,000 transitions | training100 -90.5 | validation -149.3 | 36s
+run: 150,000 transitions | training100 -79.3 | validation -243.5 | 54s
+run: 200,000 transitions | training100 -44.8 | validation -93.7 | 80s
+run: 250,000 transitions | training100 -25.8 | validation -26.6 | 113s
+run: 300,000 transitions | training100 26.2 | validation 156.7 | 150s
+run: 350,000 transitions | training100 44.6 | validation 155.3 | 185s
+run: 400,000 transitions | training100 82.9 | validation 100.3 | 227s
+run: 450,000 transitions | training100 181.4 | validation 191.6 | 261s
+run: 500,000 transitions | training100 225.7 | validation 253.1 | 289s
+run: 550,000 transitions | training100 155.0 | validation -237.5 | 337s
+run: 600,000 transitions | training100 -86.6 | validation -151.6 | 386s
+run: 650,000 transitions | training100 29.5 | validation 138.2 | 413s
+run: 700,000 transitions | training100 156.8 | validation 244.3 | 439s
+run: 750,000 transitions | training100 239.2 | validation 154.9 | 466s
+run: 800,000 transitions | training100 238.4 | validation 136.5 | 492s
+run: 850,000 transitions | training100 188.8 | validation 267.1 | 516s
+run: 900,000 transitions | training100 211.8 | validation 253.3 | 539s
+run: 950,000 transitions | training100 262.8 | validation 275.0 | 564s
+run: 1,000,000 transitions | training100 253.8 | validation 247.8 | 588s
+run: 50,000 transitions | training100 -135.9 | validation -39.1 | 23s
+run: 100,000 transitions | training100 -107.5 | validation -157.0 | 43s
+run: 150,000 transitions | training100 -75.7 | validation -178.5 | 63s
+run: 200,000 transitions | training100 -57.0 | validation -148.2 | 85s
+run: 250,000 transitions | training100 -33.0 | validation -125.8 | 113s
+run: 300,000 transitions | training100 1.1 | validation 196.0 | 153s
+run: 350,000 transitions | training100 50.8 | validation -160.8 | 190s
+run: 400,000 transitions | training100 89.0 | validation 229.7 | 225s
+run: 450,000 transitions | training100 189.9 | validation 220.0 | 259s
+run: 500,000 transitions | training100 233.8 | validation 236.5 | 285s
+run: 550,000 transitions | training100 198.2 | validation 192.5 | 311s
+run: 600,000 transitions | training100 196.0 | validation 206.2 | 336s
+run: 650,000 transitions | training100 261.0 | validation 270.8 | 359s
+run: 700,000 transitions | training100 248.6 | validation 276.0 | 381s
+run: 750,000 transitions | training100 97.6 | validation 29.9 | 408s
+run: 800,000 transitions | training100 69.6 | validation 23.8 | 444s
+run: 850,000 transitions | training100 85.5 | validation 258.2 | 492s
+run: 900,000 transitions | training100 189.4 | validation 93.1 | 542s
+run: 950,000 transitions | training100 272.3 | validation 268.3 | 565s
+run: 1,000,000 transitions | training100 263.3 | validation 244.4 | 591s
+run: 50,000 transitions | training100 -114.2 | validation -122.3 | 20s
+run: 100,000 transitions | training100 -97.7 | validation -91.8 | 44s
+run: 150,000 transitions | training100 -76.5 | validation -175.5 | 66s
+run: 200,000 transitions | training100 -46.3 | validation -144.9 | 93s
+run: 250,000 transitions | training100 -16.8 | validation -165.0 | 126s
+run: 300,000 transitions | training100 14.5 | validation 244.0 | 165s
+run: 350,000 transitions | training100 58.2 | validation 163.2 | 205s
+run: 400,000 transitions | training100 98.0 | validation 127.3 | 253s
+run: 450,000 transitions | training100 141.4 | validation -12.6 | 300s
+run: 500,000 transitions | training100 75.6 | validation -108.5 | 379s
+run: 550,000 transitions | training100 74.3 | validation -158.0 | 444s
+run: 600,000 transitions | training100 38.6 | validation -257.7 | 502s
+run: 650,000 transitions | training100 151.7 | validation 222.0 | 540s
+run: 700,000 transitions | training100 204.2 | validation 223.5 | 581s
+run: 750,000 transitions | training100 205.7 | validation 137.1 | 611s
+run: 800,000 transitions | training100 230.3 | validation 226.5 | 639s
+run: 850,000 transitions | training100 174.5 | validation 195.1 | 667s
+run: 900,000 transitions | training100 -48.5 | validation -8.3 | 692s
+run: 950,000 transitions | training100 -63.2 | validation -115.9 | 745s
+run: 1,000,000 transitions | training100 208.5 | validation 232.6 | 787s
+run: 50,000 transitions | training100 -117.7 | validation -148.5 | 18s
+run: 100,000 transitions | training100 -93.2 | validation -179.7 | 43s
+run: 150,000 transitions | training100 -71.3 | validation -48.8 | 74s
+run: 200,000 transitions | training100 -51.2 | validation -74.0 | 104s
+run: 250,000 transitions | training100 -21.8 | validation -28.1 | 142s
+run: 300,000 transitions | training100 5.8 | validation 218.6 | 191s
+run: 350,000 transitions | training100 66.6 | validation 97.5 | 242s
+run: 400,000 transitions | training100 121.6 | validation 186.9 | 289s
+run: 450,000 transitions | training100 228.8 | validation 233.0 | 325s
+run: 500,000 transitions | training100 273.9 | validation 245.7 | 352s
+run: 550,000 transitions | training100 205.1 | validation 226.6 | 378s
+run: 600,000 transitions | training100 253.3 | validation 74.0 | 407s
+run: 650,000 transitions | training100 254.8 | validation 277.9 | 434s
+run: 700,000 transitions | training100 222.6 | validation 248.2 | 464s
+run: 750,000 transitions | training100 275.0 | validation 271.7 | 489s
+run: 800,000 transitions | training100 272.2 | validation 246.0 | 520s
+run: 850,000 transitions | training100 267.0 | validation 264.0 | 544s
+run: 900,000 transitions | training100 275.2 | validation 271.5 | 572s
+run: 950,000 transitions | training100 259.8 | validation 275.2 | 596s
+run: 1,000,000 transitions | training100 242.4 | validation 278.6 | 623s
+run: 50,000 transitions | training100 -117.6 | validation -152.5 | 56s
+run: 100,000 transitions | training100 -94.9 | validation -106.6 | 128s
+run: 150,000 transitions | training100 -70.2 | validation -104.9 | 198s
+run: 200,000 transitions | training100 -50.2 | validation -22.3 | 268s
+run: 250,000 transitions | training100 -13.4 | validation -126.9 | 353s
+run: 300,000 transitions | training100 12.3 | validation 191.6 | 436s
+run: 350,000 transitions | training100 51.7 | validation 154.5 | 527s
+run: 400,000 transitions | training100 75.7 | validation -121.9 | 616s
+run: 450,000 transitions | training100 -13.7 | validation -51.5 | 730s
+run: 500,000 transitions | training100 -80.6 | validation -42.2 | 841s
+run: 550,000 transitions | training100 -71.4 | validation -54.0 | 955s
+run: 600,000 transitions | training100 226.4 | validation 159.8 | 1036s
+run: 650,000 transitions | training100 237.0 | validation 245.6 | 1110s
+run: 700,000 transitions | training100 89.4 | validation 79.8 | 1175s
+run: 750,000 transitions | training100 162.8 | validation 228.5 | 1245s
+run: 800,000 transitions | training100 226.3 | validation 281.1 | 1316s
+run: 850,000 transitions | training100 263.7 | validation 277.5 | 1392s
+run: 900,000 transitions | training100 244.7 | validation 284.3 | 1466s
+run: 950,000 transitions | training100 226.0 | validation 252.2 | 1544s
+run: 1,000,000 transitions | training100 238.9 | validation 254.0 | 1612s
+run: 50,000 transitions | training100 -126.0 | validation -196.3 | 54s
+run: 100,000 transitions | training100 -94.1 | validation -199.7 | 128s
+run: 150,000 transitions | training100 -75.9 | validation -53.4 | 191s
+run: 200,000 transitions | training100 -49.9 | validation -48.3 | 255s
+run: 250,000 transitions | training100 -27.1 | validation 82.5 | 321s
+run: 300,000 transitions | training100 -10.0 | validation 96.0 | 410s
+run: 350,000 transitions | training100 0.3 | validation 37.8 | 491s
+run: 400,000 transitions | training100 63.1 | validation 132.0 | 573s
+run: 450,000 transitions | training100 149.3 | validation 191.6 | 641s
+run: 500,000 transitions | training100 197.4 | validation 87.1 | 716s
+run: 550,000 transitions | training100 257.9 | validation 254.8 | 786s
+run: 600,000 transitions | training100 253.5 | validation 277.4 | 846s
+run: 650,000 transitions | training100 244.1 | validation 280.7 | 903s
+run: 700,000 transitions | training100 209.7 | validation 247.1 | 963s
+run: 750,000 transitions | training100 245.0 | validation 271.6 | 1031s
+run: 800,000 transitions | training100 217.3 | validation 245.4 | 1101s
+run: 850,000 transitions | training100 264.5 | validation 270.7 | 1178s
+run: 900,000 transitions | training100 278.2 | validation 273.8 | 1249s
+run: 950,000 transitions | training100 251.6 | validation 287.9 | 1324s
+run: 1,000,000 transitions | training100 251.7 | validation 284.8 | 1403s
+run: 50,000 transitions | training100 -131.2 | validation -288.0 | 72s
+run: 100,000 transitions | training100 -98.5 | validation -78.5 | 151s
+run: 150,000 transitions | training100 -69.3 | validation -157.2 | 223s
+run: 200,000 transitions | training100 -50.0 | validation -177.9 | 295s
+run: 250,000 transitions | training100 -20.0 | validation -68.2 | 385s
+run: 300,000 transitions | training100 4.8 | validation 251.3 | 478s
+run: 350,000 transitions | training100 51.8 | validation 180.8 | 576s
+run: 400,000 transitions | training100 72.2 | validation 258.5 | 663s
+Traceback (most recent call last):
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_logging.py", line 41, in log_output
+    yield
+  File "/var/folders/5v/fh7jthbs2731s8l3pvlmp7cc0000gn/T/ipykernel_66154/1410653687.py", line 48, in <module>
+    selection = hpo.confirm_configurations(globals(), study, SEARCH, top_k=CONFIRM_TOP_K,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna_search.py", line 289, in confirm_configurations
+    result = scope["train"](config, "run", output_dir=directory, save_stages=True,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/folders/5v/fh7jthbs2731s8l3pvlmp7cc0000gn/T/ipykernel_66154/4004779664.py", line 183, in train
+    next_states, rewards, dones, infos = env.step(actions)
+                                         ^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 171, in step
+    return self.step_wait()
+           ^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 57, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/time_limit.py", line 57, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+                                                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/order_enforcing.py", line 56, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/wrappers/env_checker.py", line 49, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/envs/box2d/lunar_lander.py", line 631, in step
+    self.world.Step(1.0 / FPS, 6 * 30, 2 * 30)
+  File "/Users/thomastopuz/zhaw/sem7/rl/gradedLab2/.venv/lib/python3.12/site-packages/gymnasium/envs/box2d/lunar_lander.py", line 65, in BeginContact
+    def BeginContact(self, contact):
+    
+KeyboardInterrupt
+=== CELL STOPPED BEFORE COMPLETION ===

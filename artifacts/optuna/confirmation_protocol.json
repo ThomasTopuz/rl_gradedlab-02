@@ -1,0 +1,92 @@
+{
+  "candidates": {
+    "original": {
+      "n_hidden_layers": 2,
+      "hidden_size": 128,
+      "learning_rate": 0.0005,
+      "beta1": 0.9,
+      "one_minus_beta2": 0.001,
+      "one_minus_gamma": 0.01,
+      "target_interval": 2000,
+      "buffer_size": 100000,
+      "batch_size": 128,
+      "train_every": 4,
+      "exploration_fraction": 0.25,
+      "epsilon_end": 0.05
+    },
+    "trial_0092": {
+      "n_hidden_layers": 2,
+      "hidden_size": 256,
+      "learning_rate": 0.0017620638497662247,
+      "beta1": 0.9712345791176097,
+      "one_minus_beta2": 0.0036441804086087375,
+      "one_minus_gamma": 0.006066514440010541,
+      "target_interval": 2000,
+      "buffer_size": 50000,
+      "batch_size": 64,
+      "train_every": 4,
+      "exploration_fraction": 0.4226021195863264,
+      "epsilon_end": 0.013387386901100832
+    },
+    "trial_0055": {
+      "n_hidden_layers": 2,
+      "hidden_size": 256,
+      "learning_rate": 0.0015367995874720909,
+      "beta1": 0.9592737942844879,
+      "one_minus_beta2": 0.04764403737695661,
+      "one_minus_gamma": 0.0028998886062036335,
+      "target_interval": 2000,
+      "buffer_size": 50000,
+      "batch_size": 64,
+      "train_every": 8,
+      "exploration_fraction": 0.47876637102347785,
+      "epsilon_end": 0.015381118004176842
+    },
+    "trial_0089": {
+      "n_hidden_layers": 2,
+      "hidden_size": 256,
+      "learning_rate": 0.0013113161444718937,
+      "beta1": 0.9613417338688903,
+      "one_minus_beta2": 0.023772240215850417,
+      "one_minus_gamma": 0.005478757402291055,
+      "target_interval": 2000,
+      "buffer_size": 50000,
+      "batch_size": 64,
+      "train_every": 2,
+      "exploration_fraction": 0.4854006616880147,
+      "epsilon_end": 0.017593453166619304
+    }
+  },
+  "total_steps": 1000000,
+  "training_seeds": [
+    42,
+    7,
+    123,
+    2026,
+    31415
+  ],
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "eval_interval": 50000,
+  "selection": "Mean of last-three checkpoint objectives across training seeds"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "Estimated from completed trial objectives",
+  "values": {
+    "target_interval": 0.3466559668590122,
+    "beta1": 0.23217916633994345,
+    "hidden_size": 0.11525390481290908,
+    "buffer_size": 0.07195492059649987,
+    "one_minus_beta2": 0.05614040876729187,
+    "n_hidden_layers": 0.053201909647820754,
+    "batch_size": 0.03383615983997253,
+    "exploration_fraction": 0.028764359058245318,
+    "one_minus_gamma": 0.022410372714150095,
+    "train_every": 0.018171992984215773,
+    "learning_rate": 0.016977881695651273,
+    "epsilon_end": 0.004452956684288053
+  },
+  "note": "one_minus_beta2 and one_minus_gamma are logarithmic complement coordinates"
+}

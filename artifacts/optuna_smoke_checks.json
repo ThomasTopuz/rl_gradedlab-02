@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "experiment": "SMOKE ONLY, not the full optimization",
+  "device": "mps",
+  "trials": 2,
+  "trial_steps": 16000,
+  "validation_seeds": [
+    10000,
+    10001
+  ],
+  "confirmation_steps": 16000,
+  "confirmation_training_seeds": [
+    42,
+    7,
+    123,
+    2026,
+    31415
+  ],
+  "checks": [
+    "Existing replay, optimizer, Bellman target and timeout checks",
+    "1/2/3-layer checkpoint round trips, Adam betas, fractional schedule, legacy loading",
+    "Two real Optuna trials: original first, 12 distributions, actual learning, transition schedules, last-three objective and SQLite resume",
+    "All five requested visualizations export as standalone HTML",
+    "Exploration-aware pruning guard and persistence of pruned trial logs/checkpoints",
+    "Multi-seed full-stage wiring, validation-only selection, paired fresh-environment test and cached confirmation",
+    "Actual notebook evaluation, plots, robustness, three-page report, inference and all three videos"
+  ],
+  "trial_objectives": [
+    -270.8848269059593,
+    -416.2906320042637
+  ],
+  "source_sha256": "84e6ab28fac67154b3c1938563e612c97b24f481cbcda3177f378e62d93aaeca"
+}

@@ -1,3 +1,21 @@
+OPTUNA WORKFLOW UPDATE
+Default compute backend: Apple Metal (MPS). The previous CPU Optuna study was removed.
+The notebook now replaces manual tuning with resumable Optuna TPE over exactly
+12 parameters. Install requirements.txt and keep optuna_search.py and
+smoke_optuna.py beside the notebook. Run python smoke_optuna.py to test wiring.
+The integration smoke test has passed; the full 100-trial optimization has NOT
+been run. Executing the optimization cell starts/resumes that expensive study,
+then performs million-transition multi-seed confirmation using validation only.
+New results, paired test comparisons, report and videos go to artifacts/optuna/.
+N_TRIALS, TRIAL_STEPS, FINAL_STEPS, confirmation candidates and training seeds
+are configurable in the notebook. Use a new study root for a changed protocol.
+
+The remaining notes, root report.pdf, root artifacts and submission.zip below
+are HISTORICAL results from the previous manual experiment. The old ZIP has not
+been rebuilt to imply the new optimization has completed. DQNAgent.load still
+supports its checkpoints. verify_results.py audits those historical results;
+smoke_optuna.py tests the new workflow.
+
 GRADED LAB 2 - DQN LAND ON THE MOON
 Students: Thomas Topuz / Annie Hemprich
 

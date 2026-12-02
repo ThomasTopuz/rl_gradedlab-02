@@ -1,0 +1,14 @@
+{
+  "n_hidden_layers": 2,
+  "hidden_size": 256,
+  "learning_rate": 0.001280634560836611,
+  "beta1": 0.967056411435326,
+  "one_minus_beta2": 0.012506295298179431,
+  "one_minus_gamma": 0.004129245947538142,
+  "target_interval": 2000,
+  "buffer_size": 50000,
+  "batch_size": 64,
+  "train_every": 16,
+  "exploration_fraction": 0.4195799075227107,
+  "epsilon_end": 0.010296162184148005
+}

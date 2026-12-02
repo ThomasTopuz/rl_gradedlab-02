@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "total_steps": 400000,
+  "n_envs": 16,
+  "n_hidden_layers": 3,
+  "hidden_size": 256,
+  "learning_rate": 0.0016246304786570428,
+  "beta1": 0.9131804707203408,
+  "beta2": 0.9857213255069662,
+  "gamma": 0.9957283391209057,
+  "buffer_size": 50000,
+  "batch_size": 64,
+  "learning_starts": 10000,
+  "train_every": 4,
+  "target_interval": 2000,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.012211028061341844,
+  "exploration_fraction": 0.34941686029812336,
+  "max_grad_norm": 10.0,
+  "double_dqn": true,
+  "eval_interval": 50000
+}

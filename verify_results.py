@@ -24,6 +24,12 @@ def main():
         exec(compile("".join(notebook["cells"][cell_index]["source"]),
                      f"notebook cell {cell_index}", "exec"), scope)
     np, pd = scope["np"], scope["pd"]
+    # This audit reproduces the historical manual experiment, whose saved
+    # validation panel had five seeds. The new Optuna experiment uses twenty.
+    scope["VALIDATION_SEEDS"] = list(range(10_000, 10_005))
+
+    def normalized_config(values):
+        return scope["asdict"](scope["Config"].from_dict(values))
     artifacts = ROOT / "artifacts"
     scope["ARTIFACTS"] = artifacts
     checks = []
@@ -67,7 +73,7 @@ def main():
         close(row["best_validation"], validation["mean"].max())
         for suffix in ("best", "final"):
             policy = scope["DQNAgent"].load(artifacts / f"{name}_{suffix}.pt")
-            assert scope["asdict"](policy.config) == config
+            assert scope["asdict"](policy.config) == normalized_config(config)
             result = scope["evaluate"](policy, scope["VALIDATION_SEEDS"])
             expected = (validation.loc[validation["mean"].idxmax()]
                         if suffix == "best" else validation.iloc[-1])
@@ -140,8 +146,8 @@ def main():
             assert hashlib.sha256(path.read_bytes()).hexdigest() == row["checkpoint_sha256"]
             policy = scope["DQNAgent"].load(path)
             assert policy.config.seed == seed
-            assert scope["asdict"](policy.config) == {
-                **robust["protocol"]["config"], "seed": seed}
+            assert scope["asdict"](policy.config) == normalized_config({
+                **robust["protocol"]["config"], "seed": seed})
             name = path.stem.removesuffix("_best")
             validation = pd.read_csv(artifacts / f"{name}_validation.csv")
             assert validation.step.tolist() == list(range(50_000, 1_000_001, 50_000))
@@ -195,7 +201,10 @@ def main():
         with tempfile.TemporaryDirectory(prefix="lander-training-") as directory:
             scope["ARTIFACTS"] = Path(directory)
             config = scope["copy"].deepcopy(policy.config)
+            historical_exploration_steps = config.exploration_steps
             config.total_steps = 50_000
+            # Audit a prefix of the old absolute schedule, not a new 50k run.
+            config.exploration_fraction = historical_exploration_steps / config.total_steps
             scope["train"](config, "audit")
             for table in ("episodes", "validation", "losses"):
                 actual = pd.read_csv(Path(directory) / f"audit_{table}.csv")

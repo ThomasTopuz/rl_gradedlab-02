@@ -1,4 +1,6 @@
-"""Reproduce the seed robustness experiment without rerunning notebook tuning.
+"""Reproduce the historical manual experiment's seed robustness evaluation.
+
+The new Optuna robustness comparison is run by the updated notebook instead.
 
 Run: .venv/bin/python multiseed_evaluation.py
 Completed training runs are reused; evaluation is always executed afresh.
@@ -56,12 +58,14 @@ def train_seed(seed):
     if completion.exists():
         assert json.loads((artifacts / f"{name}_config.json").read_text()) == expected_config
     else:
-        result = scope["train"](scope["Config"](**expected_config), name)
+        result = scope["train"](scope["Config"].from_dict(expected_config), name,
+                                validation_seeds=list(range(10_000, 10_005)))
         completion.write_text(json.dumps(result, indent=2) + "\n")
 
 
 def main():
     scope = load_implementation()
+    scope["VALIDATION_SEEDS"] = list(range(10_000, 10_005))
     np, pd = scope["np"], scope["pd"]
     artifacts = scope["ARTIFACTS"]
     assert set(EVALUATION_SEEDS).isdisjoint(
