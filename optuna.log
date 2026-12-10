@@ -2051,3 +2051,16 @@ Traceback (most recent call last):
     
 KeyboardInterrupt
 === CELL STOPPED BEFORE COMPLETION ===
+
+=== CELL START 2026-12-02T10:37:25.271976+01:00 ===
+Full text log: /Users/thomastopuz/zhaw/sem7/rl/gradedLab2/optuna.log
+=== LOADING COMPLETED STUDY READ-ONLY ===
+=== SEARCH RESULTS AVAILABLE ===
+Best short-budget configuration: {'seed': 42, 'total_steps': 400000, 'n_envs': 16, 'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0017620638497662247, 'beta1': 0.9712345791176097, 'beta2': 0.9963558195913913, 'gamma': 0.9939334855599895, 'buffer_size': 50000, 'batch_size': 64, 'learning_starts': 10000, 'train_every': 4, 'target_interval': 2000, 'epsilon_start': 1.0, 'epsilon_end': 0.013387386901100832, 'exploration_fraction': 0.4226021195863264, 'max_grad_norm': 10.0, 'double_dqn': True, 'eval_interval': 50000}
+Best / original objective: 269.58338484858274 73.32035018164963
+Importance: {'status': 'Estimated from completed trial objectives', 'values': {'target_interval': 0.3466559668590122, 'beta1': 0.23217916633994345, 'hidden_size': 0.11525390481290908, 'buffer_size': 0.07195492059649987, 'one_minus_beta2': 0.05614040876729187, 'n_hidden_layers': 0.053201909647820754, 'batch_size': 0.03383615983997253, 'exploration_fraction': 0.028764359058245318, 'one_minus_gamma': 0.022410372714150095, 'train_every': 0.018171992984215773, 'learning_rate': 0.016977881695651273, 'epsilon_end': 0.004452956684288053}, 'note': 'one_minus_beta2 and one_minus_gamma are logarithmic complement coordinates'}
+=== FULL-BUDGET MULTI-SEED CONFIRMATION START ===
+Validation-selected configuration: trial_0089
+Validation-selected full-budget config: {'seed': 7, 'total_steps': 1000000, 'n_envs': 16, 'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013113161444718937, 'beta1': 0.9613417338688903, 'beta2': 0.9762277597841496, 'gamma': 0.9945212425977089, 'buffer_size': 50000, 'batch_size': 64, 'learning_starts': 10000, 'train_every': 2, 'target_interval': 2000, 'epsilon_start': 1.0, 'epsilon_end': 0.017593453166619304, 'exploration_fraction': 0.4854006616880147, 'max_grad_norm': 10.0, 'double_dqn': True, 'eval_interval': 50000}
+=== FULL-BUDGET CONFIRMATION FINISHED ===
+=== CELL COMPLETED ===

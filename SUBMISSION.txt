@@ -1,115 +1,92 @@
-OPTUNA WORKFLOW UPDATE
-Default compute backend: Apple Metal (MPS). The previous CPU Optuna study was removed.
-The notebook now replaces manual tuning with resumable Optuna TPE over exactly
-12 parameters. Install requirements.txt and keep optuna_search.py and
-smoke_optuna.py beside the notebook. Run python smoke_optuna.py to test wiring.
-The integration smoke test has passed; the full 100-trial optimization has NOT
-been run. Executing the optimization cell starts/resumes that expensive study,
-then performs million-transition multi-seed confirmation using validation only.
-New results, paired test comparisons, report and videos go to artifacts/optuna/.
-N_TRIALS, TRIAL_STEPS, FINAL_STEPS, confirmation candidates and training seeds
-are configurable in the notebook. Use a new study root for a changed protocol.
-
-The remaining notes, root report.pdf, root artifacts and submission.zip below
-are HISTORICAL results from the previous manual experiment. The old ZIP has not
-been rebuilt to imply the new optimization has completed. DQNAgent.load still
-supports its checkpoints. verify_results.py audits those historical results;
-smoke_optuna.py tests the new workflow.
-
-GRADED LAB 2 - DQN LAND ON THE MOON
+GRADED LAB 2 - DOUBLE DQN + OPTUNA
 Students: Thomas Topuz / Annie Hemprich
+Completed: 6 December 2026
 
-START HERE
+CURRENT SUBMISSION
 Notebook: DQN_lands_on_the_moon updated.ipynb
-Report: report.pdf (3 pages; discussion on page 3)
-Checkpoint: artifacts/main_best.pt
-Video: artifacts/trained_agent.mp4 (included and embedded in the notebook)
+Report: report.pdf (3 pages); experiment copy: artifacts/optuna/report.pdf
+Final policy: artifacts/optuna/selected/main_best.pt
+Final config: artifacts/optuna/selected/main_config.json
+Video: artifacts/optuna/selected/trained_agent.mp4
+Comparison videos: training_beginning.mp4 and training_middle.mp4 in selected/.
+Submission archive: submission_optuna.zip
 
-METHOD AND RESULTS
-Double DQN with replay and a target network.
-Loss: mean squared error (MSE), following lecture 10.
-Learning-rate trials: 0.0005 vs 0.001, 100,000 transitions each.
-Exploration-decay trials: 100,000 vs 250,000, 400,000 transitions each.
-Target-interval trials: 1,000 vs 2,000, 400,000 transitions each.
-The 2,000-target trial reuses the selected exploration trial.
-Selected: learning rate 0.001, exploration decay
-100,000, target interval 1,000.
-Settings are selected sequentially by best five-episode validation mean.
-All comparisons use seed 42 and the same validation seeds.
-Main training: 1,000,000 transitions. The same seed and selected settings
-repeat the target-1,000 trial through 400,000 transitions before continuing;
-this is not an independent training replicate.
-Selected checkpoint: 850,000 transitions.
-Required 10-episode evaluation: mean return 248.27; sample SD 80.90.
-Approximate 95% t interval: [190.40, 306.15]; it includes means below 200.
-8 of 10 returns >=200; one episode reaches the 1,000-step time limit.
-First trailing 100-training-episode mean >=200: episode 996 / 426,096 transitions.
-Final trailing 100-training-episode mean: 266.27.
-This is a first threshold crossing, not proof of sustained convergence.
-Validation uses seeds 10000-10004; held-out evaluation uses 20000-20009.
-Seeds vary terrain and initial force around the default top-center spawn.
-Manually shifted spawn positions were not tested.
-Target-copy thresholds are checked after each 16-transition vector step,
-so the 1,000-transition threshold is first reached at 1,008, then 2,000, etc.
+VERIFIED SEARCH AND TRAINING
+100 Optuna attempts: 66 complete, 32 pruned and 2 interrupted/failed.
+The stored objective is the mean of the last 3 greedy validation checkpoint means.
+400,000 transitions/trial, training seed 42, 20 validation seeds 10000-10019.
+Search winner: trial 92, objective 269.58.
+Original-default comparison: trial 1, objective 73.32.
+All 20 full-budget runs are now complete: original + top 3 candidates,
+each trained from scratch for 1,000,000 transitions across 5 training seeds.
+17 complete runs were reused; 3 missing/interrupted runs were completed on MPS.
+The interrupted run's previous files are retained under artifacts/optuna/interrupted/.
+Validation-selected configuration: trial_0089 (mean 274.19).
+Representative training seed: 7; checkpoint: 950,000 transitions.
+Selection was frozen before held-out testing.
+IMPORTANT: artifacts/optuna/best_config.json describes the 400k search winner;
+selected/main_config.json describes the final full-budget policy.
 
-SEED ROBUSTNESS (ADDITIONAL EXPERIMENT)
-Training seeds: 42 (original development run), 7, 123, 2026, 31415.
-The four fresh runs each train from scratch for 1,000,000 transitions,
-with the same fixed hyperparameters and validation selection rule.
-Each selected policy is evaluated greedily on the same 200 previously unused
-reset seeds, 50000-50199: 1,000 episodes in total. Each episode uses a fresh
-Gymnasium/Box2D environment so individual seeds reproduce independently.
-The submitted checkpoint is unchanged; test scores do not select a replacement.
-Training seed 42: mean 275.71; SD 33.31; >=200 in 194/200; timeouts 4/200.
-Training seed 7: mean 272.50; SD 49.95; >=200 in 191/200; timeouts 3/200.
-Training seed 123: mean 276.11; SD 51.38; >=200 in 191/200; timeouts 0/200.
-Training seed 2026: mean 282.02; SD 27.90; >=200 in 198/200; timeouts 0/200.
-Training seed 31415: mean 274.99; SD 39.83; >=200 in 193/200; timeouts 2/200.
-Aggregate mean: 276.26; >=200 in 967/1000.
-Between-training-run SD of mean returns: 3.51.
-Four fresh replications alone average 276.40.
-There are 2 negative returns and 9 timeouts in the full panel.
-The five-run mean's approximate cluster-bootstrap 95% interval is
-[273.86, 279.35]; only five training runs limits precision.
-This tests the default reset distribution, not changed physics or shifted spawns.
-Reproduce: python multiseed_evaluation.py
-Completed training runs are reused; evaluation always runs afresh.
-Per-run progress logs: artifacts/robustness_seed*_run.log
-Protocol: artifacts/multiseed_protocol.json
-Raw results: artifacts/multiseed_episodes.csv
-Summary: artifacts/multiseed_summary.csv and multiseed_metrics.json
-Plot: artifacts/multiseed_performance.png (also embedded in notebook)
-Verification: python verify_results.py
+HELD-OUT RESULTS
+Required 10 episodes (20000-20009): mean 291.71, SD 21.36;
+10/10 returns >=200; no timeouts. Approximate t interval
+[276.43, 306.99].
+Selected policy on 200 reset seeds (50000-50199): mean 283.73,
+SD 24.51; 199/200 returns >=200; no negative returns or timeouts.
+Episode-bootstrap interval: [280.05, 286.82].
+Across five models per configuration (2,000 paired robustness episodes),
+optimized mean 274.25; original mean 269.43.
+Paired difference 4.82; training-run bootstrap interval
+[-8.13, 17.02], which includes zero.
+Optimized runs have more between-run spread and 6 negative returns versus 0
+for the original; uniformly better robustness is not established.
+The report and notebook distinguish measured findings from parameter hypotheses.
 
-USING THE AGENT WITHOUT RETRAINING
-Run notebook code cells 1 and 3 (imports and class definitions), then the inference example:
-    agent = DQNAgent.load("artifacts/main_best.pt")
-    actions = agent.select_action(states)
-    next_states, rewards, dones, infos = env.step(actions)
-The four-output step call uses the vector wrapper. For N environments, states
-has shape (N, 8) and integer actions has shape (N,). Actions are greedy by default.
-Raw single-environment Gymnasium uses five step outputs.
+DATABASE PRESERVATION
+artifacts/optuna/study.sqlite3 was opened read-only throughout completion.
+No trials were added, removed or rerun in the study.
+SHA-256 before and after:
+bbbb2a0b757753e1da1265c13e16d9fbd811e1608dac65467b9a13961adc341d
 
-REPRODUCTION
-Python 3.12; python -m pip install -r requirements.txt
-Run the notebook top to bottom to repeat the experiments, plots, report and videos.
-All learning and video code is in the notebook. Exact configs, raw CSVs and
-weights are in artifacts/. Checkpoints are for inference, not exact resumption.
+REPRODUCTION AND VERIFICATION
+Install requirements.txt in Python 3.12; versions are in requirements-lock.txt.
+The notebook now defaults to RUN_NEW_TRIALS=False and SMOKE_BEFORE_SEARCH=False.
+It loads the completed study read-only and reuses complete confirmation runs.
+Run remaining cells to reproduce greedy evaluation, figures, videos and reports.
+Default network backend is Apple Metal (MPS). For inference on CPU, set
+DEVICE = torch.device("cpu") before DQNAgent.load(...).
+Keep optuna_search.py, optuna_logging.py and smoke_optuna.py beside the notebook.
+The completion/audit workflow is in complete_optuna_results.py.
+Read-only search audit: python complete_optuna_results.py --verify-search
+Saved evidence: verification_search.json and verification_completed.json in artifacts/optuna/.
+Inference checkpoints store configs/weights, not replay or optimizer state.
 
-VERIFICATION
-Run: python verify_results.py
-Optional training reproduction: python verify_results.py --training-smoke
-The review reproduced all six runs' saved best/final validation scores,
-the ten held-out returns, all three video scores and frame counts, and the
-first 50,000 main-run transitions. See artifacts/review_checks.json.
+RAW EVIDENCE
+Search: trials.csv, per-trial logs/configs/checkpoints, protocol.json, sampler.pkl.
+Confirmation: confirmation_runs.csv, confirmation_ranking.csv, selection.json.
+Test rows: evaluation/required_10_episodes.csv and robustness_200_episodes.csv.
+Selected 200-episode rows: selected/main_evaluation_200.csv.
+Standalone interactive HTML: history, importance, parallel coordinates, slices,
+and duration/performance, all in artifacts/optuna/.
 
-COMPARISON VIDEOS
-artifacts/training_beginning.mp4: before training
-artifacts/training_middle.mp4: at 500,000 transitions
-artifacts/trained_agent.mp4: selected trained checkpoint
-All three use seed 30000 and greedy actions. Initial and middle checkpoints
-are saved directly during main training. Videos are separate from evaluation.
+HISTORICAL FILES
+The previous manual report is artifacts/historical_manual_report.pdf.
+Root-level artifacts/main_*.pt and older metrics describe manual tuning.
+submission.zip is the old manual archive; use submission_optuna.zip for this work.
 
-SUBMISSION
-Keep the notebook, PDF and artifacts folder together so relative links resolve.
-Both student names appear in the notebook and report.
+FINAL FRESH-SEED AUDIT (6 DECEMBER 2026)
+Both three-page reports and the notebook now include the fresh CPU audit.
+Submitted policy: 500 reset seeds 60000-60499, mean 285.44, episode SD 21.69;
+episode-bootstrap 95% interval [283.46, 287.29]; 499/500 returns >=200,
+zero negative returns and zero timeouts. Minimum return: 27.01.
+Five training seeds x 100 paired reset seeds per configuration:
+optimized 280.22 versus original 276.86; paired difference +3.36,
+training-run bootstrap 95% interval [-7.64, 14.93]. This includes zero;
+a reliable configuration-level advantage is not established.
+The submitted policy's first 100 episodes also appear in that comparison.
+Total: 1,400 unique policy/seed episodes; all weights and selection unchanged.
+Reproduce: .venv/bin/python fresh_seed_evaluation.py
+Evidence: artifacts/optuna/evaluation/fresh_* (protocol, raw CSVs, metrics,
+execution log and verification JSON). No additional model selection occurred.
+Report explanations cover all twelve final parameters and mark causal
+interpretations as hypotheses, since no controlled ablations were performed.
