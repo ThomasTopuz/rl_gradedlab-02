@@ -1,0 +1,109 @@
+Executing notebook cell 1
+Cell 1 complete. {'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'mps'}
+
+Executing notebook cell 3
+Cell 3 complete. 
+Executing notebook cell 7
+Cell 7 complete. 
+=== FULL-BUDGET MULTI-SEED CONFIRMATION START ===
+Validation-selected configuration: trial_0089
+Validation-selected full-budget config: {'seed': 7, 'total_steps': 1000000, 'n_envs': 16, 'n_hidden_layers': 2, 'hidden_size': 256, 'learning_rate': 0.0013113161444718937, 'beta1': 0.9613417338688903, 'beta2': 0.9762277597841496, 'gamma': 0.9945212425977089, 'buffer_size': 50000, 'batch_size': 64, 'learning_starts': 10000, 'train_every': 2, 'target_interval': 2000, 'epsilon_start': 1.0, 'epsilon_end': 0.017593453166619304, 'exploration_fraction': 0.4854006616880147, 'max_grad_norm': 10.0, 'double_dqn': True, 'eval_interval': 50000}
+=== FULL-BUDGET CONFIRMATION FINISHED ===
+=== CELL COMPLETED ===
+
+Executing notebook cell 9
+Cell 9 complete. 251.67484245,
+  "selected_checkpoint_step": 950000,
+  "selected_checkpoint_validation_mean": 287.94726946511224,
+  "training_episodes": 5421,
+  "total_transitions": 1000000,
+  "loss": "MSE",
+  "evaluation_seeds": [
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009
+  ],
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "evaluation_epsilon": 0.0
+}
+Evaluation progress: 100 episodes
+Paired optimized-minus-original return: 13.027035386562929
+
+Executing notebook cell 10
+Cell 10 complete. 
+Executing notebook cell 12
+Cell 12 complete. Video seed 30001: return 308.81, 188 steps
+
+Executing notebook cell 14
+Cell 14 complete. er_bootstrap_mean_ci95': [262.3602109194527, 276.6301159107701]}, 'optimized': {'training_seed_mean_sd': 15.175322672826256, 'cluster_bootstrap_mean_ci95': [260.1719825732327, 282.8263741577788]}}
+Paired optimized-minus-original return: 4.820589778975124
+Single selected policy, 200-seed test: {'episodes': 200, 'mean_reward': 283.7327871176586, 'sample_std': 24.50917506622224, 'min_reward': 32.42019130642697, 'median_reward': 283.841855418412, 'p10_reward': 264.09273275437357, 'max_reward': 320.99939417065764, 'fraction_ge_200': 0.995, 'negative_return_episodes': 0, 'truncated_episodes': 0, 'mean_episode_length': 185.335, 'episode_bootstrap_mean_ci95': [280.0529472834162, 286.8200853553772]}
+
+Executing notebook cell 16
+Cell 16 complete. 
+Executing notebook cell 18
+Cell 18 complete. Action shapes: states (4, 8), actions (4,), next_states (4, 8); four step outputs.
+
+Executing notebook cell 20
+Cell 20 complete. 
+{
+  "passed": true,
+  "device": "mps",
+  "database_preserved": true,
+  "database_sha256": "bbbb2a0b757753e1da1265c13e16d9fbd811e1608dac65467b9a13961adc341d",
+  "checks": [
+    "All 20 million-transition confirmation runs and validation-only ranking",
+    "MPS replay of representative best-checkpoint validation and training-seed choice",
+    "All 2,100 paired held-out episode rows and summary statistics",
+    "Three video rewards, episode lengths and frame counts replay on MPS"
+  ],
+  "selection_sha256_before_tests": "c48c80a26f1528986c7c77710c8cc50573b42802aa3ec990cf79872010413eb2",
+  "selected_configuration": "trial_0089",
+  "selected_training_seed": 7,
+  "selected_policy_200": {
+    "episodes": 200,
+    "mean_reward": 283.7327871176586,
+    "sample_std": 24.50917506622224,
+    "min_reward": 32.42019130642697,
+    "median_reward": 283.841855418412,
+    "p10_reward": 264.09273275437357,
+    "max_reward": 320.99939417065764,
+    "fraction_ge_200": 0.995,
+    "negative_return_episodes": 0,
+    "truncated_episodes": 0,
+    "mean_episode_length": 185.335,
+    "episode_bootstrap_mean_ci95": [
+      280.0529472834162,
+      286.8200853553772
+    ]
+  }
+}
+Completed notebook, reports and verification saved.

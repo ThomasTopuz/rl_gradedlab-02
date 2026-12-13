@@ -4,7 +4,7 @@ Completed: 6 December 2026
 
 CURRENT SUBMISSION
 Notebook: DQN_lands_on_the_moon updated.ipynb
-Report: report.pdf (3 pages); experiment copy: artifacts/optuna/report.pdf
+Report: report.pdf (4 pages: 3 method/results + 1 discussion); experiment copy: artifacts/optuna/report.pdf
 Final policy: artifacts/optuna/selected/main_best.pt
 Final config: artifacts/optuna/selected/main_config.json
 Video: artifacts/optuna/selected/trained_agent.mp4
@@ -75,7 +75,7 @@ Root-level artifacts/main_*.pt and older metrics describe manual tuning.
 submission.zip is the old manual archive; use submission_optuna.zip for this work.
 
 FINAL FRESH-SEED AUDIT (6 DECEMBER 2026)
-Both three-page reports and the notebook now include the fresh CPU audit.
+Both reports and the notebook now include the fresh CPU audit.
 Submitted policy: 500 reset seeds 60000-60499, mean 285.44, episode SD 21.69;
 episode-bootstrap 95% interval [283.46, 287.29]; 499/500 returns >=200,
 zero negative returns and zero timeouts. Minimum return: 27.01.
@@ -90,3 +90,23 @@ Evidence: artifacts/optuna/evaluation/fresh_* (protocol, raw CSVs, metrics,
 execution log and verification JSON). No additional model selection occurred.
 Report explanations cover all twelve final parameters and mark causal
 interpretations as hypotheses, since no controlled ablations were performed.
+
+ASSIGNMENT-ALIGNED REPORT REVISION
+The report uses 3 pages for method/results and 1 separate discussion page.
+Names: Thomas Topuz and Annie Hemprich. Deadline in the assignment: 15 December.
+Regenerate figures and both PDFs from saved results without training:
+    python render_report.py
+Baseline = the trained Double DQN with the initial Config defaults.
+Optuna-selected = the same algorithm with validation-selected hyperparameters.
+The baseline comparison is optional for the assignment. It learns faster;
+selection optimized the final validation score, not speed or the whole curve.
+Mean validation first exceeds 200 at 400k baseline / 650k selected transitions.
+Required selected-policy convergence marker: first trailing 100-training-episode
+mean >=200 at episode 3,089 (475,120 transitions). This is a first crossing.
+Required ten-episode result: 291.71 mean, 21.36 sample SD, 10/10 returns >=200.
+The report includes episode learning curves, test scores, video links, a table
+of baseline and selected parameters, fixed training settings and tuning method.
+The discussion addresses instability, the baseline, compute cost, termination
+handling, convergence definitions, validation reuse and possible next experiments.
+The required select_action(states) interface was checked on CPU with the saved
+policy in a four-environment vector step returning next_states/rewards/dones/infos.

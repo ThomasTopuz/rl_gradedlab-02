@@ -1,0 +1,56 @@
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'mps'}
+run: 50,000 transitions | training100 -131.2 | validation -288.0 | 94s
+run: 100,000 transitions | training100 -98.5 | validation -78.5 | 196s
+run: 150,000 transitions | training100 -69.3 | validation -157.2 | 304s
+run: 200,000 transitions | training100 -50.0 | validation -177.9 | 410s
+run: 250,000 transitions | training100 -20.0 | validation -68.2 | 520s
+run: 300,000 transitions | training100 4.8 | validation 251.3 | 641s
+run: 350,000 transitions | training100 51.8 | validation 180.8 | 752s
+run: 400,000 transitions | training100 72.2 | validation 258.5 | 873s
+run: 450,000 transitions | training100 196.5 | validation 260.7 | 980s
+run: 500,000 transitions | training100 243.7 | validation 133.0 | 1093s
+run: 550,000 transitions | training100 232.4 | validation 216.5 | 1199s
+run: 600,000 transitions | training100 213.0 | validation 220.1 | 1297s
+run: 650,000 transitions | training100 269.4 | validation 284.7 | 1396s
+run: 700,000 transitions | training100 205.7 | validation 244.3 | 1499s
+run: 750,000 transitions | training100 237.9 | validation 231.2 | 1590s
+run: 800,000 transitions | training100 234.6 | validation 238.3 | 1693s
+run: 850,000 transitions | training100 264.1 | validation 278.8 | 1800s
+run: 900,000 transitions | training100 268.5 | validation 256.4 | 1897s
+run: 950,000 transitions | training100 255.6 | validation 281.2 | 1988s
+run: 1,000,000 transitions | training100 273.9 | validation 284.2 | 2086s
+{
+  "name": "run",
+  "best_validation": 284.6966462322645,
+  "objective": 273.9619396008236,
+  "elapsed_seconds": 2085.9739225000376,
+  "episodes": 5419,
+  "steps": 1000000,
+  "requested_steps": 1000000,
+  "status": "complete",
+  "gradient_updates": 495008,
+  "target_syncs": 500,
+  "validation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019
+  ],
+  "exploration_steps": 485400
+}

@@ -1,0 +1,25 @@
+{'python': '3.12.14', 'torch': '2.15.0', 'gymnasium': '0.28.1', 'device': 'mps'}
+{
+  "passed": true,
+  "database_mode": "read-only",
+  "database_sha256": "bbbb2a0b757753e1da1265c13e16d9fbd811e1608dac65467b9a13961adc341d",
+  "counts": {
+    "FAIL": 2,
+    "COMPLETE": 66,
+    "PRUNED": 32
+  },
+  "trials_verified": 100,
+  "best_trial": 92,
+  "best_objective": 269.58338484858274,
+  "baseline_trial": 1,
+  "baseline_objective": 73.32035018164963,
+  "search_wall_seconds": 48144.355759,
+  "checks": [
+    "All 100 trial parameter/config mappings and 12-dimensional search",
+    "All episode/loss/validation logs and complete/pruned/failed statuses",
+    "Last-three objective reproduced from saved validation for all scored trials",
+    "Conservative pruning thresholds and original baseline comparison",
+    "All 200 best/final checkpoint architectures, finite weights and hashes",
+    "Seeded fANOVA importance reproduced"
+  ]
+}
