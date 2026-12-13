@@ -1,0 +1,4 @@
+{
+  "sha256": "c48c80a26f1528986c7c77710c8cc50573b42802aa3ec990cf79872010413eb2",
+  "rule": "Configuration, representative training seed and checkpoint selected from validation only"
+}

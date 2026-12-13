@@ -1,0 +1,17 @@
+{
+  "episodes": 200,
+  "mean_reward": 283.7327871176586,
+  "sample_std": 24.50917506622224,
+  "min_reward": 32.42019130642697,
+  "median_reward": 283.841855418412,
+  "p10_reward": 264.09273275437357,
+  "max_reward": 320.99939417065764,
+  "fraction_ge_200": 0.995,
+  "negative_return_episodes": 0,
+  "truncated_episodes": 0,
+  "mean_episode_length": 185.335,
+  "episode_bootstrap_mean_ci95": [
+    280.0529472834162,
+    286.8200853553772
+  ]
+}

@@ -1,0 +1,926 @@
+{
+  "passed": true,
+  "database_mode": "read-only",
+  "database_sha256": "bbbb2a0b757753e1da1265c13e16d9fbd811e1608dac65467b9a13961adc341d",
+  "counts": {
+    "FAIL": 2,
+    "COMPLETE": 66,
+    "PRUNED": 32
+  },
+  "trials_verified": 100,
+  "best_trial": 92,
+  "best_objective": 269.58338484858274,
+  "baseline_trial": 1,
+  "baseline_objective": 73.32035018164963,
+  "search_wall_seconds": 48144.355759,
+  "checks": [
+    "All 100 trial parameter/config mappings and 12-dimensional search",
+    "All episode/loss/validation logs and complete/pruned/failed statuses",
+    "Last-three objective reproduced from saved validation for all scored trials",
+    "Conservative pruning thresholds and original baseline comparison",
+    "All 200 best/final checkpoint architectures, finite weights and hashes",
+    "Seeded fANOVA importance reproduced"
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "state": "FAIL",
+      "steps": 225456,
+      "objective": null,
+      "baseline": true,
+      "best_checkpoint_sha256": "00129c3f3b8fe5c1b1f9275db61410d2b72ff841f794cad5ab3a0da0553dcb1a",
+      "final_checkpoint_sha256": "55b639e720b2447ef8a3a994ff6d40df50322d42462f59b9293dccc871a50d2d"
+    },
+    {
+      "trial": 1,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 73.32035018164963,
+      "baseline": true,
+      "best_checkpoint_sha256": "bff16e95946ddd26a63d79e710f7400a64f8f7c09a6d8a85f2881d8f30f6b57a",
+      "final_checkpoint_sha256": "1b634628cef82a2e9a1afbafaa5084680637f41cbbb20340e74ce30c648ecf3a"
+    },
+    {
+      "trial": 2,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 11.07748227836987,
+      "baseline": false,
+      "best_checkpoint_sha256": "2075e333f7fe11d27b0ecd4daf39da40f552ab95f69b26aa7b1ee084db5cd18a",
+      "final_checkpoint_sha256": "aae7cbece044afb008c9f0aa7c86daf0c83a8063ada02ec03a93b73224f9f700"
+    },
+    {
+      "trial": 3,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 7.552357202470788,
+      "baseline": false,
+      "best_checkpoint_sha256": "9dcc7051dd954dce7634c64734385da798ea5c937fe5ea0f5d31870fb37b9a9d",
+      "final_checkpoint_sha256": "61cccb5eb156596aa389124a33b2519f969f57b42ab1d76a3dad9d433efbf9af"
+    },
+    {
+      "trial": 4,
+      "state": "FAIL",
+      "steps": 59216,
+      "objective": null,
+      "baseline": false,
+      "best_checkpoint_sha256": "6bc1edb0b67f43d71e97ed1e4347e98bb867badd5b83f54e897110c1643359d1",
+      "final_checkpoint_sha256": "c42b8f3cdc092709ee95a79dfbb7984cfe6e01212385b15d64cfdcc62620ef1f"
+    },
+    {
+      "trial": 5,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -59.94163758295519,
+      "baseline": false,
+      "best_checkpoint_sha256": "fecbaf3629195216efd60baaa23c5dbff918dc4cc45dc4effb000a3b352658e1",
+      "final_checkpoint_sha256": "0f458319fc2a34c308f631fceb50cdaa0726be848a6d7810f98f515a76bddb7c"
+    },
+    {
+      "trial": 6,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -82.83304498458979,
+      "baseline": false,
+      "best_checkpoint_sha256": "669b24a5b916b54e3241c2fc2044fef09ff3ad3b28e019b9b342a4c63518f9e6",
+      "final_checkpoint_sha256": "10811f1ebab93876a077adeee827d77350099a9113f6e6827deb768a6c06eadd"
+    },
+    {
+      "trial": 7,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -66.73979459349043,
+      "baseline": false,
+      "best_checkpoint_sha256": "e211bcdfeb8a4cfe310da30c3d4aa62e47a0ad150b078173def69e5285c2ebf7",
+      "final_checkpoint_sha256": "e2bbe626eb4e750afe26f9f6a1ae536455d21c128c50169b193c4d8babc498b0"
+    },
+    {
+      "trial": 8,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -14.793181750600468,
+      "baseline": false,
+      "best_checkpoint_sha256": "def7704cbf8fea29263285c670eced21e3f5d81e2a4b08f3bb7a34478ac16302",
+      "final_checkpoint_sha256": "f7132290e607526cca8f80fe68b68610ec03afb08f0847c0719e420b9553d7ca"
+    },
+    {
+      "trial": 9,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -186.3581604447829,
+      "baseline": false,
+      "best_checkpoint_sha256": "46ab84d2698ba44df7312d68476cba893f966c9ff482bc8237809a7f08bc4e68",
+      "final_checkpoint_sha256": "f928b061ec0b0643121088ee7730b3d83f9e2616e2125606ec173e8b0514fe95"
+    },
+    {
+      "trial": 10,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 19.03135961751684,
+      "baseline": false,
+      "best_checkpoint_sha256": "c92726aa2b1d17dbf0b0e6228fe3b5464c542da50937c0f2cf6d0fa29bde93b6",
+      "final_checkpoint_sha256": "2c77613477c52bc0a7adcbb3196cb57022f22e97ba4ccd89286b604bd95e84e3"
+    },
+    {
+      "trial": 11,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 90.854056437039,
+      "baseline": false,
+      "best_checkpoint_sha256": "9fa96f226014f9d073671f7c06a076daf067f9d625d843534e1117d2afc85cfc",
+      "final_checkpoint_sha256": "d4c54e8ec3230552c8b4a107516a931c10c4a3f237c72271d6067daceddbda81"
+    },
+    {
+      "trial": 12,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -7.336877346465859,
+      "baseline": false,
+      "best_checkpoint_sha256": "b97701c122d60c10e25a79c2af30382c5b9790abf7fbf050bc181ddf8c462b84",
+      "final_checkpoint_sha256": "723eb8dca33623510cfdc7b83371879fecfde18098f9667bda57f7f170e32b52"
+    },
+    {
+      "trial": 13,
+      "state": "PRUNED",
+      "steps": 250000,
+      "objective": -67.82869204390539,
+      "baseline": false,
+      "best_checkpoint_sha256": "1614c21a1a09898a4428bb2b64532da7e14055344a27232af0543a415dee1d65",
+      "final_checkpoint_sha256": "ad7208654e4601552a722ba7eee86a4b2d1bbe2098195da7ca77290d3aebf35f"
+    },
+    {
+      "trial": 14,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 191.5979198679357,
+      "baseline": false,
+      "best_checkpoint_sha256": "d58b078f8b67d87b82cdfa49f0ad92c90757e0cb4d6fdbcb811108c36139ff03",
+      "final_checkpoint_sha256": "01842cef31c7a067d7f9037ad3aa4e910c5b19cd398c927462507e225e31e984"
+    },
+    {
+      "trial": 15,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 128.92878160693996,
+      "baseline": false,
+      "best_checkpoint_sha256": "90f1a5b75880f55024269f38ee234040c6e909e04200414ed67f97f9f168195b",
+      "final_checkpoint_sha256": "6ae163fd324048b90bf77918b6bb4b0cbc686c7229c46bd69198932f869fd396"
+    },
+    {
+      "trial": 16,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 217.36119964069465,
+      "baseline": false,
+      "best_checkpoint_sha256": "7c95d1ff2e30a0282ad5aad6d39286baeb2cc0b00b205517e1dd76a22d5b619d",
+      "final_checkpoint_sha256": "1d4b5541cc62e1c25438d1c0a617d25f4acc55c105baed33e21718ee1f9c47b8"
+    },
+    {
+      "trial": 17,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": -1.4105388006345407,
+      "baseline": false,
+      "best_checkpoint_sha256": "172883c2a6279823d2770be48136f6ed707e3124c611485a5cf7f18e16bb119e",
+      "final_checkpoint_sha256": "f691db097733330fdf84552a49f69d039bc753c6770646e2be4069ad2ca3865e"
+    },
+    {
+      "trial": 18,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 1.6950952296303399,
+      "baseline": false,
+      "best_checkpoint_sha256": "ea18d48e5670725a78b53330027eed5b515df59ee1f933091962ffd709daf4c3",
+      "final_checkpoint_sha256": "2369b4867080a81ec573c83f768aedd6e6eb2f7181958f4026d74b5e93fa41e0"
+    },
+    {
+      "trial": 19,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 191.25232694418727,
+      "baseline": false,
+      "best_checkpoint_sha256": "9bcdd03d498742581d5c70459442e56535bf3782bddb5d6cbc24a59b88158ebf",
+      "final_checkpoint_sha256": "5387507d437ff6b5b3bb2c708b202c0ad3615d611946234df4f7b3ff037871d3"
+    },
+    {
+      "trial": 20,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 35.738721954455336,
+      "baseline": false,
+      "best_checkpoint_sha256": "18bcfa6d767923f25bc617de2518f117f8ec1ee3fe3411e458e57d87362b29bb",
+      "final_checkpoint_sha256": "ade421b77804eb97b3ccd92e7d06148e6d015727bc268af069a579c20b8b32b1"
+    },
+    {
+      "trial": 21,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 142.1761518018644,
+      "baseline": false,
+      "best_checkpoint_sha256": "611f76877f747e1828280865f1efaf20248415e98aa9a30ce48096c17f587a71",
+      "final_checkpoint_sha256": "b241dddf20ad8684da1a812e81abc7bc8c1b828ae2784ac17d2dd68c20e789a2"
+    },
+    {
+      "trial": 22,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -33.29167453116742,
+      "baseline": false,
+      "best_checkpoint_sha256": "d587dbba6210c901ad719e7f93cce520b7eb836899fddc1059a5e29133fda91f",
+      "final_checkpoint_sha256": "15c49f2d40fd0d48a5e886277b6dee42db12aba1c84d2cabe781df219eeb53dc"
+    },
+    {
+      "trial": 23,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 40.21426556355252,
+      "baseline": false,
+      "best_checkpoint_sha256": "5559f371f3a5f2edd15072eec42efb725c163597f46980de724434ecd0f10c34",
+      "final_checkpoint_sha256": "1f3531b534e2415b1d1aa7b00ecffea2e252dcb62d4cac5fa0e47b5845f3b729"
+    },
+    {
+      "trial": 24,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -65.20094217181388,
+      "baseline": false,
+      "best_checkpoint_sha256": "7fc03e13b71321bf5308640c659f316b05fc9cfe24ab1cb96afd6990e02bc67b",
+      "final_checkpoint_sha256": "88eb85e10a1df7b81ebfac02a3cc409be65fc38364704b1f416c0ba0f928397b"
+    },
+    {
+      "trial": 25,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -26.321243557369357,
+      "baseline": false,
+      "best_checkpoint_sha256": "f56f44d4c9c2057bc63708ffb6618451a8e71f1a1056e726ac85dbe5404de14e",
+      "final_checkpoint_sha256": "37a4f1a6c9d1e81d40638aa9178dd0115371715783e9b14897a06797b95208fa"
+    },
+    {
+      "trial": 26,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 129.23617999152296,
+      "baseline": false,
+      "best_checkpoint_sha256": "a641643f26f8622812ae1e66fb0a03f067f9c33db6ff87a9f7a5385330fffcad",
+      "final_checkpoint_sha256": "1c97539de91062a7ebedfac5992fcef1aaeea5b5abdf262bc83ff9d5c1f68566"
+    },
+    {
+      "trial": 27,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 122.05149559660651,
+      "baseline": false,
+      "best_checkpoint_sha256": "033c424b7c5777fbffcae481364d1260f59e393765efea5aa3ef893ba0a893cd",
+      "final_checkpoint_sha256": "0d47add3e3038c202faa07d926a8f93418e27245c6c64f92c45dd42c637b6e54"
+    },
+    {
+      "trial": 28,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -26.040273006247997,
+      "baseline": false,
+      "best_checkpoint_sha256": "f8d76d8693a7f29c5899cbefa16e656968948b9d03ba452d8a96bd1306bdc696",
+      "final_checkpoint_sha256": "a98cec53af9ece54b04f150c1fde1eeb6da2ff37099510d441b0c993b81ee2fa"
+    },
+    {
+      "trial": 29,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -53.99176340992588,
+      "baseline": false,
+      "best_checkpoint_sha256": "e53e26b12c22ee2e738ae309d436c2a2bfe854aebe9861266a9d1ba17274b3ff",
+      "final_checkpoint_sha256": "a6906600b3bf751abc10ff0ec1aa5d1984902d6beebc23af074901c9a434bec5"
+    },
+    {
+      "trial": 30,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 210.21177844820966,
+      "baseline": false,
+      "best_checkpoint_sha256": "f6de6be60666a4b0a91dae00705983ffb12431f3726ded5eb8bd1a54889f5729",
+      "final_checkpoint_sha256": "9c488f9031b697d3a168b06806b464a7eb0dcf1d2d78fb8ecdeda1033b716247"
+    },
+    {
+      "trial": 31,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 205.64420258696381,
+      "baseline": false,
+      "best_checkpoint_sha256": "39e305c635364a1b55212f22726775fa0de0d9a8675592d14ae7661fb1c63d65",
+      "final_checkpoint_sha256": "7776752dac3c3e343e3a3680767ed079f5a5ff3d5f57b4248fbf2dd2ed40b56c"
+    },
+    {
+      "trial": 32,
+      "state": "PRUNED",
+      "steps": 250000,
+      "objective": -37.3077325712595,
+      "baseline": false,
+      "best_checkpoint_sha256": "53ac8d011f7d0cd1936dc2003baa81232eccb02fd87dc9466919b008f66c4b49",
+      "final_checkpoint_sha256": "a5fb14b3d6140293970a7e48f8aef2428b874421bd49b0913a2a62baef0d754e"
+    },
+    {
+      "trial": 33,
+      "state": "PRUNED",
+      "steps": 250000,
+      "objective": -64.2976683676341,
+      "baseline": false,
+      "best_checkpoint_sha256": "d10c9568245e9b80f97a03f61b815421fc034dff86e068ab3c77a21836c8b703",
+      "final_checkpoint_sha256": "02cfeb38dd32565c1657b8b187526deb57b1907f32ef29dbe32a54a4065768ae"
+    },
+    {
+      "trial": 34,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -21.81780586062337,
+      "baseline": false,
+      "best_checkpoint_sha256": "e09a425a35b9fedbe9dbfa081fae987b9fe3721cf420dd710437faa9f4fec438",
+      "final_checkpoint_sha256": "0b4ace08b8cc936f33657b541591f1e61c1560aeb039c028e352f68b6ffaef34"
+    },
+    {
+      "trial": 35,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 121.74395627411997,
+      "baseline": false,
+      "best_checkpoint_sha256": "3f019f8879a8e27381f2fb9aa61a1eb5c50033331bea8716f4f0845e14ce775a",
+      "final_checkpoint_sha256": "affa1591429f9f440ad5e098527aacb123da3c0a72ec64ac4fcd2de11969dd37"
+    },
+    {
+      "trial": 36,
+      "state": "PRUNED",
+      "steps": 250000,
+      "objective": -59.07189420045659,
+      "baseline": false,
+      "best_checkpoint_sha256": "dbf459ec4ffb8c6a3b6777c6c5234605b97cf43afc43c6ff91638120aa1c4c74",
+      "final_checkpoint_sha256": "53488817e0f6351f1e44d0954664b1d352e06797b07953528513ed6c24cb4165"
+    },
+    {
+      "trial": 37,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -14.548911857239647,
+      "baseline": false,
+      "best_checkpoint_sha256": "a9d601b918f775897bc277fb5e6b4a813dcf9eb80b26da77f78b5520921cda06",
+      "final_checkpoint_sha256": "4b0391aeaa08cceb9bae58b532704c8934f5ea0e7e21139a8075b5a8a1a1591e"
+    },
+    {
+      "trial": 38,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 174.6249168505924,
+      "baseline": false,
+      "best_checkpoint_sha256": "3f533e68d27fe957156ae9e7e9926be9b0b898a171fa62d6e2ab077b9544a05c",
+      "final_checkpoint_sha256": "c95f198867cb0c4bb44d6167c8a73ba31b29f39be36b2ab6ae948f3058672e48"
+    },
+    {
+      "trial": 39,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 131.00642026626952,
+      "baseline": false,
+      "best_checkpoint_sha256": "ed5a73e6f531da9bf287cfa8543e84915f15c725dbeaf0f9ed4b73c5efb3d3e6",
+      "final_checkpoint_sha256": "1e49c000b80552081f8499f88418234e5487d31ebcf4827b83eed4f705e6bcb4"
+    },
+    {
+      "trial": 40,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 209.6002067246454,
+      "baseline": false,
+      "best_checkpoint_sha256": "51f2c7f946c558b3b7285c3a61d12a5fba6aff82567dcf840b4f749763539c09",
+      "final_checkpoint_sha256": "079788a7045dafcc4473403c8c998de36faa56210cae522250be297967d04651"
+    },
+    {
+      "trial": 41,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 11.00260111633512,
+      "baseline": false,
+      "best_checkpoint_sha256": "d950a4b77dbdc3958615c8d2df2f155cacc43319995486cfa1573736c9e0a33d",
+      "final_checkpoint_sha256": "9968fe79a7259036efd811903f185df11b885fce6fed1efab7db7f386368f1dc"
+    },
+    {
+      "trial": 42,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -55.718146673409926,
+      "baseline": false,
+      "best_checkpoint_sha256": "966d571a044a072d009bdffe1e52c77070d9fa4d40cb5ee840239dd114dccc25",
+      "final_checkpoint_sha256": "171cfca65a3a8543c07a1c5a918579a6017600444e3a4788fd74d479ddec8705"
+    },
+    {
+      "trial": 43,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 101.31322958425136,
+      "baseline": false,
+      "best_checkpoint_sha256": "2700a92671ed53e6904cd2520a2e12996162966628468cf0138ad138a1161aa1",
+      "final_checkpoint_sha256": "29d36ddb0e60dcc1f93c08a679799c9af3f26d086061dae13de02230725a9e27"
+    },
+    {
+      "trial": 44,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -23.030748467579073,
+      "baseline": false,
+      "best_checkpoint_sha256": "89871d4da822bbbef87471771e8c5a55784c3f2ddb5dc11248a3dabaa070b299",
+      "final_checkpoint_sha256": "744edf0a21ce74570caf0d992458a33a14d0e47eb47d692c74c7472a5b1c6fc9"
+    },
+    {
+      "trial": 45,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 231.53345652663992,
+      "baseline": false,
+      "best_checkpoint_sha256": "eee9a9015196f2e0cdadf1087cdb86614c331150e7e5905814d5d768655b360e",
+      "final_checkpoint_sha256": "2e5e88bb7d4681c44e150e4a1df9b82cf11cbfa9fa7c8937f55787ac5e38b76f"
+    },
+    {
+      "trial": 46,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 222.12027895868653,
+      "baseline": false,
+      "best_checkpoint_sha256": "7ada1dc87b7f79fea5ad8ddec168dc72bdf6825dc2a1559e15abef62ff464160",
+      "final_checkpoint_sha256": "d88d44fb2779bd52021e4e7387d278cb986d3358b57ef9782050d22d27c9d8b1"
+    },
+    {
+      "trial": 47,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 162.87188587337343,
+      "baseline": false,
+      "best_checkpoint_sha256": "ebbb43be1fb1ff06fbaaced4abe27546a1e84a7485fe7738b36ce32ef23e9af5",
+      "final_checkpoint_sha256": "9014a7bee3ef7d81f61ccd0f666608a1e78c414a251f343f1e19d5605a010847"
+    },
+    {
+      "trial": 48,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 231.54280990556617,
+      "baseline": false,
+      "best_checkpoint_sha256": "14309665640a267211b33f9b096dc520ac092d0b4b4545398b0c04e1ac841f02",
+      "final_checkpoint_sha256": "52e3556a99a9bb65f0fb9a01e6c5edec849e1f46e2dfa6b11a40501b43fd4b7a"
+    },
+    {
+      "trial": 49,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 232.11023496078192,
+      "baseline": false,
+      "best_checkpoint_sha256": "258e45a2d54922147e18fb2c41ce88e5d5c9c73fc6ac29f89f2fbd5f414fce34",
+      "final_checkpoint_sha256": "fddcb3c21575d42df72bbbefcd2199e8dcb7e6878f9c672b0c74760748380631"
+    },
+    {
+      "trial": 50,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 33.37989904730583,
+      "baseline": false,
+      "best_checkpoint_sha256": "df3ef22466b108c31cd8cba649b755d695d1c76ae0a714ddd0edb454b85f1437",
+      "final_checkpoint_sha256": "24eda2d6ee46660e05f3d2a067693ef14f5119be67fd93b4675ab92c114b00fa"
+    },
+    {
+      "trial": 51,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 165.8924782275266,
+      "baseline": false,
+      "best_checkpoint_sha256": "3d1747284b4e877845819d722d2cedaa094911a17b69f659fc53b92f0e8c3e6b",
+      "final_checkpoint_sha256": "a1f2bd9a0835d84ce34887b53d4a15cd233432f06314e307c1d7300fcc09fc08"
+    },
+    {
+      "trial": 52,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 50.445365422562155,
+      "baseline": false,
+      "best_checkpoint_sha256": "4b14746db032adbeb7e29aa7efc15dc673613136b2b7a2b84011ac88b262ea32",
+      "final_checkpoint_sha256": "0a6bb40ccc2a69a9c9242d7bd9519ec760697c49f5f1ceb0b018060b799de1c8"
+    },
+    {
+      "trial": 53,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 236.176833330044,
+      "baseline": false,
+      "best_checkpoint_sha256": "4dc962fda6bf73590f2e4de5e55d6fcd5701ab52c44fab72f6b8b708afc5d901",
+      "final_checkpoint_sha256": "e568e57585de115539dd798a5a26a472e312facb78a3a750edc7b0ee142dd2ea"
+    },
+    {
+      "trial": 54,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 176.91903907585575,
+      "baseline": false,
+      "best_checkpoint_sha256": "223956c7a9ded10423dde632c182ec0cffda75a0c009ff6c61a417d85071a84d",
+      "final_checkpoint_sha256": "8a07cdbe954f313dd3ebeb4137247b4f1fe4d01d081c64927c023a2384cebcef"
+    },
+    {
+      "trial": 55,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 255.89560600383683,
+      "baseline": false,
+      "best_checkpoint_sha256": "d122a22e5bf18bb92420adfcae4cd554d9617efb917f1167800a8dc90eebd0be",
+      "final_checkpoint_sha256": "a32967dd0b58702da2d875069a7a11a2d954cca80bb09b0742f4a067368e32e7"
+    },
+    {
+      "trial": 56,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 161.5320838909535,
+      "baseline": false,
+      "best_checkpoint_sha256": "d230485783dde7c9a7e7a259903534b884b083962059e6a7d6820414ff656930",
+      "final_checkpoint_sha256": "f57c52c1c18e3596c616e16a6e1d8ea758beaa21259fd9233fbfcafd18e59f8d"
+    },
+    {
+      "trial": 57,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 169.568279287489,
+      "baseline": false,
+      "best_checkpoint_sha256": "7f2a620309553b848fbb4c8d7e24f97819bd64753eb6a1872980f49def15f993",
+      "final_checkpoint_sha256": "7e4253f345e0166a58dacd1b664d201a8694780b12f00347647e40420764dfee"
+    },
+    {
+      "trial": 58,
+      "state": "PRUNED",
+      "steps": 250000,
+      "objective": -31.925884127865164,
+      "baseline": false,
+      "best_checkpoint_sha256": "bb66003aa5b588ab81289360cbce2f8414f3d59c729491958260007b00ad5e96",
+      "final_checkpoint_sha256": "3eb984f6897579be8c09c5a84e2d4bb2b5a00232c818f04739828387bd9e78bd"
+    },
+    {
+      "trial": 59,
+      "state": "PRUNED",
+      "steps": 250000,
+      "objective": -32.39138759398172,
+      "baseline": false,
+      "best_checkpoint_sha256": "608ed641540608c424a563f0babb85adbfd1e2368b6fb13915f9d163916aab00",
+      "final_checkpoint_sha256": "baa5ba992871f32f95d2d85b5d4a00f6a64a17d50407d92d69273486877242bb"
+    },
+    {
+      "trial": 60,
+      "state": "PRUNED",
+      "steps": 350000,
+      "objective": 63.624022674079264,
+      "baseline": false,
+      "best_checkpoint_sha256": "53c80833fc12b2b9396ad03532d0041946b587362af3c15c4bfd81921eb32e5f",
+      "final_checkpoint_sha256": "4c8db008863dab68343ae5bcdc48fb1b1d80b4db480e57f112708d3cf0dcdb21"
+    },
+    {
+      "trial": 61,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 241.92023797962793,
+      "baseline": false,
+      "best_checkpoint_sha256": "ae37e2782299ea46b2fe34c0d2e8727eb2a91c49f90f455ad9c4ee8b652c28b1",
+      "final_checkpoint_sha256": "0da109a6455ec47be9cdcff571a395a127ff222d4be7d1c056467cd57621ff03"
+    },
+    {
+      "trial": 62,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 7.071106700523302,
+      "baseline": false,
+      "best_checkpoint_sha256": "430e9ae1570b87b2129344bca2624967b9ae43f9f0e3f3676f997e71c24f9eca",
+      "final_checkpoint_sha256": "36bfe455d4b507c5b4699b26a86817a828cc579b28ae47c463af59cef3be5c4c"
+    },
+    {
+      "trial": 63,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 52.55712400305857,
+      "baseline": false,
+      "best_checkpoint_sha256": "64004ac086f7e168536a8b4636d38a1204e2e4795035a49dd8f47b765c8a4163",
+      "final_checkpoint_sha256": "46db22d962bc867be8e99b1e16bd197681c4166a0460f7a753cc474f819c9207"
+    },
+    {
+      "trial": 64,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 180.7637519713584,
+      "baseline": false,
+      "best_checkpoint_sha256": "289cfb92fffe69a72439443fbf8f162fbbcdf46d3ec56ffd7e4d36e7e8aa86f3",
+      "final_checkpoint_sha256": "5190cc7aeecdbd49866a9c01c0d815446f6af60daa591d9f1043e9a158c54962"
+    },
+    {
+      "trial": 65,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 166.55355353766097,
+      "baseline": false,
+      "best_checkpoint_sha256": "3ef379179ae14418b43d6934c7588b33ef79ba08469d48235c1fd05dfb7cba43",
+      "final_checkpoint_sha256": "efbbd138e17af5e10b56aac69a29e7a4d5badbbd0caf5e4b7e292a073388eb53"
+    },
+    {
+      "trial": 66,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 233.8899389263985,
+      "baseline": false,
+      "best_checkpoint_sha256": "71735865bf9c000730f7f47de0dbe540e2b2fc1d69a5e3a6fb9dd2c5dcd9f656",
+      "final_checkpoint_sha256": "44a7356adc7cc4924e4b6bf942bf7e1904287a17b712854a248a43ee09b745af"
+    },
+    {
+      "trial": 67,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 132.54193652700096,
+      "baseline": false,
+      "best_checkpoint_sha256": "a418786def33e6dbffde79828f021cecd7e5cd028263a894cf4d2ad6ce6f97d4",
+      "final_checkpoint_sha256": "ef8d7fdca7ca9ec244eb7c115389c453f4605d28196b47939594ff2479214745"
+    },
+    {
+      "trial": 68,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 212.65511834967432,
+      "baseline": false,
+      "best_checkpoint_sha256": "085061b3e6818909ef288cad26dd5839ccd4640c971f2ae09536eb7b1d7f0160",
+      "final_checkpoint_sha256": "060c6aa070954d097e35f64185abcddf9dd103450ae49c47b4151fc41120968b"
+    },
+    {
+      "trial": 69,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 223.4986599782941,
+      "baseline": false,
+      "best_checkpoint_sha256": "fbfdbd317b8fbf6d0e5e86ea001b7b7794c48735d6b7b48d65c2b794eb3f5a4d",
+      "final_checkpoint_sha256": "9a22ae8530df36331a1857e6985a054dc506087afb60ddebc4d261ba82a1e419"
+    },
+    {
+      "trial": 70,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 92.77826711269655,
+      "baseline": false,
+      "best_checkpoint_sha256": "cceaff2221a9729e647ff0f1c2f56bc30615a58892a82c4ca472318c71cd248f",
+      "final_checkpoint_sha256": "ff7e065549199e9df09e0cb36b4d4882411c913983cc27972602025c62e22a7f"
+    },
+    {
+      "trial": 71,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -1.4696023832973566,
+      "baseline": false,
+      "best_checkpoint_sha256": "a7244eea6f7d7ff6597a684d714681008d60a35224f1bfcad387207084c9d521",
+      "final_checkpoint_sha256": "84c0b2acfbeadd0dea02b3e5eae81c583bcc01592644509b321b7cc0efab1284"
+    },
+    {
+      "trial": 72,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 162.79882899456365,
+      "baseline": false,
+      "best_checkpoint_sha256": "94469203362dc3efba10bdbbc73301081f17e90bf44ba67d189af4b87a45743f",
+      "final_checkpoint_sha256": "a10efe51bf46eaa7b6d6b0eca2331b4ee9151e97a983811e12dcd126b552c601"
+    },
+    {
+      "trial": 73,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 216.70488986756047,
+      "baseline": false,
+      "best_checkpoint_sha256": "ae939f0d7c2ddc8d193849f745eebc704b1716092f23bbce4133d33567e2b56d",
+      "final_checkpoint_sha256": "2498f1999389dbe52866f8b62ed3acfa41bcad638f440866c6d2f06e3d0e2b68"
+    },
+    {
+      "trial": 74,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 199.73962742491346,
+      "baseline": false,
+      "best_checkpoint_sha256": "a67703f9c94338757242c985919e2d12bd6a1c4c4b304e6a00894dd2a6afc13e",
+      "final_checkpoint_sha256": "996e531d0028dfa81a27210e7c683d03db53c5f85b476d2ada769cbf880c5d4f"
+    },
+    {
+      "trial": 75,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 37.40170237230483,
+      "baseline": false,
+      "best_checkpoint_sha256": "7f62ad2c034e4a77e0895391ebd863ec3afec22a1e18cbc8dc98dffd7096f2bc",
+      "final_checkpoint_sha256": "9657c0fdd9002534eda9cbda873bec20945c074191593f0ccad8a26a49bcf619"
+    },
+    {
+      "trial": 76,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 226.827364284718,
+      "baseline": false,
+      "best_checkpoint_sha256": "24e2a697403ef3ba6f39352bc4f1c0b25b388a0618b5a76ca35c54a9bfe38a82",
+      "final_checkpoint_sha256": "afcae08f5f7187d18f8550cc5176817b06084da982ff6508d2ea89fc8d74447b"
+    },
+    {
+      "trial": 77,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 111.86771993882796,
+      "baseline": false,
+      "best_checkpoint_sha256": "a1812789f0f5df0c0906840d0352158def189aa80a1751604f82b61c269e4ccb",
+      "final_checkpoint_sha256": "8a0892ce6e8980eac06161d8970aae7ae4c788dd4cc22017093ae9725c734498"
+    },
+    {
+      "trial": 78,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 184.29411815106698,
+      "baseline": false,
+      "best_checkpoint_sha256": "3f951957eb8cf5832785cbde064a7284815e6d3d24810d2ee8ef57e3b80bb4f6",
+      "final_checkpoint_sha256": "da11bbb323db1812334c8227ec8c400dd18e6df1bd3ba750f3f5d6fdeeb6c2c5"
+    },
+    {
+      "trial": 79,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 178.0172339311645,
+      "baseline": false,
+      "best_checkpoint_sha256": "91e947d8099aa3dce413fd940c7c6704790a9bc5ab572e0f7355dbb17c8759ad",
+      "final_checkpoint_sha256": "d742b8dd2f5b7087f9de6e251ff91ef8d342ef8a3f457edfaf5293a6dc8b039a"
+    },
+    {
+      "trial": 80,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 206.97697601264338,
+      "baseline": false,
+      "best_checkpoint_sha256": "ae57cc58c421d511a8f59837d2c9ade4abcfec63645482ece933822caca42eb8",
+      "final_checkpoint_sha256": "71781364f5b503000dc684b555bca23a11a9d0144530babc66243d946647c234"
+    },
+    {
+      "trial": 81,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": -50.26412177932415,
+      "baseline": false,
+      "best_checkpoint_sha256": "8524565add7905232993cd2a561ea544b57cd49cf798ae536f6c6766b7077a59",
+      "final_checkpoint_sha256": "2b6261729b236d6a32ba95c56688ab2e15187f23550e9df08d4f25697d52ca23"
+    },
+    {
+      "trial": 82,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 116.73016123679737,
+      "baseline": false,
+      "best_checkpoint_sha256": "7fd361f3b407ba3f36889292f5b8bd5c98602b8610934219c178e066f088e27a",
+      "final_checkpoint_sha256": "9ec6ad18b24424552757136ac015ebb4c8d456c73a1ebaf116eda71db5994330"
+    },
+    {
+      "trial": 83,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 118.62113998673414,
+      "baseline": false,
+      "best_checkpoint_sha256": "f938c255acbb42593240c474fcffb4e94381105969ded9cdc55e04dd14141981",
+      "final_checkpoint_sha256": "e68338b69853cab884c9993216a60486054dc5c5985e9ebe775fc7e97fb0e62f"
+    },
+    {
+      "trial": 84,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 156.75250002574398,
+      "baseline": false,
+      "best_checkpoint_sha256": "c42d3c116a982b8d41f02372310fa6950f16902f53c7e08085a29a8c30ebb17f",
+      "final_checkpoint_sha256": "c64f1176ac5a64ab50d793ad301684d522b9a5d6849d8278d8521a0d390eafa2"
+    },
+    {
+      "trial": 85,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 172.65923804253427,
+      "baseline": false,
+      "best_checkpoint_sha256": "637000e3332d2e3cb064d3cd05c3a214a8cfdfe5596975c71674963f5fa6aa6a",
+      "final_checkpoint_sha256": "707c150360cf18c3d238866a8a99392f9ec182cf1b7cdd0a9cf5454d36f3147e"
+    },
+    {
+      "trial": 86,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 204.43697807675485,
+      "baseline": false,
+      "best_checkpoint_sha256": "6df001e7fa908f1beaa9eb0e32ae3353960a5887bccec6dbc24fbd18aae2aec9",
+      "final_checkpoint_sha256": "8a534323a6f4c4f85640fbadb81c09596a29f09f13d02931090f38490247e447"
+    },
+    {
+      "trial": 87,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 241.36963005414862,
+      "baseline": false,
+      "best_checkpoint_sha256": "2ebab2d79f044dab53085921ed52f558356ade25c7f8ad7a3d291e564098e99b",
+      "final_checkpoint_sha256": "6e88540c7c94050e69bb593696ee669e2c363595efbd2c836db144cbe44f007f"
+    },
+    {
+      "trial": 88,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 111.52352832624315,
+      "baseline": false,
+      "best_checkpoint_sha256": "ff403f698ce1026299bccb2b85d1a8b82dfce5b43db5c738264c4aaf5e2da3e8",
+      "final_checkpoint_sha256": "ca84fc617f1ba3c3fab6eeee4a2a63b5cdb3b5ebd53ea8238b92758651b1fa07"
+    },
+    {
+      "trial": 89,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 245.5075819201874,
+      "baseline": false,
+      "best_checkpoint_sha256": "63a646a42a6fa6ac9a5b2e05ef9f80d02089c898b61febe5772a47d50659a6d8",
+      "final_checkpoint_sha256": "1de2ee0cf6089e526598cd70fcf60aa33b9755fa725a185e4336c08dc138430a"
+    },
+    {
+      "trial": 90,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 218.35312810594618,
+      "baseline": false,
+      "best_checkpoint_sha256": "194e0e0da17b4f7d0a20f543cf8404890cc142e9b6ab4d88788d7823a47bcc13",
+      "final_checkpoint_sha256": "9008205c5b6c3502d893778e75769be46c59a3035cf32393493972ae089f3359"
+    },
+    {
+      "trial": 91,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 167.976955962797,
+      "baseline": false,
+      "best_checkpoint_sha256": "4d6a8d2909d23105763702c28ff0025d26e6a99967259da8ec199707a962410c",
+      "final_checkpoint_sha256": "008c41476feaed593816be6ad5cb99d5908e48e6fd22cc9b786a498d68bc5d5e"
+    },
+    {
+      "trial": 92,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 269.58338484858274,
+      "baseline": false,
+      "best_checkpoint_sha256": "6990169b37b7a2a201f5f83b9cb47998c9de998e68dd31c68a047bc94b16b731",
+      "final_checkpoint_sha256": "241edf5cb0b59d87b9d7a7a817061e3e74b5ec0810b8c671c8237f31349457df"
+    },
+    {
+      "trial": 93,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 146.4631202609682,
+      "baseline": false,
+      "best_checkpoint_sha256": "0460a0996cdfee610317ceb0baf0108cb5816dab83846014441368bf5173464f",
+      "final_checkpoint_sha256": "387cf16b9bcda00ae4fcde8ef0ba8375e37ab251b6ca055506870b3da1e1c038"
+    },
+    {
+      "trial": 94,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 107.47984922809046,
+      "baseline": false,
+      "best_checkpoint_sha256": "2d96002d62dd0f8846602135289450e0c592c88ce2d98bba4848bc95da40c558",
+      "final_checkpoint_sha256": "081098a24921c86570c1977912383f1745e1a158bdd8d9c74aedc9c1a3fc02cc"
+    },
+    {
+      "trial": 95,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 98.11781400245486,
+      "baseline": false,
+      "best_checkpoint_sha256": "da757a1953fd6da15e1e26a248ef5f8d681a70e4aad545a40e47ec051774050b",
+      "final_checkpoint_sha256": "62204b02470a462526a9121edcd6669c32ee0756c835bfc9dbff0573b6d3b8e8"
+    },
+    {
+      "trial": 96,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 170.7724092343265,
+      "baseline": false,
+      "best_checkpoint_sha256": "26e473c5483273efd18033cc30a306be1c92c41368f034f52e85b2bcb457830c",
+      "final_checkpoint_sha256": "0e5939968939c7cba124f08db4510852e9bc927c0800c6a4dfd974ef2044df5f"
+    },
+    {
+      "trial": 97,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 152.13304233347068,
+      "baseline": false,
+      "best_checkpoint_sha256": "def8264e58612f2a7539ab65a13bdae3721fae0dfe233484b05412ac62f1026d",
+      "final_checkpoint_sha256": "384a20842c2978cc875f264e00f5e90fedf0345063053d755ec0696d13034356"
+    },
+    {
+      "trial": 98,
+      "state": "PRUNED",
+      "steps": 300000,
+      "objective": 114.70021774025571,
+      "baseline": false,
+      "best_checkpoint_sha256": "1fad22d4e05d098e6fd0c20b4c5cb9102530dbdb7e10e2ace3b17bc8bf7cdcbb",
+      "final_checkpoint_sha256": "c55acc2106caa0d92f202bf57e65e88b81f7cefae258b32aa33af0f1f01342c8"
+    },
+    {
+      "trial": 99,
+      "state": "COMPLETE",
+      "steps": 400000,
+      "objective": 240.74372907411484,
+      "baseline": false,
+      "best_checkpoint_sha256": "a9ee8a7d90668bb81c04743968af3c95b68f3391362e1dc446d304234569b443",
+      "final_checkpoint_sha256": "1405df8d89e3097e0003c4a148955b10d324987d6f14c50f6c883ccfe685d0ae"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "paired_episode_rows": 1000,
+  "selected_episode_rows": 500,
+  "unique_policy_seed_episodes": 1400,
+  "checks": [
+    "CSV summaries reproduced",
+    "All 10 checkpoints unchanged",
+    "Study and frozen selection unchanged",
+    "Exact seed panels and no duplicate paired rows",
+    "All notebook code cells compile",
+    "Report generator enforces three pages"
+  ]
+}
